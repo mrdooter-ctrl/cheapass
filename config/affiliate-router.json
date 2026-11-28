@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "sub_id_format": "{channel}_{placement}_{deal_id}",
+  "strip_params": [
+    "ref",
+    "ref_",
+    "tag",
+    "ascsubtag",
+    "irgwc",
+    "clickid",
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_content",
+    "utm_term",
+    "sid",
+    "subId1",
+    "cuid"
+  ],
+  "routes": {
+    "amazon": {
+      "enabled": true,
+      "tag": "cheapass00-20",
+      "domains": ["amazon.com", "www.amazon.com", "smile.amazon.com"]
+    },
+    "woot_cj": {
+      "enabled": false,
+      "cj_domain_env": "CJ_DOMAIN",
+      "pid_env": "CJ_PID",
+      "link_id_env": "CJ_WOOT_LINK_ID",
+      "domains": ["woot.com", "*.woot.com"]
+    },
+    "walmart_impact": {
+      "enabled": false,
+      "imp_domain_env": "IMPACT_DOMAIN",
+      "acct_env": "IMPACT_ACCT",
+      "ad_env": "IMPACT_AD",
+      "camp_env": "IMPACT_CAMP",
+      "domains": ["walmart.com", "www.walmart.com"]
+    },
+    "sovrn": {
+      "enabled": false,
+      "key_env": "SOVRN_KEY"
+    }
+  }
+}

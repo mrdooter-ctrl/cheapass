@@ -15,7 +15,7 @@ Amazon rows ("source": "amazon", "asin"): never store or show a price (Amazon ru
 _amazon tag plus the UTM fields in _amazon.utm. Optional "faq": [[q, a], ...] in the meta line adds a
 visible FAQ block and FAQPage schema.
 """
-import json, re, html, datetime, pathlib, urllib.parse, sys
+import json, re, html, datetime, pathlib, urllib.parse, sys, subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "_src"  # underscore: GitHub Pages does not publish it
@@ -34,11 +34,26 @@ h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .t
 td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
 .was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
 label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
-@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}}"""
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}}
+.bio-controls{margin:12px 0 14px}
+.bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+.bio-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.bio-pill{background:#f3f3f3;border:1px solid #ccc;border-radius:999px;padding:5px 11px;font-size:.84em;cursor:pointer;font-family:system-ui,-apple-system,sans-serif}
+.bio-pill.active{background:#111;color:#fff;border-color:#111;font-weight:600}
+.bio-card{border:1px solid #ddd;border-radius:8px;padding:12px 14px;margin:12px 0;background:#fff}
+.bio-card.is-target{outline:2px solid #060;box-shadow:0 0 0 3px rgba(0,102,0,.18)}
+.bio-card.is-trap{border-left:4px solid #b00020}
+.bio-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-family:system-ui,-apple-system,sans-serif;font-size:.82em;margin-bottom:4px}
+.bio-num{font-weight:700;background:#111;color:#fff;padding:2px 7px;border-radius:4px}
+.bio-badge{font-weight:700;color:#060}
+.bio-card.is-trap .bio-badge{color:#b00020}
+.bio-price{margin:6px 0;font-family:system-ui,-apple-system,sans-serif;font-size:.94em}
+.bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}"""
 
 
 def nav(r):
     return (f'<nav><a class="brand" href="{r}index.html">CheapAss</a> '
+            f'<a href="{r}bio/index.html">Live Bio Feed</a>'
             f'<a href="{r}deals/gmktec.html">GMKtec</a><a href="{r}deals/beelink.html">Beelink</a>'
             f'<a href="{r}deals/unifydrive.html">UnifyDrive</a>'
             f'<a href="{r}guides/cheap-nas.html">NAS guide</a><a href="{r}guides/mini-pc-homelab.html">Mini PC guide</a>'
@@ -86,6 +101,7 @@ class Ctx:
         self.amazon_utm = cat.get("_amazon", {}).get("utm", {})
         self.links = load("links.json", {})
         self.site = load("site.json", {})
+        self.bio = load("bio_deals.json", {})
 
     def url(self, it):
         manual = self.links.get(it["id"], "")
@@ -158,8 +174,137 @@ def season(c):
     return {"heading": "This week's price drops", "note": ""}
 
 
+def route_bio_urls(bio_data):
+    requests = []
+    for d in bio_data.get("deals", []):
+        if d.get("url"):
+            requests.append({"id": f"main_{d['deal_id']}", "url": d["url"], "sub_id": d.get("sub_id", f"ig_bio_{d['deal_id']}")})
+        if d.get("alt_url"):
+            requests.append({"id": f"alt_{d['deal_id']}", "url": d["alt_url"], "sub_id": d.get("alt_sub_id", f"ig_bio_{d['deal_id']}_alt")})
+    if not requests:
+        return {}
+    router_js = ROOT / "scripts" / "affiliate_router.js"
+    router_cfg = ROOT / "config" / "affiliate-router.json"
+    proc = subprocess.run(
+        ["node", str(router_js), "--batch", str(router_cfg)],
+        input=json.dumps(requests),
+        text=True,
+        capture_output=True,
+        check=True,
+    )
+    return {row["id"]: row for row in json.loads(proc.stdout)}
+
+
+def render_bio(c):
+    bio = c.bio or {}
+    deals = [d for d in bio.get("deals", []) if not d.get("sold_out", False)]
+    quick = bio.get("quick_hub_cards", [])
+    routed = route_bio_urls(bio)
+    dollar_re = re.compile(r"\$\d")
+
+    banner = bio.get("active_promo_banner", "")
+    parts = []
+    if banner:
+        parts.append(f'<div class="sale">{html.escape(banner)}</div>')
+    parts.append(
+        '<div class="bio-controls">'
+        '<input id="bio-search" class="bio-search" type="search" placeholder="Search by #ID (e.g. #008) or keyword (OLED, Sennheiser, UPS)..." aria-label="Search deals">'
+        '<div class="bio-pills">'
+        '<button class="bio-pill active" data-filter="all">All</button>'
+        '<button class="bio-pill" data-filter="woot-verified">Woot Verified</button>'
+        '<button class="bio-pill" data-filter="promo-app">Promo/App Drops</button>'
+        '<button class="bio-pill" data-filter="traps">Traps &amp; Better Alts</button>'
+        '<button class="bio-pill" data-filter="homelab">Homelab</button>'
+        '<button class="bio-pill" data-filter="under-30">Under $30</button>'
+        '<button class="bio-pill" data-filter="fixes">Fixes</button>'
+        '</div></div><div id="bio-list">'
+    )
+
+    for d in deals:
+        did = html.escape(d["deal_id"])
+        verdict = d.get("verdict", "BUY")
+        is_trap = verdict.startswith("SKIP")
+        tags = list(d.get("tags", []))
+        if not is_trap and "promo-app" not in tags:
+            tags.append("promo-app")
+        tag_str = " ".join(tags)
+        main_route = routed.get(f"main_{d['deal_id']}", {})
+        main_href = main_route.get("url") or d.get("url", "#")
+        src_net = d.get("source_network", "woot")
+
+        # Split Compliance Wall: never emit hardcoded prices on Amazon primary cards
+        if src_net == "amazon":
+            if dollar_re.search(str(d.get("audit_note", ""))) or dollar_re.search(str(d.get("promo_note", ""))):
+                raise ValueError(f"Split Compliance Wall violation in bio deal #{d['deal_id']}")
+            price_html = '<div class="bio-price"><b>Check Amazon for today\'s price &amp; clippable coupons</b></div>'
+            main_cta = "Check Amazon price &amp; coupons &rarr;"
+        else:
+            price_html = (
+                f'<div class="bio-price"><b>${d["effective_price"]:,.2f}</b> at checkout '
+                f'<span class="was">${d["woot_price"]:,.2f}</span> '
+                f'<span class="pct">-{d["true_discount_pct"]:.2f}% true</span> &middot; '
+                f'<small>{html.escape(d.get("promo_note", ""))}</small></div>'
+            )
+            main_cta = "View Woot listing &rarr;" if is_trap else "Get this Woot deal &rarr;"
+
+        alt_btn = ""
+        if d.get("alt_url"):
+            alt_route = routed.get(f"alt_{d['deal_id']}", {})
+            alt_href = alt_route.get("url") or d["alt_url"]
+            alt_lbl = d.get("alt_label", "Check Amazon for today's price & clippable coupons")
+            if d.get("alt_source") == "amazon" and dollar_re.search(alt_lbl):
+                raise ValueError(f"Split Compliance Wall violation on alt_label #{d['deal_id']}")
+            alt_btn = f'<a class="cta" href="{html.escape(alt_href)}" rel="sponsored nofollow">{html.escape(alt_lbl)}</a>'
+
+        card_cls = "bio-card is-trap" if is_trap else "bio-card"
+        primary_cls = "" if is_trap else "cta"
+        parts.append(
+            f'<article id="{did}" class="{card_cls}" data-tags="{html.escape(tag_str)}" data-id="{did}">'
+            f'<div class="bio-top"><span><span class="bio-num">#{did}</span> &middot; {html.escape(d.get("category", ""))} &middot; {html.escape(d.get("condition", ""))}</span>'
+            f'<span class="bio-badge">{html.escape(verdict)}</span></div>'
+            f'<h2 style="margin:.25em 0 .2em;font-size:1.08em">{html.escape(d.get("product", ""))}</h2>'
+            f'{price_html}'
+            f'<p style="margin:4px 0"><small><b>4-Point Audit:</b> {html.escape(d.get("audit_note", ""))} ({html.escape(d.get("compare_note", ""))})</small></p>'
+            f'<div class="bio-actions">{alt_btn}<a class="{primary_cls}" href="{html.escape(main_href)}" rel="sponsored nofollow">{main_cta}</a></div>'
+            f'</article>'
+        )
+
+    for q in quick:
+        qid = html.escape(q["deal_id"])
+        tags = html.escape(" ".join(q.get("tags", [])))
+        parts.append(
+            f'<article id="{qid}" class="bio-card" data-tags="{tags}" data-id="{qid}">'
+            f'<div class="bio-top"><span><span class="bio-num">#{qid}</span> &middot; {html.escape(q.get("category", ""))}</span>'
+            f'<span class="bio-badge">{html.escape(q.get("badge", "HUB"))}</span></div>'
+            f'<h2 style="margin:.25em 0 .2em;font-size:1.08em">{html.escape(q.get("title", ""))}</h2>'
+            f'<p style="margin:4px 0"><small>{html.escape(q.get("summary", ""))}</small></p>'
+            f'<div class="bio-actions"><a class="cta" href="{html.escape(q.get("href", "#"))}">{html.escape(q.get("cta", "Open →"))}</a></div>'
+            f'</article>'
+        )
+
+    parts.append(
+        '</div><script>(function(){var q=document.getElementById("bio-search"),'
+        'pills=document.querySelectorAll(".bio-pill"),cards=document.querySelectorAll(".bio-card"),cur="all";'
+        'function run(){var t=(q?q.value:"").trim().toLowerCase().replace(/^#/,"");'
+        'cards.forEach(function(c){var tags=(c.getAttribute("data-tags")||"").split(/\\s+/),'
+        'txt=c.textContent.toLowerCase(),id=(c.getAttribute("data-id")||"").toLowerCase();'
+        'var okF=(cur==="all")||tags.indexOf(cur)>=0, okQ=!t||txt.indexOf(t)>=0||id===t;'
+        'c.style.display=(okF&&okQ)?"":"none";});}'
+        'function markHash(){var h=location.hash.replace(/^#/,"");cards.forEach(function(c){'
+        'c.classList.toggle("is-target",!!h&&c.id===h);});}'
+        'if(q){q.addEventListener("input",run);}'
+        'pills.forEach(function(b){b.addEventListener("click",function(){pills.forEach(function(x){x.classList.remove("active");});'
+        'b.classList.add("active");cur=b.getAttribute("data-filter");run();});});'
+        'window.addEventListener("hashchange",markHash);markHash();})();</script>'
+    )
+    return "\n".join(parts)
+
+
 def render(c, body, r):
     used = []
+    has_bio = "{{BIO_FEED}}" in body
+    if has_bio:
+        body = body.replace("{{BIO_FEED}}", render_bio(c))
 
     def tab(m):
         kind, arg, mode = m.group(1), m.group(2), m.group(3)
@@ -183,7 +328,7 @@ def render(c, body, r):
                 .replace("{{SEASON_NOTE}}", html.escape(s.get("note", "")))
                 .replace("{{CHECKED_AT}}", checked or "not yet")
                 .replace("{{ROOT}}", r))
-    return body, bool(used), checked, any(i.get("source") == "amazon" for i in used)
+    return body, bool(used) or has_bio, checked, any(i.get("source") == "amazon" for i in used) or has_bio
 
 
 def analytics_tags(site):
@@ -245,9 +390,12 @@ def build_page(c, src):
     canon = ""
     if c.site.get("site_url"):
         canon = f'<link rel="canonical" href="{c.site["site_url"].rstrip("/")}/{rel.as_posix()}">'
-    verify = ""  # Search Console ownership tag, kept in site.json so rebuilds never drop it
+    verify_parts = []  # Verification tags kept in site.json so rebuilds never drop them
     if c.site.get("google_site_verification"):
-        verify = f'<meta name="google-site-verification" content="{html.escape(c.site["google_site_verification"])}" />'
+        verify_parts.append(f'<meta name="google-site-verification" content="{html.escape(c.site["google_site_verification"])}" />')
+    if c.site.get("impact_site_verification"):
+        verify_parts.append(f"<meta name='impact-site-verification' value='{html.escape(c.site['impact_site_verification'])}'>")
+    verify = "\n".join(verify_parts)
     analytics = analytics_tags(c.site)
     page = f"""<!doctype html>
 <html lang="en">
