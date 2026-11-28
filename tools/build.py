@@ -390,9 +390,12 @@ def build_page(c, src):
     canon = ""
     if c.site.get("site_url"):
         canon = f'<link rel="canonical" href="{c.site["site_url"].rstrip("/")}/{rel.as_posix()}">'
-    verify = ""  # Search Console ownership tag, kept in site.json so rebuilds never drop it
+    verify_parts = []  # Verification tags kept in site.json so rebuilds never drop them
     if c.site.get("google_site_verification"):
-        verify = f'<meta name="google-site-verification" content="{html.escape(c.site["google_site_verification"])}" />'
+        verify_parts.append(f'<meta name="google-site-verification" content="{html.escape(c.site["google_site_verification"])}" />')
+    if c.site.get("impact_site_verification"):
+        verify_parts.append(f"<meta name='impact-site-verification' value='{html.escape(c.site['impact_site_verification'])}'>")
+    verify = "\n".join(verify_parts)
     analytics = analytics_tags(c.site)
     page = f"""<!doctype html>
 <html lang="en">
