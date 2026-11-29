@@ -3,7 +3,6 @@
  "site_url": "https://dudcheck.com",
  "brand_name": "DudCheck",
  "google_site_verification": "91UfakA9Ba9zV5V_xalPakTi9GctIQcD5MZqdWn_8v8",
- "impact_site_verification": "cc691ae8-73c2-4822-b757-263c987f6cf8",
  "analytics": {
   "_readme": "Paste public measurement IDs here and run tools/build.py. Empty fields inject nothing.",
   "ga4_id": "G-YDYY2TYLDX",
