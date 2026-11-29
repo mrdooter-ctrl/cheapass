@@ -412,11 +412,12 @@ def build_page(c, src):
         verify_parts.append(f"<meta name='impact-site-verification' value='{html.escape(impact_meta)}'>")
     verify = "\n".join(verify_parts)
     analytics = analytics_tags(c.site)
-    # TEMPORARY Sovrn site-validation snippet (approved by Denis for named pages only; remove after validation).
+    # TEMPORARY Sovrn site-validation snippet (named pages only; placed directly before </body>; remove after validation).
+    sovrn_snip = ""
     sv = c.site.get("sovrn_validation") or {}
     if sv.get("key") and rel.as_posix() in (sv.get("pages") or []) and re.match(r"^[A-Za-z0-9]{16,64}$", sv["key"]):
-        analytics += (
-            '\n<script type="text/javascript">\n'
+        sovrn_snip = (
+            '<script type="text/javascript">\n'
             f"  var vglnk = {{key: '{sv['key']}'}};\n"
             "  (function(d, t) {var s = d.createElement(t);\n"
             "    s.type = 'text/javascript';s.async = true;\n"
@@ -424,7 +425,7 @@ def build_page(c, src):
             "    var r = d.getElementsByTagName(t)[0];\n"
             "    r.parentNode.insertBefore(s, r);\n"
             "  }(document, 'script'));\n"
-            "</script>"
+            "</script>\n"
         )
     page = f"""<!doctype html>
 <html lang="en">
@@ -448,7 +449,7 @@ def build_page(c, src):
 {body}
 <hr>
 <p><small>{ebrand} is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, {ebrand} earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
-</body>
+{sovrn_snip}</body>
 </html>
 """
     out = ROOT / rel
