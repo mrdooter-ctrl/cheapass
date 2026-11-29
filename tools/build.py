@@ -412,6 +412,20 @@ def build_page(c, src):
         verify_parts.append(f"<meta name='impact-site-verification' value='{html.escape(impact_meta)}'>")
     verify = "\n".join(verify_parts)
     analytics = analytics_tags(c.site)
+    # TEMPORARY Sovrn site-validation snippet (approved by Denis for named pages only; remove after validation).
+    sv = c.site.get("sovrn_validation") or {}
+    if sv.get("key") and rel.as_posix() in (sv.get("pages") or []) and re.match(r"^[A-Za-z0-9]{16,64}$", sv["key"]):
+        analytics += (
+            '\n<script type="text/javascript">\n'
+            f"  var vglnk = {{key: '{sv['key']}'}};\n"
+            "  (function(d, t) {var s = d.createElement(t);\n"
+            "    s.type = 'text/javascript';s.async = true;\n"
+            "    s.src = '//cdn.viglink.com/api/vglnk.js';\n"
+            "    var r = d.getElementsByTagName(t)[0];\n"
+            "    r.parentNode.insertBefore(s, r);\n"
+            "  }(document, 'script'));\n"
+            "</script>"
+        )
     page = f"""<!doctype html>
 <html lang="en">
 <head>

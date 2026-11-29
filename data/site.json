@@ -4,6 +4,7 @@
  "brand_name": "DudCheck",
  "google_site_verification": "91UfakA9Ba9zV5V_xalPakTi9GctIQcD5MZqdWn_8v8",
  "impact_site_verification": "",
+ "sovrn_validation": {"_note": "TEMPORARY. Remove after Sovrn validates dudcheck.com. Never add more pages.", "key": "fb1ba1ab388b8ca184f718881e3e795e", "pages": ["bio/index.html"]},
  "analytics": {
   "_readme": "Paste public measurement IDs here and run tools/build.py. Empty fields inject nothing.",
   "ga4_id": "G-YDYY2TYLDX",
