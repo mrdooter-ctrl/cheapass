@@ -1,24 +1,44 @@
 #!/usr/bin/env node
 /**
- * Build-time 4-Way Affiliate URL Router (deterministic static wrapping; zero client-side JS hijackers).
+ * Build-time 5-Way Affiliate URL Router (deterministic static wrapping; zero client-side JS hijackers).
  *
- * Route 1 - Amazon Direct (LIVE):     amazon.com -> tag=cheapass00-20 + ascsubtag={SUB_ID}
- * Route 2 - Woot Direct (CJ):         woot.com   -> https://{CJ_DOMAIN}/click-{PID}-{LINK_ID}?url={ENC_URL}&sid={SUB_ID}
- * Route 3 - Walmart Direct (Impact):  walmart.com -> https://{IMP_DOMAIN}/c/{ACCT}/{AD}/{CAMP}?u={ENC_URL}&subId1={SUB_ID}
- * Route 4 - Fallback (Sovrn):         other retail domains -> https://sovrn.co?key={SOVRN_KEY}&u={ENC_URL}&cuid={SUB_ID}
+ * Route 1 - Amazon Direct:        amazon.com  -> tag=cheapass00-20 + ascsubtag={SUB_ID}
+ * Route 2 - Woot via CJ:          woot.com    -> https://{CJ_DOMAIN}/click-{PID}-{LINK_ID}?url={ENC_URL}&sid={SUB_ID}
+ * Route 3 - Walmart via Impact:   walmart.com -> https://{IMP_DOMAIN}/c/{ACCT_ID}/{AD_ID}/{CAMP_ID}?u={ENC_URL}&subId1={SUB_ID}
+ *            Fallback while Impact is disabled: Sovrn (if enabled) else clean canonical URL.
+ * Route 4 - Awin (allowlist):     mapped domains -> https://www.awin1.com/cread.php?awinmid={MID}&awinaffid={AFF_ID}&clickref={SUB_ID}&ued={ENC_URL}
+ * Route 5 - Sovrn fallback:       all other retail domains -> https://sovrn.co?key={SOVRN_KEY}&u={ENC_URL}&cuid={SUB_ID}
+ *
+ * Secrets (CJ/Impact/Awin/Sovrn ids) are read from process.env, merged with
+ * ~/.config/cheapass-engine/affiliates.env (chmod 600, gitignored) when present. Never printed.
  */
 
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const DEFAULT_CONFIG_PATH = path.resolve(__dirname, '..', 'config', 'affiliate-router.json');
+const AFFILIATES_ENV_PATH = path.join(os.homedir(), '.config', 'cheapass-engine', 'affiliates.env');
 
 export function loadRouterConfig(configPath = DEFAULT_CONFIG_PATH) {
   return JSON.parse(fs.readFileSync(configPath, 'utf8'));
+}
+
+export function loadAffiliateEnv(envPath = AFFILIATES_ENV_PATH, base = process.env) {
+  const merged = { ...base };
+  try {
+    for (const line of fs.readFileSync(envPath, 'utf8').split(/\r?\n/)) {
+      const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);
+      if (m && m[2] && merged[m[1]] === undefined) merged[m[1]] = m[2].replace(/^['"]|['"]$/g, '');
+    }
+  } catch {
+    /* no affiliates.env yet: fine */
+  }
+  return merged;
 }
 
 export function formatSubId(channel, placement, dealId) {
@@ -55,7 +75,20 @@ function hostMatches(hostname, patterns = []) {
   });
 }
 
-export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), env = process.env) {
+function sovrnRoute(cleanUrl, subId, sovrn, env, route) {
+  const key = env[sovrn.key_env || 'SOVRN_KEY'];
+  if (sovrn.enabled && key) {
+    return {
+      url: `https://sovrn.co?key=${encodeURIComponent(key)}&u=${encodeURIComponent(cleanUrl)}&cuid=${encodeURIComponent(subId)}`,
+      network: 'sovrn',
+      route,
+      sub_id: subId,
+    };
+  }
+  return null;
+}
+
+export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), env = loadAffiliateEnv()) {
   const cleanUrl = canonicalizeUrl(rawUrl, config.strip_params || []);
   const u = new URL(cleanUrl);
   const host = u.hostname.toLowerCase();
@@ -63,6 +96,7 @@ export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), en
   const encUrl = encodeURIComponent(cleanUrl);
   const encSubId = encodeURIComponent(subId);
 
+  // Route 1: Amazon
   if (hostMatches(host, routes.amazon?.domains || ['amazon.com', 'www.amazon.com'])) {
     if (!routes.amazon?.enabled) {
       return { url: cleanUrl, network: 'raw', route: 'route1_amazon_disabled', sub_id: subId };
@@ -72,6 +106,7 @@ export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), en
     return { url: u.toString(), network: 'amazon', route: 'route1_amazon_direct', sub_id: subId };
   }
 
+  // Route 2: Woot via CJ
   if (hostMatches(host, routes.woot_cj?.domains || ['woot.com', '*.woot.com'])) {
     const r = routes.woot_cj || {};
     const domain = env[r.cj_domain_env || 'CJ_DOMAIN'];
@@ -88,6 +123,7 @@ export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), en
     return { url: cleanUrl, network: 'woot_raw', route: 'route2_woot_pending_cj', sub_id: subId };
   }
 
+  // Route 3: Walmart via Impact (fallback: Sovrn if enabled, else clean canonical URL)
   if (hostMatches(host, routes.walmart_impact?.domains || ['walmart.com', 'www.walmart.com'])) {
     const r = routes.walmart_impact || {};
     const domain = env[r.imp_domain_env || 'IMPACT_DOMAIN'];
@@ -102,20 +138,32 @@ export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), en
         sub_id: subId,
       };
     }
+    const viaSovrn = sovrnRoute(cleanUrl, subId, routes.sovrn || {}, env, 'route3_walmart_sovrn_fallback');
+    if (viaSovrn) return viaSovrn;
     return { url: cleanUrl, network: 'walmart_raw', route: 'route3_walmart_pending_impact', sub_id: subId };
   }
 
-  const sovrn = routes.sovrn || {};
-  const sovrnKey = env[sovrn.key_env || 'SOVRN_KEY'];
-  if (sovrn.enabled && sovrnKey) {
-    return {
-      url: `https://sovrn.co?key=${encodeURIComponent(sovrnKey)}&u=${encUrl}&cuid=${encSubId}`,
-      network: 'sovrn',
-      route: 'route4_sovrn_fallback',
-      sub_id: subId,
-    };
+  // Route 4: Awin select merchants (domain allowlist -> merchant id)
+  const awin = routes.awin || {};
+  const awinMids = awin.merchants || {};
+  const awinDomain = Object.keys(awinMids).find((d) => hostMatches(host, [d, `*.${d}`]));
+  if (awin.enabled && awinDomain) {
+    const affId = env[awin.aff_id_env || 'AWIN_AFF_ID'];
+    const mid = awinMids[awinDomain];
+    if (affId && mid) {
+      return {
+        url: `https://www.awin1.com/cread.php?awinmid=${encodeURIComponent(mid)}&awinaffid=${encodeURIComponent(affId)}&clickref=${encSubId}&ued=${encUrl}`,
+        network: 'awin',
+        route: 'route4_awin',
+        sub_id: subId,
+      };
+    }
   }
-  return { url: cleanUrl, network: 'raw', route: 'route4_raw_fallback', sub_id: subId };
+
+  // Route 5: Sovrn fallback
+  const viaSovrn = sovrnRoute(cleanUrl, subId, routes.sovrn || {}, env, 'route5_sovrn_fallback');
+  if (viaSovrn) return viaSovrn;
+  return { url: cleanUrl, network: 'raw', route: 'route5_raw_fallback', sub_id: subId };
 }
 
 function runSelfTest() {
@@ -126,6 +174,13 @@ function runSelfTest() {
     'https://www.amazon.com/dp/B0D9'
   );
 
+  // Config as shipped: only Amazon is live.
+  assert.equal(cfg.routes.amazon.enabled, true);
+  assert.equal(cfg.routes.woot_cj.enabled, false);
+  assert.equal(cfg.routes.walmart_impact.enabled, false);
+  assert.equal(cfg.routes.awin.enabled, false);
+  assert.equal(cfg.routes.sovrn.enabled, false);
+
   const amz = routeAffiliateUrl('https://www.amazon.com/dp/B0D9?ref=abc&tag=other-20', 'fix_zigbee_003', cfg, {});
   assert.equal(amz.network, 'amazon');
   assert.ok(amz.url.includes('tag=cheapass00-20'));
@@ -134,9 +189,16 @@ function runSelfTest() {
   const wootOff = routeAffiliateUrl('https://computers.woot.com/offers/test-1?utm_campaign=x', 'wootsub_promo_042', cfg, {});
   assert.equal(wootOff.url, 'https://computers.woot.com/offers/test-1');
 
+  // Walmart disabled + Sovrn disabled -> clean canonical URL.
+  const wmOff = routeAffiliateUrl('https://www.walmart.com/ip/12345?irgwc=1&utm_source=x', 'ig_bio_042', cfg, {});
+  assert.equal(wmOff.url, 'https://www.walmart.com/ip/12345');
+  assert.equal(wmOff.route, 'route3_walmart_pending_impact');
+
   const liveCfg = structuredClone(cfg);
   liveCfg.routes.woot_cj.enabled = true;
   liveCfg.routes.walmart_impact.enabled = true;
+  liveCfg.routes.awin.enabled = true;
+  liveCfg.routes.awin.merchants = { 'ugreen.com': '12345' };
   liveCfg.routes.sovrn.enabled = true;
   const fakeEnv = {
     CJ_DOMAIN: 'www.anrdoezrs.net',
@@ -146,6 +208,7 @@ function runSelfTest() {
     IMPACT_ACCT: '333',
     IMPACT_AD: '444',
     IMPACT_CAMP: '555',
+    AWIN_AFF_ID: '999',
     SOVRN_KEY: 'abckey',
   };
 
@@ -161,13 +224,29 @@ function runSelfTest() {
     'https://goto.walmart.com/c/333/444/555?u=https%3A%2F%2Fwww.walmart.com%2Fip%2F12345&subId1=ig_bio_042'
   );
 
+  // Walmart disabled but Sovrn enabled -> Sovrn fallback.
+  const wmSovrnCfg = structuredClone(liveCfg);
+  wmSovrnCfg.routes.walmart_impact.enabled = false;
+  const wmSovrn = routeAffiliateUrl('https://www.walmart.com/ip/12345', 'ig_bio_042', wmSovrnCfg, fakeEnv);
+  assert.equal(wmSovrn.route, 'route3_walmart_sovrn_fallback');
+  assert.equal(
+    wmSovrn.url,
+    'https://sovrn.co?key=abckey&u=https%3A%2F%2Fwww.walmart.com%2Fip%2F12345&cuid=ig_bio_042'
+  );
+
+  const awinOn = routeAffiliateUrl('https://www.ugreen.com/products/x?utm_medium=s', 'fix_nas_007', liveCfg, fakeEnv);
+  assert.equal(
+    awinOn.url,
+    'https://www.awin1.com/cread.php?awinmid=12345&awinaffid=999&clickref=fix_nas_007&ued=https%3A%2F%2Fwww.ugreen.com%2Fproducts%2Fx'
+  );
+
   const sovrnOn = routeAffiliateUrl('https://www.newegg.com/p/N82E168?utm_medium=social', 'wootsub_promo_099', liveCfg, fakeEnv);
   assert.equal(
     sovrnOn.url,
     'https://sovrn.co?key=abckey&u=https%3A%2F%2Fwww.newegg.com%2Fp%2FN82E168&cuid=wootsub_promo_099'
   );
 
-  console.log('AFFILIATE_ROUTER_TESTS_PASS routes=4 sub_ids=4');
+  console.log('AFFILIATE_ROUTER_TESTS_PASS routes=5 sub_ids=5 walmart_fallback=ok');
 }
 
 if (process.argv.includes('--test')) {
@@ -178,9 +257,10 @@ if (process.argv.includes('--test')) {
     const payload = JSON.parse(fs.readFileSync(0, 'utf8'));
     const cfgPath = args[1] || DEFAULT_CONFIG_PATH;
     const cfg = loadRouterConfig(cfgPath);
+    const env = loadAffiliateEnv();
     const out = payload.map((item) => ({
       id: item.id,
-      ...routeAffiliateUrl(item.url, item.sub_id, cfg),
+      ...routeAffiliateUrl(item.url, item.sub_id, cfg, env),
     }));
     process.stdout.write(JSON.stringify(out));
   } else {

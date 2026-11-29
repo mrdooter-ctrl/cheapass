@@ -15,7 +15,7 @@ Amazon rows ("source": "amazon", "asin"): never store or show a price (Amazon ru
 _amazon tag plus the UTM fields in _amazon.utm. Optional "faq": [[q, a], ...] in the meta line adds a
 visible FAQ block and FAQPage schema.
 """
-import json, re, html, datetime, pathlib, urllib.parse, sys, subprocess
+import json, re, html, datetime, pathlib, urllib.parse, sys, subprocess, os
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "_src"  # underscore: GitHub Pages does not publish it
@@ -258,6 +258,12 @@ def render_bio(c):
 
         card_cls = "bio-card is-trap" if is_trap else "bio-card"
         primary_cls = "" if is_trap else "cta"
+        # Non-Amazon trap cards only: private-audit style price-history link (no Amazon prices involved).
+        hist_link = ""
+        if is_trap and src_net != "amazon" and d.get("product"):
+            q = urllib.parse.quote(d.get("product", ""), safe="")
+            hist_link = (f'<a href="https://pricehistory.app/?search={q}" rel="nofollow noopener" '
+                         f'target="_blank">Verify price history</a>')
         parts.append(
             f'<article id="{did}" class="{card_cls}" data-tags="{html.escape(tag_str)}" data-id="{did}">'
             f'<div class="bio-top"><span><span class="bio-num">#{did}</span> &middot; {html.escape(d.get("category", ""))} &middot; {html.escape(d.get("condition", ""))}</span>'
@@ -265,7 +271,7 @@ def render_bio(c):
             f'<h2 style="margin:.25em 0 .2em;font-size:1.08em">{html.escape(d.get("product", ""))}</h2>'
             f'{price_html}'
             f'<p style="margin:4px 0"><small><b>4-Point Audit:</b> {html.escape(d.get("audit_note", ""))} ({html.escape(d.get("compare_note", ""))})</small></p>'
-            f'<div class="bio-actions">{alt_btn}<a class="{primary_cls}" href="{html.escape(main_href)}" rel="sponsored nofollow">{main_cta}</a></div>'
+            f'<div class="bio-actions">{alt_btn}<a class="{primary_cls}" href="{html.escape(main_href)}" rel="sponsored nofollow">{main_cta}</a>{hist_link}</div>'
             f'</article>'
         )
 
@@ -399,8 +405,11 @@ def build_page(c, src):
     verify_parts = []  # Verification tags kept in site.json so rebuilds never drop them
     if c.site.get("google_site_verification"):
         verify_parts.append(f'<meta name="google-site-verification" content="{html.escape(c.site["google_site_verification"])}" />')
-    if c.site.get("impact_site_verification"):
-        verify_parts.append(f"<meta name='impact-site-verification' value='{html.escape(c.site['impact_site_verification'])}'>")
+    # Impact.com media-property verification slot: set data/site.json "impact_site_verification"
+    # or env IMPACT_VERIFY_META for a build. Empty value emits nothing.
+    impact_meta = (c.site.get("impact_site_verification") or os.environ.get("IMPACT_VERIFY_META") or "").strip()
+    if impact_meta:
+        verify_parts.append(f"<meta name='impact-site-verification' value='{html.escape(impact_meta)}'>")
     verify = "\n".join(verify_parts)
     analytics = analytics_tags(c.site)
     page = f"""<!doctype html>

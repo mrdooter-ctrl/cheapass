@@ -38,8 +38,15 @@
       "camp_env": "IMPACT_CAMP",
       "domains": ["walmart.com", "www.walmart.com"]
     },
+    "awin": {
+      "enabled": false,
+      "_note": "Phase 2. Add merchant domain -> Awin merchant id here once a programme approves dudcheck.com. AWIN_AFF_ID lives in affiliates.env.",
+      "aff_id_env": "AWIN_AFF_ID",
+      "merchants": {}
+    },
     "sovrn": {
       "enabled": false,
+      "_note": "Keep false until Sovrn clears the dudcheck.com Network Quality review.",
       "key_env": "SOVRN_KEY"
     }
   }

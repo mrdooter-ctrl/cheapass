@@ -19,7 +19,10 @@
    "was": 399.0,
    "checked": "2026-11-28",
    "url": "https://www.unifydrive.com/products/unifydrive-uc250",
-   "amazon": "UnifyDrive UC250 NAS"
+   "amazon": "UnifyDrive UC250 NAS",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.unifydrive.com%2Fproducts%2Funifydrive-uc250"
+   }
   },
   {
    "id": "unifydrive-ut2",
@@ -39,7 +42,10 @@
    "was": 599.0,
    "checked": "2026-11-28",
    "url": "https://www.unifydrive.com/products/unifydrive-ut2-copy",
-   "amazon": "UnifyDrive UT2 portable NAS"
+   "amazon": "UnifyDrive UT2 portable NAS",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.unifydrive.com%2Fproducts%2Funifydrive-ut2-copy"
+   }
   },
   {
    "id": "unifydrive-uc450pro",
@@ -59,7 +65,10 @@
    "was": 1499.0,
    "checked": "2026-11-28",
    "url": "https://www.unifydrive.com/products/unifydrive-uc450-pro",
-   "amazon": "UnifyDrive UC450 Pro NAS"
+   "amazon": "UnifyDrive UC450 Pro NAS",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.unifydrive.com%2Fproducts%2Funifydrive-uc450-pro"
+   }
   },
   {
    "id": "beelink-me-mini",
@@ -79,7 +88,10 @@
    "was": 629.0,
    "checked": "2026-11-28",
    "url": "https://www.bee-link.com/products/beelink-me-mini-n150",
-   "amazon": "Beelink ME mini NAS"
+   "amazon": "Beelink ME mini NAS",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.bee-link.com%2Fproducts%2Fbeelink-me-mini-n150"
+   }
   },
   {
    "id": "gmktec-kb2max",
@@ -98,7 +110,10 @@
    "was": null,
    "checked": "2026-11-28",
    "url": "https://www.gmktec.com/products/gmktec-nucbox-kb2-max-mini-pc-intel®-11th-i5-11320h",
-   "amazon": "GMKtec NucBox KB2 Max"
+   "amazon": "GMKtec NucBox KB2 Max",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.gmktec.com%2Fproducts%2Fgmktec-nucbox-kb2-max-mini-pc-intel%C2%AE-11th-i5-11320h"
+   }
   },
   {
    "id": "gmktec-g3ultra",
@@ -117,7 +132,10 @@
    "was": 369.99,
    "checked": "2026-11-28",
    "url": "https://www.gmktec.com/products/gmktec-nucbox-g3-ultra-mini-pc-intel-pentium-gold-7505",
-   "amazon": "GMKtec NucBox G3 Ultra"
+   "amazon": "GMKtec NucBox G3 Ultra",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.gmktec.com%2Fproducts%2Fgmktec-nucbox-g3-ultra-mini-pc-intel-pentium-gold-7505"
+   }
   },
   {
    "id": "gmktec-m3pro",
@@ -136,7 +154,10 @@
    "was": null,
    "checked": "2026-11-28",
    "url": "https://www.gmktec.com/products/gmktec-nucbox-m3-pro-mini-pc-intel-core-i5-13500h",
-   "amazon": "GMKtec NucBox M3 Pro"
+   "amazon": "GMKtec NucBox M3 Pro",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.gmktec.com%2Fproducts%2Fgmktec-nucbox-m3-pro-mini-pc-intel-core-i5-13500h"
+   }
   },
   {
    "id": "gmktec-m3s",
@@ -155,7 +176,10 @@
    "was": 519.99,
    "checked": "2026-11-28",
    "url": "https://www.gmktec.com/products/gmktec-m3s-intel-core-3-304-mini-pc",
-   "amazon": "GMKtec M3S mini PC"
+   "amazon": "GMKtec M3S mini PC",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.gmktec.com%2Fproducts%2Fgmktec-m3s-intel-core-3-304-mini-pc"
+   }
   },
   {
    "id": "gmktec-m10",
@@ -174,7 +198,10 @@
    "was": 599.99,
    "checked": "2026-11-28",
    "url": "https://www.gmktec.com/products/gmktec-m10-amd-ryzen-5-6600h-mini-pc",
-   "amazon": "GMKtec M10 mini PC"
+   "amazon": "GMKtec M10 mini PC",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.gmktec.com%2Fproducts%2Fgmktec-m10-amd-ryzen-5-6600h-mini-pc"
+   }
   },
   {
    "id": "beelink-eqi",
@@ -193,7 +220,10 @@
    "was": 629.0,
    "checked": "2026-11-28",
    "url": "https://www.bee-link.com/products/beelink-eqi-wildcat-lake",
-   "amazon": "Beelink EQi mini PC"
+   "amazon": "Beelink EQi mini PC",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.bee-link.com%2Fproducts%2Fbeelink-eqi-wildcat-lake"
+   }
   },
   {
    "id": "beelink-eqi-pro",
@@ -212,7 +242,10 @@
    "was": null,
    "checked": "2026-11-24",
    "url": "https://www.bee-link.com/products/beelink-eqi-pro-openclaw-pre-installed",
-   "amazon": "Beelink EQi Pro mini PC"
+   "amazon": "Beelink EQi Pro mini PC",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.bee-link.com%2Fproducts%2Fbeelink-eqi-pro-openclaw-pre-installed"
+   }
   },
   {
    "id": "wd-red-plus-4tb",
@@ -230,7 +263,10 @@
    "was": null,
    "checked": null,
    "url": "https://www.westerndigital.com/products/internal-drives/wd-red-plus-sata-3-5-hdd",
-   "amazon": "WD40EFPX"
+   "amazon": "WD40EFPX",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.westerndigital.com%2Fproducts%2Finternal-drives%2Fwd-red-plus-sata-3-5-hdd"
+   }
   },
   {
    "id": "wd-red-plus-8tb",
@@ -248,7 +284,10 @@
    "was": null,
    "checked": null,
    "url": "https://www.westerndigital.com/products/internal-drives/wd-red-plus-sata-3-5-hdd",
-   "amazon": "WD80EFPX"
+   "amazon": "WD80EFPX",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.westerndigital.com%2Fproducts%2Finternal-drives%2Fwd-red-plus-sata-3-5-hdd"
+   }
   },
   {
    "id": "wd-red-plus-12tb",
@@ -266,7 +305,10 @@
    "was": null,
    "checked": null,
    "url": "https://www.westerndigital.com/products/internal-drives/wd-red-plus-sata-3-5-hdd",
-   "amazon": "WD120EFBX"
+   "amazon": "WD120EFBX",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.westerndigital.com%2Fproducts%2Finternal-drives%2Fwd-red-plus-sata-3-5-hdd"
+   }
   },
   {
    "id": "wd-red-pro-16tb",
@@ -284,7 +326,10 @@
    "was": null,
    "checked": null,
    "url": "https://www.westerndigital.com/products/internal-drives/wd-red-pro-sata-hdd",
-   "amazon": "WD Red Pro 16TB NAS hard drive"
+   "amazon": "WD Red Pro 16TB NAS hard drive",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.westerndigital.com%2Fproducts%2Finternal-drives%2Fwd-red-pro-sata-hdd"
+   }
   },
   {
    "id": "wd-red-pro-20tb",
@@ -302,7 +347,10 @@
    "was": null,
    "checked": null,
    "url": "https://www.westerndigital.com/products/internal-drives/wd-red-pro-sata-hdd",
-   "amazon": "WD Red Pro 20TB NAS hard drive"
+   "amazon": "WD Red Pro 20TB NAS hard drive",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.westerndigital.com%2Fproducts%2Finternal-drives%2Fwd-red-pro-sata-hdd"
+   }
   },
   {
    "id": "wd-red-pro-24tb",
@@ -320,7 +368,10 @@
    "was": null,
    "checked": null,
    "url": "https://www.westerndigital.com/products/internal-drives/wd-red-pro-sata-hdd",
-   "amazon": "WD Red Pro 24TB NAS hard drive"
+   "amazon": "WD Red Pro 24TB NAS hard drive",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.westerndigital.com%2Fproducts%2Finternal-drives%2Fwd-red-pro-sata-hdd"
+   }
   },
   {
    "id": "pcloud-500",
@@ -337,7 +388,10 @@
    "price": 219,
    "was": 279,
    "checked": "2026-11-24",
-   "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html"
+   "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.pcloud.com%2Fcloud-storage-pricing-plans.html"
+   }
   },
   {
    "id": "pcloud-2tb",
@@ -354,7 +408,10 @@
    "price": 499,
    "was": 709,
    "checked": "2026-11-24",
-   "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html"
+   "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.pcloud.com%2Fcloud-storage-pricing-plans.html"
+   }
   },
   {
    "id": "pcloud-10tb",
@@ -371,7 +428,10 @@
    "price": 1499,
    "was": 2799,
    "checked": "2026-11-24",
-   "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html"
+   "url": "https://www.pcloud.com/cloud-storage-pricing-plans.html",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.pcloud.com%2Fcloud-storage-pricing-plans.html"
+   }
   },
   {
    "id": "backblaze-personal",
@@ -388,7 +448,10 @@
    "price": 99,
    "was": null,
    "checked": "2026-11-24",
-   "url": "https://www.backblaze.com/cloud-backup/pricing"
+   "url": "https://www.backblaze.com/cloud-backup/pricing",
+   "tracking_links": {
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.backblaze.com%2Fcloud-backup%2Fpricing"
+   }
   },
   {
    "id": "anker-332-hub",
@@ -403,7 +466,12 @@
    "note": "The safe default: HDMI, one USB-C and two USB-A data ports, plus charging passthrough.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BMXQJFKQ",
+    "keepa": "https://keepa.com/#!product/1-B0BMXQJFKQ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BMXQJFKQ"
+   }
   },
   {
    "id": "ugreen-5in1-hub",
@@ -418,7 +486,12 @@
    "note": "Same five-port layout as the Anker, with 100W passthrough. Buy whichever is cheaper today.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BR3M8XHK",
+    "keepa": "https://keepa.com/#!product/1-B0BR3M8XHK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BR3M8XHK"
+   }
   },
   {
    "id": "ugreen-6in1-hub",
@@ -433,7 +506,12 @@
    "note": "Adds SD and microSD slots and runs HDMI at 4K 60Hz. No charging passthrough.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B093BKWH9N",
+    "keepa": "https://keepa.com/#!product/1-B093BKWH9N",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB093BKWH9N"
+   }
   },
   {
    "id": "ugreen-revodok-7in1",
@@ -448,7 +526,12 @@
    "note": "Gigabit Ethernet port. The pick for a laptop that lives on a desk.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B093FKT9BF",
+    "keepa": "https://keepa.com/#!product/1-B093FKT9BF",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB093FKT9BF"
+   }
   },
   {
    "id": "anker-4port-usb3",
@@ -463,7 +546,12 @@
    "note": "USB-A in, four USB-A out, data only. Four more ports for a box that ran out.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07L32B9C2",
+    "keepa": "https://keepa.com/#!product/1-B07L32B9C2",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07L32B9C2"
+   }
   },
   {
    "id": "sabrent-ec-snve",
@@ -478,7 +566,12 @@
    "note": "Takes NVMe or SATA M.2 drives, 10Gbps, no screwdriver.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08RVC6F9Y",
+    "keepa": "https://keepa.com/#!product/1-B08RVC6F9Y",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08RVC6F9Y"
+   }
   },
   {
    "id": "ugreen-m2-nvme-sata",
@@ -493,7 +586,12 @@
    "note": "UGREEN's version of the same idea: NVMe or SATA, 10Gbps, tool-free.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09C8DPNZJ",
+    "keepa": "https://keepa.com/#!product/1-B09C8DPNZJ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09C8DPNZJ"
+   }
   },
   {
    "id": "dockteck-m2",
@@ -508,7 +606,12 @@
    "note": "Lesser-known brand, same spec sheet: NVMe or SATA, 10Gbps, UASP.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0D2M8FSJ6",
+    "keepa": "https://keepa.com/#!product/1-B0D2M8FSJ6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0D2M8FSJ6"
+   }
   },
   {
    "id": "orico-pwm2",
@@ -523,7 +626,12 @@
    "note": "Aluminum shell, NVMe only. Turns a spare SSD into a fast pocket drive.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BWMTW9WW",
+    "keepa": "https://keepa.com/#!product/1-B0BWMTW9WW",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BWMTW9WW"
+   }
   },
   {
    "id": "ugreen-nvme-toolfree",
@@ -538,7 +646,12 @@
    "note": "NVMe only, tool-free, and listed as working on Thunderbolt ports too.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09T97Z7DM",
+    "keepa": "https://keepa.com/#!product/1-B09T97Z7DM",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09T97Z7DM"
+   }
   },
   {
    "id": "sabrent-ec-uasp",
@@ -553,7 +666,12 @@
    "note": "For the 2.5-inch SSD or laptop drive pulled out of an old machine.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00OJ3UJ2S",
+    "keepa": "https://keepa.com/#!product/1-B00OJ3UJ2S",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00OJ3UJ2S"
+   }
   },
   {
    "id": "tplink-sg105",
@@ -568,7 +686,12 @@
    "note": "Five gigabit ports in a metal box, no fan. Plug it in and forget it exists.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00A128S24",
+    "keepa": "https://keepa.com/#!product/1-B00A128S24",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00A128S24"
+   }
   },
   {
    "id": "tplink-sg105e",
@@ -583,7 +706,12 @@
    "note": "Same box with a web page: VLANs, QoS and port mirroring for tinkering.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00N0OHEMA",
+    "keepa": "https://keepa.com/#!product/1-B00N0OHEMA",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00N0OHEMA"
+   }
   },
   {
    "id": "tplink-sg108",
@@ -598,7 +726,12 @@
    "note": "Eight ports, for when the mini PC, NAS and TV all want a cable.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00A121WN6",
+    "keepa": "https://keepa.com/#!product/1-B00A121WN6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00A121WN6"
+   }
   },
   {
    "id": "netgear-gs305",
@@ -613,7 +746,12 @@
    "note": "The other safe five-port. Pick on price.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07S98YLHM",
+    "keepa": "https://keepa.com/#!product/1-B07S98YLHM",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07S98YLHM"
+   }
   },
   {
    "id": "cablematters-cat6-5pk",
@@ -628,7 +766,12 @@
    "note": "Five snagless 5-foot Cat6 cables. Enough for a switch, a NAS and a mini PC.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00C2DL96W",
+    "keepa": "https://keepa.com/#!product/1-B00C2DL96W",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00C2DL96W"
+   }
   },
   {
    "id": "amazonbasics-cat6-5pk",
@@ -643,7 +786,12 @@
    "note": "Color-coded, so the NAS cable and the router cable stop looking the same.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07RS68QKW",
+    "keepa": "https://keepa.com/#!product/1-B07RS68QKW",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07RS68QKW"
+   }
   },
   {
    "id": "kasa-kp115",
@@ -658,7 +806,12 @@
    "note": "Shows what your server draws, in watts, in an app. Home Assistant can read it.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08LN3C7WK",
+    "keepa": "https://keepa.com/#!product/1-B08LN3C7WK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08LN3C7WK"
+   }
   },
   {
    "id": "kasa-kp125m-2pk",
@@ -673,7 +826,12 @@
    "note": "Energy monitoring plus Matter, so Apple Home, Google and Alexa all see it.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BYGRLRS1",
+    "keepa": "https://keepa.com/#!product/1-B0BYGRLRS1",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BYGRLRS1"
+   }
   },
   {
    "id": "killawatt-p4400",
@@ -688,7 +846,12 @@
    "note": "No Wi-Fi and no account. Plug in, read the watts on the screen.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00009MDBU",
+    "keepa": "https://keepa.com/#!product/1-B00009MDBU",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00009MDBU"
+   }
   },
   {
    "id": "amazon-smart-plug",
@@ -703,7 +866,12 @@
    "note": "Alexa-only on and off. No energy readings, so fine for a lamp, not a server audit.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B089DR29T6",
+    "keepa": "https://keepa.com/#!product/1-B089DR29T6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB089DR29T6"
+   }
   },
   {
    "id": "anker-usbc-strip-300j",
@@ -718,7 +886,12 @@
    "note": "Six outlets plus USB-C charging in a small block. Only 300 joules, so the NAS goes on a UPS.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B8SHPS5B",
+    "keepa": "https://keepa.com/#!product/1-B0B8SHPS5B",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B8SHPS5B"
+   }
   },
   {
    "id": "anker-331-strip",
@@ -733,7 +906,12 @@
    "note": "Six outlets, three USB ports and a flat plug that fits behind a desk.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08YY9X1JV",
+    "keepa": "https://keepa.com/#!product/1-B08YY9X1JV",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08YY9X1JV"
+   }
   },
   {
    "id": "velcro-onewrap-50",
@@ -748,7 +926,12 @@
    "note": "Fifty reusable ties. Undo them when the setup changes, which it will.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B000F5K82A",
+    "keepa": "https://keepa.com/#!product/1-B000F5K82A",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB000F5K82A"
+   }
   },
   {
    "id": "joto-sleeve-4pk",
@@ -763,7 +946,12 @@
    "note": "Zips a bundle of desk cables into one tube.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B015HWXG4M",
+    "keepa": "https://keepa.com/#!product/1-B015HWXG4M",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB015HWXG4M"
+   }
   },
   {
    "id": "envisioned-clips-10",
@@ -778,7 +966,12 @@
    "note": "Sticky clips that stop chargers sliding off the desk. Ties included.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07TXMMNRV",
+    "keepa": "https://keepa.com/#!product/1-B07TXMMNRV",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07TXMMNRV"
+   }
   },
   {
    "id": "sleclean-tray",
@@ -793,7 +986,12 @@
    "note": "Clamp-on steel tray. The power strip and the mess go under the desk, no drilling.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CD88HK1C",
+    "keepa": "https://keepa.com/#!product/1-B0CD88HK1C",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CD88HK1C"
+   }
   },
   {
    "id": "delamu-raceway",
@@ -808,7 +1006,12 @@
    "note": "Adhesive channels that hide cords running down a wall to the outlet.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07GPFDL1K",
+    "keepa": "https://keepa.com/#!product/1-B07GPFDL1K",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07GPFDL1K"
+   }
   },
   {
    "id": "anker-nano-30w",
@@ -826,7 +1029,12 @@
    "note": "Folding plug, one USB-C port, 30W PD. Small enough to live in a laptop bag.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B42T3Y48",
+    "keepa": "https://keepa.com/#!product/1-B0B42T3Y48",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B42T3Y48"
+   }
   },
   {
    "id": "ugreen-nexode-45w-2port",
@@ -844,7 +1052,12 @@
    "note": "Two USB-C ports. 45W from one port, split when both are busy. Charges a MacBook Air at full speed.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B38TWKVR",
+    "keepa": "https://keepa.com/#!product/1-B0B38TWKVR",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B38TWKVR"
+   }
   },
   {
    "id": "anker-240w-cable-2pk",
@@ -862,7 +1075,12 @@
    "note": "Two 6 ft cables rated for 240W, so one cable covers phone, laptop and mini PC.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CCXT4QZR",
+    "keepa": "https://keepa.com/#!product/1-B0CCXT4QZR",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CCXT4QZR"
+   }
   },
   {
    "id": "anker-zolo-240w-braided",
@@ -880,7 +1098,12 @@
    "note": "Braided jacket that survives being stepped on and stuffed in a bag.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0DBTTC2CH",
+    "keepa": "https://keepa.com/#!product/1-B0DBTTC2CH",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0DBTTC2CH"
+   }
   },
   {
    "id": "anker-bio-braided-2pk",
@@ -898,7 +1121,12 @@
    "note": "Braided 240W pair. Buy once, stop hunting for the one good cable.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BY1MX714",
+    "keepa": "https://keepa.com/#!product/1-B0BY1MX714",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BY1MX714"
+   }
   },
   {
    "id": "avlt-thin-client-vesa",
@@ -916,7 +1144,12 @@
    "note": "Adjustable cradle that holds most mini PCs on a monitor back, arm, pole or under a desk.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08G134G6L",
+    "keepa": "https://keepa.com/#!product/1-B08G134G6L",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08G134G6L"
+   }
   },
   {
    "id": "vivo-nuc-bracket",
@@ -934,7 +1167,12 @@
    "note": "Steel bracket on the 75/100 mm VESA holes. Simple, solid, cheap.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07B44VRL2",
+    "keepa": "https://keepa.com/#!product/1-B07B44VRL2",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07B44VRL2"
+   }
   },
   {
    "id": "deal4go-nuc-vesa",
@@ -952,7 +1190,12 @@
    "note": "Replacement-style NUC plate that screws to the monitor or wall and lets the PC slide off.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0F94F6FGY",
+    "keepa": "https://keepa.com/#!product/1-B0F94F6FGY",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0F94F6FGY"
+   }
   },
   {
    "id": "ac-infinity-multifan-s3",
@@ -970,7 +1213,12 @@
    "note": "USB-powered 120mm fan with a speed dial. Lay it beside a mini PC or router running hot in a closet.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00G05A2MU",
+    "keepa": "https://keepa.com/#!product/1-B00G05A2MU",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00G05A2MU"
+   }
   },
   {
    "id": "havit-hv-f2056",
@@ -988,7 +1236,12 @@
    "note": "Metal mesh top, three fans, USB powered. Set the mini PC on it and it runs cooler and quieter.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00NNMB3KS",
+    "keepa": "https://keepa.com/#!product/1-B00NNMB3KS",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00NNMB3KS"
+   }
   },
   {
    "id": "coolertek-n2-pad",
@@ -1006,7 +1259,12 @@
    "note": "Two large slow fans move air with less whine than many small ones.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07VRJCKSC",
+    "keepa": "https://keepa.com/#!product/1-B07VRJCKSC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07VRJCKSC"
+   }
   },
   {
    "id": "sandisk-high-endurance-64",
@@ -1024,7 +1282,12 @@
    "note": "Made for dash cams that write all day, which is close to what a Pi's database does.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07P3D6Y5B",
+    "keepa": "https://keepa.com/#!product/1-B07P3D6Y5B",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07P3D6Y5B"
+   }
   },
   {
    "id": "sandisk-max-endurance-64",
@@ -1042,7 +1305,12 @@
    "note": "The longest-rated SanDisk endurance card. Pick it when you never want to reflash.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B084CJ96GT",
+    "keepa": "https://keepa.com/#!product/1-B084CJ96GT",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB084CJ96GT"
+   }
   },
   {
    "id": "samsung-pro-endurance-64",
@@ -1060,7 +1328,12 @@
    "note": "Samsung's endurance card for cameras that record nonstop, with a long warranty.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09W9XYQCQ",
+    "keepa": "https://keepa.com/#!product/1-B09W9XYQCQ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09W9XYQCQ"
+   }
   },
   {
    "id": "samsung-evo-select-128",
@@ -1078,7 +1351,12 @@
    "note": "A2-rated for quick small reads. Fine for a Pi that mostly reads; less endurance than the cards above.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CWPN662Q",
+    "keepa": "https://keepa.com/#!product/1-B0CWPN662Q",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CWPN662Q"
+   }
   },
   {
    "id": "samsung-fit-plus-128",
@@ -1096,7 +1374,12 @@
    "note": "Tiny stick that stays plugged in. Fast enough to boot TrueNAS, Unraid or a Proxmox installer.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07D7PDLXC",
+    "keepa": "https://keepa.com/#!product/1-B07D7PDLXC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07D7PDLXC"
+   }
   },
   {
    "id": "sandisk-ultra-fit-128",
@@ -1114,7 +1397,12 @@
    "note": "Low-profile stick that sits flush in the back of a mini PC.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BY2WH7QB",
+    "keepa": "https://keepa.com/#!product/1-B0BY2WH7QB",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BY2WH7QB"
+   }
   },
   {
    "id": "cable-matters-cat6-3ft-5pk",
@@ -1132,7 +1420,12 @@
    "note": "Five short snagless cables. Enough to tidy a switch in one go.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00C2CBBAM",
+    "keepa": "https://keepa.com/#!product/1-B00C2CBBAM",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00C2CBBAM"
+   }
   },
   {
    "id": "cable-matters-cat6a-1ft-5pk",
@@ -1150,7 +1443,12 @@
    "note": "Shielded Cat6a, rated 10Gbps. One-foot runs from patch panel to switch.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CBHM34ZL",
+    "keepa": "https://keepa.com/#!product/1-B0CBHM34ZL",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CBHM34ZL"
+   }
   },
   {
    "id": "amazon-basics-cat6-25ft",
@@ -1168,7 +1466,12 @@
    "note": "One long cable to get the server off Wi-Fi.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00N2VIWPY",
+    "keepa": "https://keepa.com/#!product/1-B00N2VIWPY",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00N2VIWPY"
+   }
   },
   {
    "id": "vcelink-cat6-keystone-10pk",
@@ -1186,7 +1489,12 @@
    "note": "UL-listed punch-down jacks with a slim profile. Ten for the price of two at a hardware store.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07PBTSJYT",
+    "keepa": "https://keepa.com/#!product/1-B07PBTSJYT",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07PBTSJYT"
+   }
   },
   {
    "id": "rj45-cable-tester",
@@ -1204,7 +1512,12 @@
    "note": "Lights up each wire pair so you know which end you botched.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08RNDBQRX",
+    "keepa": "https://keepa.com/#!product/1-B08RNDBQRX",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08RNDBQRX"
+   }
   },
   {
    "id": "amazon-basics-surge-790j",
@@ -1222,7 +1535,12 @@
    "note": "Six outlets, circuit breaker, protection light. Boring in the best way.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00TP1C1UC",
+    "keepa": "https://keepa.com/#!product/1-B00TP1C1UC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00TP1C1UC"
+   }
   },
   {
    "id": "belkin-pivot-plug-1080j",
@@ -1240,7 +1558,12 @@
    "note": "Rotating outlets so wall-wart adapters stop blocking each other.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B000JE7GPY",
+    "keepa": "https://keepa.com/#!product/1-B000JE7GPY",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB000JE7GPY"
+   }
   },
   {
    "id": "belkin-wall-mount-usb",
@@ -1258,7 +1581,12 @@
    "note": "Plugs straight into the wall: six outlets and two USB ports with no cable to trip on.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B004CLYJ0U",
+    "keepa": "https://keepa.com/#!product/1-B004CLYJ0U",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB004CLYJ0U"
+   }
   },
   {
    "id": "anker-surge-strip",
@@ -1276,7 +1604,12 @@
    "note": "Surge strip with USB charging ports built in. Check the listing for the outlet count.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07WLCNL6N",
+    "keepa": "https://keepa.com/#!product/1-B07WLCNL6N",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07WLCNL6N"
+   }
   },
   {
    "id": "poniie-pn1500",
@@ -1294,7 +1627,12 @@
    "note": "Plug-through meter that shows watts, volts and kWh. Small enough to leave on one device for a week.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0C7X8M591",
+    "keepa": "https://keepa.com/#!product/1-B0C7X8M591",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0C7X8M591"
+   }
   },
   {
    "id": "kill-a-watt-p4400-w2",
@@ -1312,7 +1650,12 @@
    "note": "The meter everyone recommends. Measure what your server costs per month before you buy a bigger one.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00009MDBU",
+    "keepa": "https://keepa.com/#!product/1-B00009MDBU",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00009MDBU"
+   }
   },
   {
    "id": "fueran-hdmi-dummy-4k",
@@ -1330,7 +1673,12 @@
    "note": "Tricks a headless mini PC or Mac Mini into unlocking full 4K remote desktop resolution without a monitor.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B087PWJ85V",
+    "keepa": "https://keepa.com/#!product/1-B087PWJ85V",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB087PWJ85V"
+   }
   },
   {
    "id": "evanlak-hdmi-dummy-4k60",
@@ -1348,7 +1696,12 @@
    "note": "Aluminum 4K 60Hz EDID emulator. Keeps hardware video acceleration active when no screen is attached.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07YMTMMH5",
+    "keepa": "https://keepa.com/#!product/1-B07YMTMMH5",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07YMTMMH5"
+   }
   },
   {
    "id": "anker-310-usbc-hdmi",
@@ -1366,7 +1719,12 @@
    "note": "Simple aluminum USB-C to HDMI dongle for setting up a BIOS or connecting a laptop to any TV.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07X5VJQ3D",
+    "keepa": "https://keepa.com/#!product/1-B07X5VJQ3D",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07X5VJQ3D"
+   }
   },
   {
    "id": "cablematters-usbc-dp14",
@@ -1384,7 +1742,12 @@
    "note": "Compact USB-C to DisplayPort 1.4 adapter for high-refresh or 4K monitors when HDMI ports are full.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07F17ZHJY",
+    "keepa": "https://keepa.com/#!product/1-B07F17ZHJY",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07F17ZHJY"
+   }
   },
   {
    "id": "amazonbasics-hdmi-3ft",
@@ -1402,7 +1765,12 @@
    "note": "Three-foot braided 4K 60Hz HDMI cable. Just long enough for a mini PC mounted behind the screen.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B075ZTJ9XR",
+    "keepa": "https://keepa.com/#!product/1-B075ZTJ9XR",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB075ZTJ9XR"
+   }
   },
   {
    "id": "plugable-usbc-e2500",
@@ -1420,7 +1788,12 @@
    "note": "Realtek RTL8156B chipset with an attached USB-A tip. Reliable Linux, Proxmox, Windows and macOS support.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B084L4JL9K",
+    "keepa": "https://keepa.com/#!product/1-B084L4JL9K",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB084L4JL9K"
+   }
   },
   {
    "id": "ugreen-usbc-25gbe",
@@ -1438,7 +1811,12 @@
    "note": "Compact aluminum shell that bumps a 1GbE laptop or mini PC up to 2.5Gbps for fast NAS transfers.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CD1FDKT1",
+    "keepa": "https://keepa.com/#!product/1-B0CD1FDKT1",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CD1FDKT1"
+   }
   },
   {
    "id": "anker-powerexpand-25gbe",
@@ -1456,7 +1834,12 @@
    "note": "Braided cord and aluminum body from Anker. Plug-and-play 2.5GbE on modern laptops and mini PCs.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B097N5WJY9",
+    "keepa": "https://keepa.com/#!product/1-B097N5WJY9",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB097N5WJY9"
+   }
   },
   {
    "id": "cablematters-usbc-25gbe",
@@ -1474,7 +1857,12 @@
    "note": "Aluminum heatsink body with braided pigtail built to handle long multi-gigabit backups without throttling.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0DHXLGC92",
+    "keepa": "https://keepa.com/#!product/1-B0DHXLGC92",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0DHXLGC92"
+   }
   },
   {
    "id": "tplink-ue300c-gbe",
@@ -1492,7 +1880,12 @@
    "note": "Standard 1GbE, not 2.5GbE, but tiny, foldable and cheap when you only need a spare wired port.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08HQBC678",
+    "keepa": "https://keepa.com/#!product/1-B08HQBC678",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08HQBC678"
+   }
   },
   {
    "id": "arctic-mx6-4g",
@@ -1510,7 +1903,12 @@
    "note": "Non-conductive, thick enough to resist pump-out on bare mini PC laptop dies. Four grams lasts several builds.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09VDL3CW6",
+    "keepa": "https://keepa.com/#!product/1-B09VDL3CW6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09VDL3CW6"
+   }
   },
   {
    "id": "noctua-nth1",
@@ -1528,7 +1926,12 @@
    "note": "No cure time, non-conductive, easy to clean up. A safe staple for desktops and homelab boxes.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B072JM5HM6",
+    "keepa": "https://keepa.com/#!product/1-B072JM5HM6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB072JM5HM6"
+   }
   },
   {
    "id": "sabrent-m2-heatsink",
@@ -1546,7 +1949,12 @@
    "note": "Copper and aluminum heatsink with thermal tape included. Check height clearance before using inside a mini PC.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07TN2RX2K",
+    "keepa": "https://keepa.com/#!product/1-B07TN2RX2K",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07TN2RX2K"
+   }
   },
   {
    "id": "thermalright-m2-heatsink",
@@ -1564,7 +1972,12 @@
    "note": "Low-cost aluminum cooler with silicone pads to keep a Proxmox or NAS cache SSD from thermal throttling.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0C68J2V98",
+    "keepa": "https://keepa.com/#!product/1-B0C68J2V98",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0C68J2V98"
+   }
   },
   {
    "id": "ifixit-moray-kit",
@@ -1582,7 +1995,12 @@
    "note": "Magnetic case with Phillips, Torx and hex bits that won't strip tiny M.2 standoff screws.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08NWKMT8V",
+    "keepa": "https://keepa.com/#!product/1-B08NWKMT8V",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08NWKMT8V"
+   }
   },
   {
    "id": "sonoff-zbdongle-p",
@@ -1600,7 +2018,12 @@
    "note": "The gold-standard TI CC2652P coordinator with an external antenna. Rock solid on Zigbee2MQTT and ZHA.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09KXTCMSC",
+    "keepa": "https://keepa.com/#!product/1-B09KXTCMSC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09KXTCMSC"
+   }
   },
   {
    "id": "sonoff-zbdongle-e",
@@ -1618,7 +2041,12 @@
    "note": "Silicon Labs EFR32MG21 chip in an aluminum shell. Plug-and-play with Home Assistant ZHA.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B6P22YJC",
+    "keepa": "https://keepa.com/#!product/1-B0B6P22YJC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B6P22YJC"
+   }
   },
   {
    "id": "tplink-ub500-bt",
@@ -1636,7 +2064,12 @@
    "note": "Adds Linux-supported Bluetooth to a mini PC or Pi for tracking temperature sensors and SwitchBot gear.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09DMP6T22",
+    "keepa": "https://keepa.com/#!product/1-B09DMP6T22",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09DMP6T22"
+   }
   },
   {
    "id": "amazonbasics-usb2-ext-6ft",
@@ -1654,7 +2087,12 @@
    "note": "Mandatory cheap fix: moves a Zigbee stick away from noisy USB 3.0 ports so sensors stop dropping offline.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00NH136GE",
+    "keepa": "https://keepa.com/#!product/1-B00NH136GE",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00NH136GE"
+   }
   },
   {
    "id": "ugreen-usb-ext-6ft",
@@ -1672,7 +2110,12 @@
    "note": "Plug into a USB 2.0 port to lift a Zigbee or Bluetooth stick out of a metal cabinet or behind a rack.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00P0NKVSQ",
+    "keepa": "https://keepa.com/#!product/1-B00P0NKVSQ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00P0NKVSQ"
+   }
   },
   {
    "id": "sabrent-ec-sshd",
@@ -1690,7 +2133,12 @@
    "note": "Plug any bare 2.5-inch SATA SSD or laptop drive straight into USB without screwing it into a case.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B011M8YQ70",
+    "keepa": "https://keepa.com/#!product/1-B011M8YQ70",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB011M8YQ70"
+   }
   },
   {
    "id": "startech-usb3-sata",
@@ -1708,7 +2156,12 @@
    "note": "UASP-capable SATA adapter with StarTech reliability. Great for imaging Linux drives and wiping old SSDs.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00HJZJI84",
+    "keepa": "https://keepa.com/#!product/1-B00HJZJI84",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00HJZJI84"
+   }
   },
   {
    "id": "anker-usbc-sd-reader",
@@ -1726,7 +2179,12 @@
    "note": "Compact USB-C reader with full SD and microSD slots. Fast for flashing Home Assistant or unloading cameras.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07NW8RPYN",
+    "keepa": "https://keepa.com/#!product/1-B07NW8RPYN",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07NW8RPYN"
+   }
   },
   {
    "id": "ugreen-usbc-sd-reader",
@@ -1744,7 +2202,12 @@
    "note": "Reads SD and microSD simultaneously over 5Gbps USB-C. Works on laptops, tablets and phones.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07N6BMQTZ",
+    "keepa": "https://keepa.com/#!product/1-B07N6BMQTZ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07N6BMQTZ"
+   }
   },
   {
    "id": "sandisk-mobilemate-microsd",
@@ -1762,7 +2225,12 @@
    "note": "Thumb-sized USB-A reader built for fast UHS-I microSD writes. Keep one in the homelab drawer.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07G5JV2B5",
+    "keepa": "https://keepa.com/#!product/1-B07G5JV2B5",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07G5JV2B5"
+   }
   },
   {
    "id": "samsung-t7-shield-1tb",
@@ -1781,7 +2249,12 @@
    "note": "IP65 rugged rubber shell, sustained writes without early throttling. Entry tier for documents and photo dumps.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09VLK9W3S",
+    "keepa": "https://keepa.com/#!product/1-B09VLK9W3S",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09VLK9W3S"
+   }
   },
   {
    "id": "samsung-t7-shield-2tb",
@@ -1800,7 +2273,12 @@
    "note": "Double the capacity of the 1TB usually at a better price per TB. Best balance for most buyers.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09VLJK9FP",
+    "keepa": "https://keepa.com/#!product/1-B09VLJK9FP",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09VLJK9FP"
+   }
   },
   {
    "id": "samsung-t7-shield-4tb",
@@ -1819,7 +2297,12 @@
    "note": "Holds an entire family photo library plus VM snapshots in one pocketable rugged drive.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BKPV953L",
+    "keepa": "https://keepa.com/#!product/1-B0BKPV953L",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BKPV953L"
+   }
   },
   {
    "id": "crucial-x9-pro-1tb",
@@ -1838,7 +2321,12 @@
    "note": "Anodized aluminum shell, smaller than a credit card, IP55 rated. Easy carry for a laptop bag.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0C9WKGXHD",
+    "keepa": "https://keepa.com/#!product/1-B0C9WKGXHD",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0C9WKGXHD"
+   }
   },
   {
    "id": "crucial-x9-pro-2tb",
@@ -1857,7 +2345,12 @@
    "note": "Same tiny aluminum footprint with 2TB of sustained TLC speed. Pick whichever of X9 Pro or T7 Shield is cheaper today.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CCYJ5S1P",
+    "keepa": "https://keepa.com/#!product/1-B0CCYJ5S1P",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CCYJ5S1P"
+   }
   },
   {
    "id": "crucial-x9-pro-4tb",
@@ -1876,7 +2369,12 @@
    "note": "4TB in a pocket-sized aluminum brick with zero moving parts.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CCYHX452",
+    "keepa": "https://keepa.com/#!product/1-B0CCYHX452",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CCYHX452"
+   }
   },
   {
    "id": "crucial-p3-plus-1tb",
@@ -1895,7 +2393,12 @@
    "note": "Single-sided and cool-running, so it fits tight mini PCs easily. Entry capacity for OS plus light containers.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B25NXWC7",
+    "keepa": "https://keepa.com/#!product/1-B0B25NXWC7",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B25NXWC7"
+   }
   },
   {
    "id": "crucial-p3-plus-2tb",
@@ -1914,7 +2417,12 @@
    "note": "Doubles capacity and TBW endurance over 1TB while staying cool in compact cases.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BYW8FLKN",
+    "keepa": "https://keepa.com/#!product/1-B0BYW8FLKN",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BYW8FLKN"
+   }
   },
   {
    "id": "crucial-p3-plus-4tb",
@@ -1933,7 +2441,12 @@
    "note": "Packs 4TB into one M.2 slot for silent all-SSD boxes like the Beelink ME mini.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CCNCW5QX",
+    "keepa": "https://keepa.com/#!product/1-B0CCNCW5QX",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CCNCW5QX"
+   }
   },
   {
    "id": "wd-sn850x-1tb",
@@ -1952,7 +2465,12 @@
    "note": "Real TLC flash + DRAM cache: holds up far better than QLC under constant Proxmox VM writes.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B7CKVMRV",
+    "keepa": "https://keepa.com/#!product/1-B0B7CKVMRV",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B7CKVMRV"
+   }
   },
   {
    "id": "wd-sn850x-2tb",
@@ -1971,7 +2489,12 @@
    "note": "High endurance (1,200 TBW) and fast random I/O. The pick if one box runs several VMs and databases.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B7CMZ3QH",
+    "keepa": "https://keepa.com/#!product/1-B0B7CMZ3QH",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B7CMZ3QH"
+   }
   },
   {
    "id": "wd-sn850x-4tb",
@@ -1990,7 +2513,12 @@
    "note": "Top-tier 4TB Gen4 drive with 2,400 TBW endurance and DRAM. Double-sided — check clearance in tight mini PCs.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B7CQ4D1C",
+    "keepa": "https://keepa.com/#!product/1-B0B7CQ4D1C",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B7CQ4D1C"
+   }
   },
   {
    "id": "apc-be425m",
@@ -2009,7 +2537,12 @@
    "note": "Keeps Wi-Fi and a Raspberry Pi up through short flickers. No USB shutdown cable — step up to 600VA+ for a NAS.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B01HDC236Q",
+    "keepa": "https://keepa.com/#!product/1-B01HDC236Q",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB01HDC236Q"
+   }
   },
   {
    "id": "apc-be600m1",
@@ -2028,7 +2561,12 @@
    "note": "Adds a USB data port for automatic NUT/NAS graceful shutdown plus replaceable battery.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B01FWAZEIU",
+    "keepa": "https://keepa.com/#!product/1-B01FWAZEIU",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB01FWAZEIU"
+   }
   },
   {
    "id": "cyberpower-st625u",
@@ -2047,7 +2585,12 @@
    "note": "Eight outlets in a compact strip footprint. Compare price directly against the APC BE600M1.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07GZR9DSK",
+    "keepa": "https://keepa.com/#!product/1-B07GZR9DSK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07GZR9DSK"
+   }
   },
   {
    "id": "apc-be850g2",
@@ -2066,7 +2609,12 @@
    "note": "Enough headroom for a 4-bay NAS, a mini PC and a switch to shut down cleanly together.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B085JJZDFK",
+    "keepa": "https://keepa.com/#!product/1-B085JJZDFK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB085JJZDFK"
+   }
   },
   {
    "id": "cyberpower-cp1500pfclcd",
@@ -2085,7 +2633,12 @@
    "note": "Pure sinewave output, LCD watt readout, and USB NUT support. Step up here if you run a tower server or big NAS.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00429N19W",
+    "keepa": "https://keepa.com/#!product/1-B00429N19W",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00429N19W"
+   }
   },
   {
    "id": "anker-313-10k",
@@ -2104,7 +2657,12 @@
    "note": "Slim, durable everyday pack from Anker. Good entry pick for keeping in a jacket or backpack.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07QXV6N1B",
+    "keepa": "https://keepa.com/#!product/1-B07QXV6N1B",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07QXV6N1B"
+   }
   },
   {
    "id": "anker-zolo-10k-30w",
@@ -2123,7 +2681,12 @@
    "note": "30W fast charging plus a built-in braided USB-C strap cable so you never forget a cord.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CZ9M6X8Q",
+    "keepa": "https://keepa.com/#!product/1-B0CZ9M6X8Q",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CZ9M6X8Q"
+   }
   },
   {
    "id": "iniu-10k-22w",
@@ -2142,7 +2705,12 @@
    "note": "USB-C in/out plus two USB-A ports and a clear battery percentage readout.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07PNL5STG",
+    "keepa": "https://keepa.com/#!product/1-B07PNL5STG",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07PNL5STG"
+   }
   },
   {
    "id": "iniu-20k-22w",
@@ -2161,7 +2729,12 @@
    "note": "Double the capacity for weekend trips or power outages while staying airline-legal.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07QN8TXST",
+    "keepa": "https://keepa.com/#!product/1-B07QN8TXST",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07QN8TXST"
+   }
   },
   {
    "id": "iniu-20k-65w-laptop",
@@ -2180,7 +2753,12 @@
    "note": "Step-up variant if you need full 65W PD output to run a laptop or Steam Deck away from an outlet.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CB1DTFT6",
+    "keepa": "https://keepa.com/#!product/1-B0CB1DTFT6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CB1DTFT6"
+   }
   },
   {
    "id": "ugreen-usb3-switch-2in4out",
@@ -2199,7 +2777,12 @@
    "note": "One button flips four USB 3.0 devices between a work laptop and a homelab mini PC. Monitor switches inputs separately.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B01N6GD9JO",
+    "keepa": "https://keepa.com/#!product/1-B01N6GD9JO",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB01N6GD9JO"
+   }
   },
   {
    "id": "ugreen-usb3-switch-remote",
@@ -2218,7 +2801,12 @@
    "note": "Tuck the switch box out of sight and keep only the tiny wired button on top of your desk.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0C8MSP967",
+    "keepa": "https://keepa.com/#!product/1-B0C8MSP967",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0C8MSP967"
+   }
   },
   {
    "id": "cablematters-usb3-switch",
@@ -2237,7 +2825,12 @@
    "note": "Includes wireless remote and optional USB-C power input for power-hungry webcams or DACs.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B083JKDNRJ",
+    "keepa": "https://keepa.com/#!product/1-B083JKDNRJ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB083JKDNRJ"
+   }
   },
   {
    "id": "ablewe-hdmi-kvm-2port",
@@ -2256,7 +2849,12 @@
    "note": "Switches both HDMI display and USB peripherals between two PCs with one press.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08NVKHRRT",
+    "keepa": "https://keepa.com/#!product/1-B08NVKHRRT",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08NVKHRRT"
+   }
   },
   {
    "id": "ugreen-hdmi-kvm-4k60",
@@ -2275,7 +2873,12 @@
    "note": "Full 4K 60Hz HDMI plus fast USB 3.0 ports and desktop button. Step up here if you switch screens all day.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0DC5ZZMKD",
+    "keepa": "https://keepa.com/#!product/1-B0DC5ZZMKD",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0DC5ZZMKD"
+   }
   },
   {
    "id": "fix-usb2-ext-amazonbasics",
@@ -2294,7 +2897,12 @@
    "note": "USB 2.0 signaling eliminates USB 3.0 2.4GHz broadband noise. Plug into a USB 2.0 port if your host has one.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00NH136GE",
+    "keepa": "https://keepa.com/#!product/1-B00NH136GE",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00NH136GE"
+   }
   },
   {
    "id": "fix-usb2-ext-ugreen",
@@ -2313,7 +2921,12 @@
    "note": "Braided/shielded 6 ft lead. Use strictly on a USB 2.0 host port for Zigbee/Thread radios.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00P0NKVSQ",
+    "keepa": "https://keepa.com/#!product/1-B00P0NKVSQ",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00P0NKVSQ"
+   }
   },
   {
    "id": "fix-sabrent-usb2-hub",
@@ -2332,7 +2945,12 @@
    "note": "No USB 3.0 SuperSpeed lines inside the hub — cleanly isolates Zigbee + Bluetooth sticks from USB 3.0 noise.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00BWF5U0M",
+    "keepa": "https://keepa.com/#!product/1-B00BWF5U0M",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00BWF5U0M"
+   }
   },
   {
    "id": "fix-sonoff-zbdongle-p",
@@ -2351,7 +2969,12 @@
    "note": "TI CC2652P chip with external high-gain antenna. Default choice for Zigbee2MQTT and ZHA.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09KXTCMSC",
+    "keepa": "https://keepa.com/#!product/1-B09KXTCMSC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09KXTCMSC"
+   }
   },
   {
    "id": "fix-sonoff-zbdongle-e",
@@ -2370,7 +2993,12 @@
    "note": "Silicon Labs EFR32MG21 silicon in aluminum housing. Supports ZHA and OpenThread firmware flashes.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B6P22YJC",
+    "keepa": "https://keepa.com/#!product/1-B0B6P22YJC",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B6P22YJC"
+   }
   },
   {
    "id": "fix-tplink-ub500",
@@ -2389,7 +3017,12 @@
    "note": "Linux/Home Assistant supported BLE radio. Keeps Bluetooth scanning separate from your Zigbee coordinator.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B09DMP6T22",
+    "keepa": "https://keepa.com/#!product/1-B09DMP6T22",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB09DMP6T22"
+   }
   },
   {
    "id": "fix-p3-plus-1tb",
@@ -2408,7 +3041,12 @@
    "note": "Flat underside clears stacked Wi-Fi cards and tight mini-PC lids without flexing.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B25NXWC7",
+    "keepa": "https://keepa.com/#!product/1-B0B25NXWC7",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B25NXWC7"
+   }
   },
   {
    "id": "fix-p3-plus-2tb",
@@ -2427,7 +3065,12 @@
    "note": "Single-sided 2TB PCB fits ultra-cramped GMKtec/Beelink slots while doubling capacity.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0BYW8FLKN",
+    "keepa": "https://keepa.com/#!product/1-B0BYW8FLKN",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0BYW8FLKN"
+   }
   },
   {
    "id": "fix-p3-plus-4tb",
@@ -2446,7 +3089,12 @@
    "note": "Confirmed single-sided at 4TB (rare!) — avoids bottom-component crush in slim cases.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CCNCW5QX",
+    "keepa": "https://keepa.com/#!product/1-B0CCNCW5QX",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CCNCW5QX"
+   }
   },
   {
    "id": "fix-sn850x-1tb",
@@ -2465,7 +3113,12 @@
    "note": "Buy the non-heatsink bare version — pre-mounted desktop heatsinks fail mini-PC lid clearance.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B7CKVMRV",
+    "keepa": "https://keepa.com/#!product/1-B0B7CKVMRV",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B7CKVMRV"
+   }
   },
   {
    "id": "fix-sn850x-2tb",
@@ -2484,7 +3137,12 @@
    "note": "2TB SN850X stays single-sided with 1,200 TBW endurance. (Note: 4TB SN850X turns double-sided.)",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0B7CMZ3QH",
+    "keepa": "https://keepa.com/#!product/1-B0B7CMZ3QH",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0B7CMZ3QH"
+   }
   },
   {
    "id": "fix-icepc-graphene-m2",
@@ -2503,7 +3161,12 @@
    "note": "Fits slots where rigid finned heatsinks hit the bottom cover or blower shroud.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08HGF4HKK",
+    "keepa": "https://keepa.com/#!product/1-B08HGF4HKK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08HGF4HKK"
+   }
   },
   {
    "id": "fix-jeyi-igraphene",
@@ -2522,7 +3185,12 @@
    "note": "Flexible 0.5mm-class copper-graphene wraps spread controller heat without adding vertical bulk.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0FQ6R5383",
+    "keepa": "https://keepa.com/#!product/1-B0FQ6R5383",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0FQ6R5383"
+   }
   },
   {
    "id": "fix-bequiet-mc1",
@@ -2541,7 +3209,12 @@
    "note": "Use the slim MC1 (not tall MC1 Pro) only when you verified >=5mm above the M.2 slot.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08YRSZPH8",
+    "keepa": "https://keepa.com/#!product/1-B08YRSZPH8",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08YRSZPH8"
+   }
   },
   {
    "id": "fix-ifixit-moray",
@@ -2560,7 +3233,12 @@
    "note": "Tiny mini-PC bottom-lid and M.2 standoff screws strip fast with kitchen screwdrivers.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08NWKMT8V",
+    "keepa": "https://keepa.com/#!product/1-B08NWKMT8V",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08NWKMT8V"
+   }
   },
   {
    "id": "fix-multifan-s3",
@@ -2579,7 +3257,12 @@
    "note": "Moves air directly across a mini-PC chassis when internal heatsink headroom doesn't exist.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00G05A2MU",
+    "keepa": "https://keepa.com/#!product/1-B00G05A2MU",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00G05A2MU"
+   }
   },
   {
    "id": "fix-plugable-e2500",
@@ -2598,7 +3281,12 @@
    "note": "Proven r/Proxmox fix replacing flaky off-brand 2.5G dongles. Works on both blue USB-A 3.0 and USB-C ports.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B084L4JL9K",
+    "keepa": "https://keepa.com/#!product/1-B084L4JL9K",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB084L4JL9K"
+   }
   },
   {
    "id": "fix-ugreen-25gbe",
@@ -2617,7 +3305,12 @@
    "note": "Metal shell reduces thermal packet drops under sustained Linux/Proxmox backups.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CD1FDKT1",
+    "keepa": "https://keepa.com/#!product/1-B0CD1FDKT1",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CD1FDKT1"
+   }
   },
   {
    "id": "fix-cablematters-25gbe",
@@ -2636,7 +3329,12 @@
    "note": "Reinforced aluminum heatsink body + braided pigtail to relieve strain in tight racks.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0DHXLGC92",
+    "keepa": "https://keepa.com/#!product/1-B0DHXLGC92",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0DHXLGC92"
+   }
   },
   {
    "id": "fix-anker-25gbe",
@@ -2655,7 +3353,12 @@
    "note": "Solid backup 2.5GbE option for Linux/macOS/Windows clients hitting your Proxmox/NAS box.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B097N5WJY9",
+    "keepa": "https://keepa.com/#!product/1-B097N5WJY9",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB097N5WJY9"
+   }
   },
   {
    "id": "fix-cat6a-1ft-5pk",
@@ -2674,7 +3377,12 @@
    "note": "Short pure-copper shielded runs eliminate noisy 2.5G link renegotiation.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CBHM34ZL",
+    "keepa": "https://keepa.com/#!product/1-B0CBHM34ZL",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CBHM34ZL"
+   }
   },
   {
    "id": "fix-usb-ab-cable",
@@ -2693,7 +3401,12 @@
    "note": "New APC BE850G2/BE600M1 boxes often skip the data cable. Plugs into rear USB-B Data Port, NOT top 5V port.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00NH11KIK",
+    "keepa": "https://keepa.com/#!product/1-B00NH11KIK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00NH11KIK"
+   }
   },
   {
    "id": "fix-apc-be600m1",
@@ -2712,7 +3425,12 @@
    "note": "Smallest APC here with real USB-B data port (BE425M & BN650M1 lack data!). Connect rear USB-B for NUT/Synology.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B01FWAZEIU",
+    "keepa": "https://keepa.com/#!product/1-B01FWAZEIU",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB01FWAZEIU"
+   }
   },
   {
    "id": "fix-cyberpower-ec650lcd",
@@ -2731,7 +3449,12 @@
    "note": "Full USB HID support plus front LCD runtime display. Set pollinterval = 15 in ups.conf for rock-solid polling.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00DBAAJQ6",
+    "keepa": "https://keepa.com/#!product/1-B00DBAAJQ6",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00DBAAJQ6"
+   }
   },
   {
    "id": "fix-apc-be850g2",
@@ -2750,7 +3473,12 @@
    "note": "9 outlets + 450W headroom for multi-bay storage + Ubuntu/Proxmox host. Check box for USB-B cable.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B085JJZDFK",
+    "keepa": "https://keepa.com/#!product/1-B085JJZDFK",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB085JJZDFK"
+   }
   },
   {
    "id": "fix-cyberpower-cp850pfclcd",
@@ -2769,7 +3497,12 @@
    "note": "Small pure-sinewave unit prevents Active-PFC server power supplies from dropping mid-switchover.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00429N18S",
+    "keepa": "https://keepa.com/#!product/1-B00429N18S",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00429N18S"
+   }
   },
   {
    "id": "fix-cyberpower-cp1500pfclcd",
@@ -2788,7 +3521,12 @@
    "note": "Step-up tier for multi-node Proxmox + big NAS arrays needing long NUT shutdown windows.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00429N19W",
+    "keepa": "https://keepa.com/#!product/1-B00429N19W",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00429N19W"
+   }
   },
   {
    "id": "fix-avlt-vesa-mount",
@@ -2807,7 +3545,12 @@
    "note": "Clamps onto monitor arm poles, VESA plates, or under desk. Frees desk surface instantly.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08G134G6L",
+    "keepa": "https://keepa.com/#!product/1-B08G134G6L",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08G134G6L"
+   }
   },
   {
    "id": "fix-vivo-vesa-bracket",
@@ -2826,7 +3569,12 @@
    "note": "Low-cost steel plate for standard 75x75 / 100x100mm monitor rear mounts.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B07B44VRL2",
+    "keepa": "https://keepa.com/#!product/1-B07B44VRL2",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB07B44VRL2"
+   }
   },
   {
    "id": "fix-sleclean-tray",
@@ -2845,7 +3593,12 @@
    "note": "Mechanical steel tray holds heavy AC-to-DC bricks without tape sagging or desk drilling.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B0CD88HK1C",
+    "keepa": "https://keepa.com/#!product/1-B0CD88HK1C",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CD88HK1C"
+   }
   },
   {
    "id": "fix-anker-331-strip",
@@ -2864,7 +3617,12 @@
    "note": "Fits inside clamp-on under-desk trays with one clean AC line dropping down a desk leg.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B08YY9X1JV",
+    "keepa": "https://keepa.com/#!product/1-B08YY9X1JV",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB08YY9X1JV"
+   }
   },
   {
    "id": "fix-velcro-50pk",
@@ -2883,7 +3641,12 @@
    "note": "Undoable fabric ties let you swap cables cleanly instead of cutting zip ties near fiber/Cat6.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B000F5K82A",
+    "keepa": "https://keepa.com/#!product/1-B000F5K82A",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB000F5K82A"
+   }
   },
   {
    "id": "fix-joto-sleeves",
@@ -2902,7 +3665,12 @@
    "note": "Zips all power and Ethernet drops into one tidy sleeve (set standing desk to max height before zipping!).",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B015HWXG4M",
+    "keepa": "https://keepa.com/#!product/1-B015HWXG4M",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB015HWXG4M"
+   }
   },
   {
    "id": "fix-cat6-3ft-5pk",
@@ -2921,7 +3689,12 @@
    "note": "Replacing 6 ft / 10 ft patch cords inside a mini-rack removes half the clutter immediately.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B00C2CBBAM",
+    "keepa": "https://keepa.com/#!product/1-B00C2CBBAM",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00C2CBBAM"
+   }
   },
   {
    "id": "fix-hdmi-3ft",
@@ -2940,7 +3713,12 @@
    "note": "Short 3 ft lead loops cleanly behind the monitor without hanging below the bezel.",
    "price": null,
    "was": null,
-   "checked": null
+   "checked": null,
+   "tracking_links": {
+    "camelcamelcamel": "https://camelcamelcamel.com/product/B075ZTJ9XR",
+    "keepa": "https://keepa.com/#!product/1-B075ZTJ9XR",
+    "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB075ZTJ9XR"
+   }
   }
  ],
  "_awin": {
