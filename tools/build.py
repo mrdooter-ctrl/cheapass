@@ -51,8 +51,8 @@ label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1
 .bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}"""
 
 
-def nav(r):
-    return (f'<nav><a class="brand" href="{r}index.html">CheapAss</a> '
+def nav(r, brand="DudCheck"):
+    return (f'<nav><a class="brand" href="{r}index.html">{html.escape(brand)}</a> '
             f'<a href="{r}bio/index.html">Live Bio Feed</a>'
             f'<a href="{r}deals/gmktec.html">GMKtec</a><a href="{r}deals/beelink.html">Beelink</a>'
             f'<a href="{r}deals/unifydrive.html">UnifyDrive</a>'
@@ -375,21 +375,27 @@ def build_page(c, src):
         ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
         schema = '<script type="application/ld+json">' + json.dumps(ld).replace("</", "<\\/") + "</script>"
+    base = (c.site.get("site_base_url") or c.site.get("site_url") or "https://dudcheck.com").rstrip("/")
+    brand = c.site.get("brand_name") or "DudCheck"
+    ebrand = html.escape(brand)
     disclosure = ""
     if has_amazon:
-        disclosure = ('<p class="note">As an Amazon Associate I earn from qualifying purchases. '
+        disclosure = ('<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. '
+                      f'{ebrand} also uses affiliate links for Woot, Walmart, and partner retailers — '
+                      'if you buy through our links, we may earn a commission at no extra cost to you. '
                       f'<b>Picks reviewed: {TODAY.isoformat()}.</b> '
                       'Check Amazon for today\'s price &amp; clippable coupons — prices change by the hour. '
                       '<b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>')
     elif has_products:
-        disclosure = ('<p class="note">Some links on this page may be affiliate links. If you buy '
-                      'through them, CheapAss may earn a commission at no extra cost to you. '
+        disclosure = ('<p class="note"><b>Disclosure:</b> Some links on this page are affiliate links for Amazon, Woot, Walmart, and partner retailers. '
+                      f'If you buy through them, {ebrand} may earn a commission at no extra cost to you. '
                       f'Prices last checked: <b>{checked or "not yet"}</b> on each brand\'s own US store. '
                       'Prices change fast. Check at checkout. '
-                      'As an Amazon Associate, CheapAss earns from qualifying purchases.</p>')
+                      f'As an Amazon Associate, {ebrand} earns from qualifying purchases.</p>')
     canon = ""
-    if c.site.get("site_url"):
-        canon = f'<link rel="canonical" href="{c.site["site_url"].rstrip("/")}/{rel.as_posix()}">'
+    if base:
+        canon_path = "" if rel.as_posix() == "index.html" else rel.as_posix()
+        canon = f'<link rel="canonical" href="{base}/{canon_path}">'
     verify_parts = []  # Verification tags kept in site.json so rebuilds never drop them
     if c.site.get("google_site_verification"):
         verify_parts.append(f'<meta name="google-site-verification" content="{html.escape(c.site["google_site_verification"])}" />')
@@ -413,12 +419,12 @@ def build_page(c, src):
 </style>
 </head>
 <body>
-{nav(r)}
+{nav(r, brand)}
 {community_bar(c.site)}
 {disclosure}
 {body}
 <hr>
-<p><small>CheapAss is a one-person deal list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, CheapAss earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
+<p><small>{ebrand} is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, {ebrand} earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
 </body>
 </html>
 """
@@ -434,9 +440,15 @@ def main():
     for src in sorted(SRC.rglob("*.html")):
         build_page(c, src)
         pages.append(src.relative_to(SRC).as_posix())
-    base = c.site.get("site_url", "").rstrip("/")
-    if base:  # sitemap + robots so search engines find every page
-        urls = "".join(f"<url><loc>{base}/{p}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for p in pages)
+    base = (c.site.get("site_base_url") or c.site.get("site_url") or "https://dudcheck.com").rstrip("/")
+    if base:  # CNAME + sitemap + robots so custom domain deploys & search engines work cleanly
+        host = urllib.parse.urlparse(base).netloc
+        if host:
+            (ROOT / "CNAME").write_text(host + "\n")
+        urls = "".join(
+            f"<url><loc>{base}/" + ("" if p == "index.html" else p) + f"</loc><lastmod>{TODAY.isoformat()}</lastmod></url>"
+            for p in pages
+        )
         (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
         (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
