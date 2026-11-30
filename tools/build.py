@@ -448,7 +448,7 @@ def build_page(c, src):
 {disclosure}
 {body}
 <hr>
-<p><small>{ebrand} is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, {ebrand} earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
+<p><small><a href="{r}about.html">About</a> &middot; <a href="{r}contact.html">Contact</a> &middot; <a href="{r}privacy.html">Privacy Policy</a><br>{ebrand} is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, {ebrand} earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
 {sovrn_snip}</body>
 </html>
 """
@@ -464,6 +464,9 @@ def main():
     for src in sorted(SRC.rglob("*.html")):
         build_page(c, src)
         pages.append(src.relative_to(SRC).as_posix())
+    for extra in ("about.html", "contact.html", "privacy.html"):
+        if (ROOT / extra).is_file() and extra not in pages:
+            pages.append(extra)
     base = (c.site.get("site_base_url") or c.site.get("site_url") or "https://dudcheck.com").rstrip("/")
     if base:  # CNAME + sitemap + robots so custom domain deploys & search engines work cleanly
         host = urllib.parse.urlparse(base).netloc
