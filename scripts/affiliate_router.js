@@ -241,6 +241,38 @@ function runSelfTest() {
     'https://sovrn.co?key=abckey&u=https%3A%2F%2Fwww.walmart.com%2Fip%2F12345&cuid=ig_bio_042'
   );
 
+  // Domain coverage (Dec 1): smile./m. Amazon and amzn.to short links get the tag; any *.walmart.com host is Walmart.
+  for (const raw of ['https://smile.amazon.com/dp/B0D9', 'https://m.amazon.com/dp/B0D9?ref_=x', 'https://amzn.to/3abcXYZ']) {
+    const r = routeAffiliateUrl(raw, 'fix_zigbee_003', cfg, {});
+    assert.equal(r.network, 'amazon', raw);
+    assert.equal(new URL(r.url).searchParams.get('tag'), 'cheapass00-20', raw);
+    assert.equal(new URL(r.url).searchParams.get('ascsubtag'), 'fix_zigbee_003', raw);
+  }
+  assert.equal(routeAffiliateUrl('https://amazon.com.evil.example/dp/B0D9', 'x', cfg, {}).network, 'raw');
+  for (const raw of ['https://walmart.com/ip/1', 'https://www.walmart.com/ip/1', 'https://grocery.walmart.com/ip/1']) {
+    assert.equal(routeAffiliateUrl(raw, 'ig_bio_042', cfg, {}).route, 'route3_walmart_pending_impact', raw);
+  }
+  assert.equal(routeAffiliateUrl('https://notwalmart.com/ip/1', 'x', cfg, {}).route, 'route5_raw_fallback');
+  assert.equal(routeAffiliateUrl('https://grocery.walmart.com/ip/1', 'ig_bio_042', liveCfg, fakeEnv).route, 'route3_walmart_impact');
+
+  // Bad input is refused, never routed.
+  for (const bad of ['', '   ', null, undefined, 'mailto:deals@dudcheck.com', 'javascript:alert(1)', 'JavaScript:void(0)', 'data:text/html,x', 'ftp://amazon.com/x', 'not a url']) {
+    assert.throws(() => routeAffiliateUrl(bad, 'x', cfg, {}), TypeError, String(bad));
+  }
+
+  // Missing subId: link still tagged, no empty ascsubtag/sid/subId1, sub_id is ''.
+  for (const missing of [undefined, null, '']) {
+    const r = routeAffiliateUrl('https://www.amazon.com/dp/B0D9', missing, cfg, {});
+    assert.equal(r.url, 'https://www.amazon.com/dp/B0D9?tag=cheapass00-20');
+    assert.equal(r.sub_id, '');
+  }
+  for (const [raw, net] of [['https://computers.woot.com/offers/t', 'woot_cj'], ['https://www.walmart.com/ip/1', 'walmart_impact'],
+    ['https://www.ugreen.com/p/x', 'awin'], ['https://www.newegg.com/p/x', 'sovrn']]) {
+    const r = routeAffiliateUrl(raw, undefined, liveCfg, fakeEnv);
+    assert.equal(r.network, net, raw);
+    assert.ok(!/undefined|null/.test(r.url), r.url);
+  }
+
   const awinOn = routeAffiliateUrl('https://www.ugreen.com/products/x?utm_medium=s', 'fix_nas_007', liveCfg, fakeEnv);
   assert.equal(
     awinOn.url,
@@ -253,7 +285,7 @@ function runSelfTest() {
     'https://sovrn.co?key=abckey&u=https%3A%2F%2Fwww.newegg.com%2Fp%2FN82E168&cuid=wootsub_promo_099'
   );
 
-  console.log('AFFILIATE_ROUTER_TESTS_PASS routes=5 sub_ids=5 walmart_fallback=ok');
+  console.log('AFFILIATE_ROUTER_TESTS_PASS routes=5 sub_ids=5 walmart_fallback=ok domains=ok bad_input=ok missing_subid=ok');
 }
 
 if (process.argv.includes('--test')) {

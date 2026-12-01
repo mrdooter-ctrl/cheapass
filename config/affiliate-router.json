@@ -21,7 +21,7 @@
     "amazon": {
       "enabled": true,
       "tag": "cheapass00-20",
-      "domains": ["amazon.com", "www.amazon.com", "smile.amazon.com"]
+      "domains": ["amazon.com", "www.amazon.com", "smile.amazon.com", "m.amazon.com", "amzn.to"]
     },
     "woot_cj": {
       "enabled": false,
@@ -36,7 +36,7 @@
       "acct_env": "IMPACT_ACCT",
       "ad_env": "IMPACT_AD",
       "camp_env": "IMPACT_CAMP",
-      "domains": ["walmart.com", "www.walmart.com"]
+      "domains": ["walmart.com", "*.walmart.com"]
     },
     "awin": {
       "enabled": false,
