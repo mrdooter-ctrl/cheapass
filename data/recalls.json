@@ -1,0 +1,6 @@
+{
+ "_readme": "Written by tools/refresh_recalls.py from the Tallyhaus US Product Recalls Feed (Apify). Do not edit by hand. Empty until the first --write run.",
+ "fetched_at": null,
+ "source_label": "Tallyhaus US Product Recalls Feed (CPSC data)",
+ "recalls": []
+}

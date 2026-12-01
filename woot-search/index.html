@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woot Search + $40-Cap Promo Calculator (Free Tool) | DudCheck</title>
+<meta name="description" content="Search Woot by keyword and category, work out what a capped 20%-off promo really saves at checkout, and compare against buying new on Amazon. Free, no login.">
+<link rel="canonical" href="https://dudcheck.com/woot-search/index.html">
+<meta name="google-site-verification" content="91UfakA9Ba9zV5V_xalPakTi9GctIQcD5MZqdWn_8v8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YDYY2TYLDX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-YDYY2TYLDX");document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href*=\"amazon.com\"]");if(a){gtag("event","amazon_outbound_click",{link_url:a.href,page_path:location.pathname});}});</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zkhv4f8n7g");</script>
+<script data-goatcounter="https://dudcheck.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does a capped Woot promo work?", "acceptedAnswer": {"@type": "Answer", "text": "A promo like 20% off up to $40 takes the percentage off your item price until the discount reaches the cap. After that you get the cap and nothing more, so the real percentage off shrinks as the price goes up."}}, {"@type": "Question", "name": "When does a $40 cap start to bite on a 20% promo?", "acceptedAnswer": {"@type": "Answer", "text": "At $200. Below $200 you get the full 20%. Above $200 you still get $40 off, so a $400 item is only 10% off and an $800 item is only 5% off. The calculator works this out for any percentage and cap."}}, {"@type": "Question", "name": "Is a Woot deal always cheaper than buying new?", "acceptedAnswer": {"@type": "Answer", "text": "No. Woot sells a lot of refurbished, open-box and older models. Check the condition, the warranty on the listing and the current price of the new or newer model before you buy. If the saving is small, new is often the better buy."}}, {"@type": "Question", "name": "Does the search box send my query to DudCheck?", "acceptedAnswer": {"@type": "Answer", "text": "No. The search runs in your browser and opens the search engine or store you pick. Site analytics are covered in our Privacy Policy."}}]}</script>
+<style>
+body{font-family:Georgia,serif;max-width:780px;margin:0 auto;padding:14px 16px;background:#fff;color:#111;line-height:1.5}
+h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .tag{color:#555;margin:2px 0 10px}
+.brand{font-weight:bold;color:#111;text-decoration:none} nav{font-size:.9em;margin-bottom:6px;line-height:1.8} nav a{margin-right:10px}
+.comm{font-size:.86em;color:#444;margin:0 0 8px} .comm a{margin-right:8px}
+.note{background:#ffffcc;border:1px solid #cc9;padding:6px 8px;font-size:.86em;margin:6px 0 10px} .sale{background:#111;color:#fff;padding:7px 10px;font-weight:bold;margin:8px 0}
+.complete{background:#f7f7f7;border:1px solid #ddd;padding:10px 12px;margin:14px 0;font-size:.93em}
+.cta{display:inline-block;background:#111;color:#fff !important;padding:5px 10px;border-radius:4px;text-decoration:none;font-family:system-ui,-apple-system,sans-serif;font-size:.84em;font-weight:600;white-space:nowrap}
+.cta:hover{background:#333}
+.wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
+td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
+.was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
+label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}}
+.bio-controls{margin:12px 0 14px}
+.bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+.bio-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.bio-pill{background:#f3f3f3;border:1px solid #ccc;border-radius:999px;padding:5px 11px;font-size:.84em;cursor:pointer;font-family:system-ui,-apple-system,sans-serif}
+.bio-pill.active{background:#111;color:#fff;border-color:#111;font-weight:600}
+.bio-card{border:1px solid #ddd;border-radius:8px;padding:12px 14px;margin:12px 0;background:#fff}
+.bio-card.is-target{outline:2px solid #060;box-shadow:0 0 0 3px rgba(0,102,0,.18)}
+.bio-card.is-trap{border-left:4px solid #b00020}
+.bio-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-family:system-ui,-apple-system,sans-serif;font-size:.82em;margin-bottom:4px}
+.bio-num{font-weight:700;background:#111;color:#fff;padding:2px 7px;border-radius:4px}
+.bio-badge{font-weight:700;color:#060}
+.bio-card.is-trap .bio-badge{color:#b00020}
+.bio-price{margin:6px 0;font-family:system-ui,-apple-system,sans-serif;font-size:.94em}
+.bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="../index.html">DudCheck</a> <a href="../bio/index.html">Live Bio Feed</a><a href="../deals/gmktec.html">GMKtec</a><a href="../deals/beelink.html">Beelink</a><a href="../deals/unifydrive.html">UnifyDrive</a><a href="../guides/cheap-nas.html">NAS guide</a><a href="../guides/mini-pc-homelab.html">Mini PC guide</a><a href="../guides/index.html">All guides</a><a href="../index.html#under-30">Under $30</a><a href="../index.html#ladders">Ladders</a><a href="../index.html#fixes">Fix BOMs</a></nav>
+<p class="comm"><b>Get daily deal drops:</b> <a href="https://x.com/CheapAssHomelab" rel="noopener" target="_blank">X (@CheapAssHomelab)</a></p>
+<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. DudCheck also uses affiliate links for Woot, Walmart, and partner retailers — if you buy through our links, we may earn a commission at no extra cost to you. <b>Picks reviewed: 2026-12-01.</b> Check Amazon for today's price &amp; clippable coupons — prices change by the hour. <b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>
+<h1>Woot search + $40-cap promo calculator</h1>
+<p class="tag">Find the Woot listing, see what the promo really takes off at checkout, then check whether new is the smarter buy.</p>
+<p class="sale">Cyber Monday deals</p>
+<h2 id="search">1. Search Woot</h2>
+<form id="ws-form" onsubmit="return false">
+<label>What are you looking for?<br><input id="ws-q" class="bio-search" type="search" placeholder="e.g. Sennheiser, 2TB NVMe, robot vacuum" autocomplete="off" style="width:100%;max-width:460px"></label>
+<label>Woot section<br><select id="ws-cat" style="font:inherit;padding:6px">
+<option value="woot.com">All of Woot</option>
+<option value="computers.woot.com">Computers</option>
+<option value="electronics.woot.com">Electronics</option>
+<option value="home.woot.com">Home &amp; Kitchen</option>
+<option value="tools.woot.com">Tools &amp; Garden</option>
+<option value="sport.woot.com">Sports</option>
+</select></label>
+<div class="bio-actions">
+<button type="button" class="cta" data-engine="google" style="border:0;cursor:pointer">Search Woot on Google</button>
+<button type="button" class="cta" data-engine="ddg" style="border:0;cursor:pointer">DuckDuckGo</button>
+<button type="button" class="cta" data-engine="bing" style="border:0;cursor:pointer">Bing</button>
+</div>
+</form>
+<p><small>Opens a new tab with a <code>site:woot.com</code> search. Prefer our hand-checked list? Browse the <a href="../bio/index.html">Live Bio Feed</a> by deal number.</small></p>
+
+<h2 id="calculator">2. What the promo really takes off</h2>
+<p>Most Woot promos are a percentage off with a dollar cap. Enter the Woot price and the promo terms from the listing.</p>
+<div class="complete">
+<label>Woot price ($) <input id="c-price" type="number" min="0" step="0.01" inputmode="decimal"></label>
+<label>Promo percent off (%) <input id="c-pct" type="number" min="0" max="100" step="1" value="20"></label>
+<label>Promo cap ($) <input id="c-cap" type="number" min="0" step="1" value="40"></label>
+<label>Shipping ($, 0 if it ships free for you) <input id="c-ship" type="number" min="0" step="0.01" value="0"></label>
+<label>Sales tax (%) <input id="c-tax" type="number" min="0" max="20" step="0.01" value="0"></label>
+<label>Condition <select id="c-cond" style="font:inherit;padding:4px"><option value="new">New</option><option value="refurb">Refurbished</option><option value="open">Open box</option><option value="used">Used</option></select></label>
+<label>Price of the same or newer model, new, at the store you'd use instead ($, optional) <input id="c-alt" type="number" min="0" step="0.01" inputmode="decimal"></label>
+<div id="c-out" class="out" aria-live="polite">Enter a Woot price to see your real checkout cost.</div>
+</div>
+
+<h2 id="pivot">3. Check the new or newer alternative</h2>
+<p>Before you buy a refurb or last year's model, see what the current version costs new. Amazon shows today's price and any clippable coupon on the product page.</p>
+<div class="bio-actions">
+<a id="ws-amz" class="cta" href="https://www.amazon.com/deals?tag=cheapass00-20&amp;ascsubtag=web_wootsearch_pivot" data-tpl="https://www.amazon.com/s?k=DUDCHECKQ&amp;tag=cheapass00-20&amp;ascsubtag=web_wootsearch_pivot" rel="sponsored nofollow" target="_blank">Check Amazon price &amp; coupons &rarr;</a>
+<a id="ws-ccc" href="https://camelcamelcamel.com/" rel="nofollow noopener" target="_blank">Amazon price history (CamelCamelCamel)</a>
+</div>
+<p><small>The Amazon button searches for whatever is in the search box above.</small></p>
+<p class="complete"><b>Common Woot categories, already checked:</b> <a href="../deals/nvme-ssd-variant-ladder.html">NVMe SSD ladder</a> &middot; <a href="../deals/external-ssd-variant-ladder.html">portable SSD ladder</a> &middot; <a href="../deals/ups-battery-backup-variant-ladder.html">UPS ladder</a> &middot; <a href="../guides/mini-pc-homelab.html">mini PC guide</a> &middot; <a href="../index.html#under-30">homelab gear under $30</a>.</p>
+
+<h2>4-point check before you buy on Woot</h2>
+<ol>
+<li><b>Condition:</b> new, refurbished, open box or used. It's in the listing title or the condition line.</li>
+<li><b>Warranty:</b> read who backs it and for how long. Refurb terms differ from new.</li>
+<li><b>Model year:</b> search the exact model number. Woot often clears last year's version.</li>
+<li><b>Real checkout price:</b> run the calculator above with the cap, shipping and tax.</li>
+</ol>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id);};
+function q(){return ($("ws-q").value||"").trim();}
+var engines={google:"https://www.google.com/search?q=",ddg:"https://duckduckgo.com/?q=",bing:"https://www.bing.com/search?q="};
+document.querySelectorAll("[data-engine]").forEach(function(b){b.addEventListener("click",function(){
+  var term="site:"+$("ws-cat").value+(q()?" "+q():"");
+  window.open(engines[b.getAttribute("data-engine")]+encodeURIComponent(term),"_blank","noopener");
+});});
+function syncPivot(){
+  var a=$("ws-amz"),tpl=a.getAttribute("data-tpl"),t=q();
+  if(t){a.href=tpl.replace("DUDCHECKQ",encodeURIComponent(t).replace(/%20/g,"+"));}
+  $("ws-ccc").href=t?"https://camelcamelcamel.com/search?sq="+encodeURIComponent(t):"https://camelcamelcamel.com/";
+}
+$("ws-q").addEventListener("input",syncPivot);
+$("ws-q").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();document.querySelector('[data-engine="google"]').click();}});
+function n(id){var v=parseFloat($(id).value);return isFinite(v)&&v>=0?v:0;}
+function m(v){return "$"+v.toFixed(2);}
+function calc(){
+  var price=n("c-price"),pct=Math.min(n("c-pct"),100),cap=n("c-cap"),ship=n("c-ship"),tax=n("c-tax"),alt=n("c-alt"),cond=$("c-cond").value,o=$("c-out");
+  if(!price){o.textContent="Enter a Woot price to see your real checkout cost.";return;}
+  var full=price*pct/100,disc=cap>0?Math.min(full,cap):full,sub=price-disc,total=sub+sub*tax/100+ship,real=price?disc/price*100:0;
+  var lines=["<b>Checkout total: "+m(total)+"</b> (promo takes "+m(disc)+" off, "+real.toFixed(1)+"% of the Woot price)"];
+  if(cap>0&&pct>0){var kick=cap/(pct/100);
+    lines.push(full>cap?"Cap hit: the promo stops at "+m(cap)+". Above "+m(kick)+" every extra dollar gets no discount.":"Under the cap: you get the full "+pct+"% (the cap starts at "+m(kick)+").");}
+  var verdict="";
+  if(alt>0){var save=alt-total,sp=save/alt*100;
+    if(save<=0){verdict="<b style=\"color:#b00020\">TRAP:</b> costs "+m(-save)+" more than buying new elsewhere.";}
+    else if(cond!=="new"&&sp<15){verdict="<b style=\"color:#b06000\">THIN:</b> saves "+m(save)+" ("+sp.toFixed(1)+"%) for a "+$("c-cond").selectedOptions[0].text.toLowerCase()+" unit. Compare warranties before you buy.";}
+    else{verdict="<b style=\"color:#060\">GOOD:</b> saves "+m(save)+" ("+sp.toFixed(1)+"%) versus buying new elsewhere.";}
+    lines.push(verdict);}
+  else if(cond!=="new"){lines.push("Add the price of the same model new to see if the saving is worth the "+$("c-cond").selectedOptions[0].text.toLowerCase()+" condition.");}
+  o.innerHTML=lines.join("<br>");
+}
+["c-price","c-pct","c-cap","c-ship","c-tax","c-alt","c-cond"].forEach(function(id){$(id).addEventListener("input",calc);$(id).addEventListener("change",calc);});
+syncPivot();calc();
+})();
+</script>
+
+<h2>FAQ</h2>
+<h3>How does a capped Woot promo work?</h3>
+<p>A promo like 20% off up to $40 takes the percentage off your item price until the discount reaches the cap. After that you get the cap and nothing more, so the real percentage off shrinks as the price goes up.</p>
+<h3>When does a $40 cap start to bite on a 20% promo?</h3>
+<p>At $200. Below $200 you get the full 20%. Above $200 you still get $40 off, so a $400 item is only 10% off and an $800 item is only 5% off. The calculator works this out for any percentage and cap.</p>
+<h3>Is a Woot deal always cheaper than buying new?</h3>
+<p>No. Woot sells a lot of refurbished, open-box and older models. Check the condition, the warranty on the listing and the current price of the new or newer model before you buy. If the saving is small, new is often the better buy.</p>
+<h3>Does the search box send my query to DudCheck?</h3>
+<p>No. The search runs in your browser and opens the search engine or store you pick. Site analytics are covered in our Privacy Policy.</p>
+<hr>
+<p><small><a href="../about.html">About</a> &middot; <a href="../contact.html">Contact</a> &middot; <a href="../privacy.html">Privacy Policy</a><br>DudCheck is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, DudCheck earns from qualifying purchases. Page built 2026-12-01.</small></p>
+</body>
+</html>

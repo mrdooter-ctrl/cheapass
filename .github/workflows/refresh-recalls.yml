@@ -1,0 +1,33 @@
+name: Refresh recalls
+# Feeds dudcheck.com/recalls/ from the Tallyhaus US Product Recalls Feed on Apify.
+# Needs repo secret APIFY_TOKEN. Each run is one Apify actor run (costs credit).
+# Manual only until Denis approves the daily schedule; then uncomment the cron.
+on:
+  # schedule:
+  #   - cron: "30 12 * * *"   # daily 7:30 AM ET
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Pull recalls from the Tallyhaus feed
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 tools/refresh_recalls.py --write
+      - name: Rebuild pages
+        run: python3 tools/build.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "cheapass-bot"
+          git config user.email "cheapass-bot@users.noreply.github.com"
+          git add -A recalls data/recalls.json sitemap.xml
+          git diff --cached --quiet || (git commit -m "Recall refresh $(date -u +%F)" && git push)

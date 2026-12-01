@@ -8,6 +8,10 @@ Markers in src pages:
   {{DEALS}} / {{DEALS:<Brand>}}   only real price drops, biggest % first
   {{SEASON}} {{SEASON_NOTE}}      sale heading/note from data/site.json by date
   {{CHECKED_AT}}  {{ROOT}} (relative path to site root)
+  {{ROUTE:<url>|<sub_id>}}       outbound URL wrapped by scripts/affiliate_router.js (attribute-safe)
+  {{RECALLS}}                     recall cards from data/recalls.json + data/recall_replacements.json
+Catalog rows may set "route_url" (wrapped by affiliate_router.js, sub_id web_<group>_<id>) and
+"price_label" (fixed link text for rows that never carry a price, e.g. free software).
 First line of each src page: <!-- {"title": "...", "description": "..."} -->
 A price shows only if checked within 14 days (store feeds) or 45 days (manual).
 Links: manual link in links.json > Amazon product link (rows with "asin") > Awin deep link (brand approved) > plain store URL.
@@ -102,11 +106,19 @@ class Ctx:
         self.links = load("links.json", {})
         self.site = load("site.json", {})
         self.bio = load("bio_deals.json", {})
+        self.recalls = load("recalls.json", {})
+        self.recall_map = load("recall_replacements.json", {})
+        self.routed = route_catalog_urls(self.items)
 
     def url(self, it):
         manual = self.links.get(it["id"], "")
         if manual:
             return manual, True
+        if it.get("route_url"):
+            r = self.routed.get(it["id"]) or {}
+            if r.get("url"):
+                return r["url"], r.get("network") not in RAW_NETWORKS
+            return it["route_url"], False
         if it.get("asin") and self.amazon_tag:
             q = urllib.parse.urlencode({"tag": self.amazon_tag, **self.amazon_utm, **it.get("utm", {})})
             return f"https://www.amazon.com/dp/{it['asin']}?{q}", True
@@ -132,6 +144,8 @@ class Ctx:
 
 
 def price_cell(c, it):
+    if it.get("price_label"):
+        return c.link(it, it["price_label"])
     if it.get("source") == "amazon":
         return c.link(it, "Check Amazon price & coupons \u2192", cls="cta")
     if not fresh(it):
@@ -174,13 +188,17 @@ def season(c):
     return {"heading": "This week's price drops", "note": ""}
 
 
-def route_bio_urls(bio_data):
-    requests = []
-    for d in bio_data.get("deals", []):
-        if d.get("url"):
-            requests.append({"id": f"main_{d['deal_id']}", "url": d["url"], "sub_id": d.get("sub_id", f"ig_bio_{d['deal_id']}")})
-        if d.get("alt_url"):
-            requests.append({"id": f"alt_{d['deal_id']}", "url": d["alt_url"], "sub_id": d.get("alt_sub_id", f"ig_bio_{d['deal_id']}_alt")})
+RAW_NETWORKS = ("raw", "woot_raw", "walmart_raw")
+ROUTE_RE = re.compile(r"\{\{ROUTE:([^|}]+)\|([\w-]+)\}\}")
+GOV_HOSTS = ("cpsc.gov", "saferproducts.gov", "fda.gov", "usda.gov", "fsis.usda.gov")
+
+
+def sub_id(*parts):
+    return "_".join(re.sub(r"[^a-z0-9]+", "_", str(p).lower()).strip("_") or "na" for p in parts)
+
+
+def router_batch(requests):
+    """Wrap URLs through scripts/affiliate_router.js --batch. Returns {id: {url, network, route, sub_id}}."""
     if not requests:
         return {}
     router_js = ROOT / "scripts" / "affiliate_router.js"
@@ -193,6 +211,158 @@ def route_bio_urls(bio_data):
         check=True,
     )
     return {row["id"]: row for row in json.loads(proc.stdout)}
+
+
+def route_catalog_urls(items):
+    reqs = [{"id": it["id"], "url": it["route_url"], "sub_id": it.get("sub_id") or sub_id("web", it["group"], it["id"])}
+            for it in items if it.get("route_url")]
+    return router_batch(reqs)
+
+
+def route_markers(body):
+    """Replace {{ROUTE:url|sub_id}} with the router's URL (HTML-escaped). Returns (body, any_amazon)."""
+    found = list(ROUTE_RE.finditer(body))
+    if not found:
+        return body, False
+    reqs = [{"id": f"r{n}", "url": html.unescape(m.group(1)), "sub_id": m.group(2)} for n, m in enumerate(found)]
+    routed = router_batch(reqs)
+    amazon = any(r.get("network") == "amazon" for r in routed.values())
+    n = iter(range(len(found)))
+    return ROUTE_RE.sub(lambda m: html.escape(routed[f"r{next(n)}"]["url"]), body), amazon
+
+
+def safe_gov_url(u):
+    try:
+        p = urllib.parse.urlparse(str(u or ""))
+    except ValueError:
+        return ""
+    host = (p.hostname or "").lower()
+    if p.scheme == "https" and any(host == h or host.endswith("." + h) for h in GOV_HOSTS):
+        return str(u)
+    return ""
+
+
+def clip(text, n):
+    t = " ".join(str(text or "").split())
+    return t if len(t) <= n else t[: n - 1].rstrip() + "\u2026"
+
+
+def match_recall(rec, cfg):
+    text = " ".join([str(rec.get("title") or ""), str(rec.get("productDescription") or ""),
+                     " ".join(rec.get("hazards") or [])]).lower()
+    def hit(words):
+        return any(re.search(r"\b" + re.escape(w.lower()) + r"\b", text) for w in words)
+    if hit(cfg.get("no_affiliate_keywords", [])):
+        return None
+    for cat in cfg.get("categories", []):
+        if hit(cat.get("keywords", [])):
+            return cat
+    return None
+
+
+def render_recalls(c):
+    def e(x):  # feed text is untrusted: escape HTML and build markers
+        return html.escape(str(x)).replace("{", "&#123;").replace("}", "&#125;")
+    data, cfg = c.recalls or {}, c.recall_map or {}
+    recs = list(data.get("recalls", []))[: int(cfg.get("max_cards", 40))]
+    cats = cfg.get("categories", [])
+    routed = router_batch([
+        {"id": cat["id"], "url": "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": cat["amazon_query"]}),
+         "sub_id": sub_id("web", "recalls", cat["id"])}
+        for cat in cats if cat.get("amazon_query")])
+    r = "{{ROOT}}"
+    parts = []
+    fetched = data.get("fetched_at")
+    parts.append(f'<p class="tag">Recall feed last updated: <b>{e(fetched or "not yet")}</b>. '
+                 f'Source: {e(data.get("source_label") or "Tallyhaus US Product Recalls Feed (CPSC data)")}.</p>')
+    used = {}
+    cards = []
+    for rec in recs:
+        cat = match_recall(rec, cfg)
+        rid = e(re.sub(r"[^A-Za-z0-9_-]+", "-", str(rec.get("id") or rec.get("recallNumber") or "rc")))
+        tags = (cat["id"] if cat else "other")
+        if cat:
+            used[cat["id"]] = cat
+        official = safe_gov_url(rec.get("url"))
+        hazards = "; ".join(rec.get("hazards") or []) or clip(rec.get("reason"), 240)
+        remedies = "; ".join(rec.get("remedies") or [])
+        rows = [f'<p style="margin:4px 0"><small><b>Hazard:</b> {e(clip(hazards, 260))}</small></p>']
+        if remedies:
+            rows.append(f'<p style="margin:4px 0"><small><b>What to do:</b> {e(clip(remedies, 200))}</small></p>')
+        if rec.get("codeInfo"):
+            rows.append(f'<p style="margin:4px 0"><small><b>Models / codes:</b> {e(clip(rec["codeInfo"], 220))}</small></p>')
+        if rec.get("distribution"):
+            rows.append(f'<p style="margin:4px 0"><small><b>Sold at:</b> {e(clip(rec["distribution"], 180))}</small></p>')
+        actions = []
+        if official:
+            actions.append(f'<a class="cta" href="{e(official)}" rel="nofollow noopener" target="_blank">Read the official recall notice</a>')
+        swap = ""
+        if cat:
+            amz = routed.get(cat["id"], {}).get("url")
+            links = []
+            if amz:
+                links.append(f'<a class="cta" href="{html.escape(amz)}" rel="sponsored nofollow">{html.escape(cat.get("cta_label", "Check Amazon for certified replacements"))} &rarr;</a>')
+            if cat.get("page"):
+                links.append(f'<a href="{r}{html.escape(cat["page"])}">{html.escape(cat.get("page_label", "Our picks"))}</a>')
+            firm = clip(rec.get("firm"), 80)
+            avoid = f' Skip {e(firm)} for this item until the recall notice says the fix is done.' if firm else ""
+            swap = (f'<div class="complete" style="margin:8px 0 0"><small><b>Safer swap checklist ({html.escape(cat["label"])}):</b> '
+                    f'{html.escape(cat["checklist"])}{avoid}</small><div class="bio-actions">{"".join(links)}</div></div>')
+        cards.append(
+            f'<article id="{rid}" class="bio-card is-trap" data-tags="{html.escape(tags)}" data-id="{rid}">'
+            f'<div class="bio-top"><span><span class="bio-num">{e(str(rec.get("date") or ""))}</span> &middot; '
+            f'{e(str(rec.get("agency") or "CPSC"))}'
+            + (f' &middot; Recall {e(str(rec["recallNumber"]))}' if rec.get("recallNumber") else "")
+            + f'</span><span class="bio-badge">{html.escape(cat["label"] if cat else "RECALL")}</span></div>'
+            f'<h2 style="margin:.25em 0 .2em;font-size:1.08em">{e(clip(rec.get("title"), 160))}</h2>'
+            + "".join(rows)
+            + (f'<div class="bio-actions">{"".join(actions)}</div>' if actions else "")
+            + swap + '</article>')
+    if not cards:
+        parts.append('<p class="note">The recall feed has not run yet, so there are no recalls to show. '
+                     'Until it does, search the official list at <a href="https://www.cpsc.gov/Recalls" rel="nofollow noopener">cpsc.gov/Recalls</a>.</p>')
+    else:
+        pills = ['<button class="bio-pill active" data-filter="all">All</button>'] + [
+            f'<button class="bio-pill" data-filter="{html.escape(k)}">{html.escape(v["label"])}</button>' for k, v in used.items()]
+        parts.append('<div class="bio-controls"><input id="bio-search" class="bio-search" type="search" '
+                     'placeholder="Search by brand, product or model number..." aria-label="Search recalls">'
+                     f'<div class="bio-pills">{"".join(pills)}</div></div><div id="bio-list">')
+        parts.extend(cards)
+        parts.append("</div>" + FILTER_JS)
+    b2b = str(cfg.get("b2b_url") or "")
+    bh = (urllib.parse.urlparse(b2b).hostname or "").lower()
+    if b2b.startswith("https://") and (bh == "apify.com" or bh.endswith(".apify.com")):
+        parts.append('<p class="complete"><b>For sellers, QA teams and developers:</b> this list is '
+                     f'<a href="{html.escape(b2b)}" rel="noopener" target="_blank">Powered by Tallyhaus Recall API on Apify</a>. '
+                     'FDA, USDA and CPSC recalls in one feed, with UPCs and only-new alerts.</p>')
+    return "\n".join(parts), bool(cards)
+
+
+def route_bio_urls(bio_data):
+    requests = []
+    for d in bio_data.get("deals", []):
+        if d.get("url"):
+            requests.append({"id": f"main_{d['deal_id']}", "url": d["url"], "sub_id": d.get("sub_id", f"ig_bio_{d['deal_id']}")})
+        if d.get("alt_url"):
+            requests.append({"id": f"alt_{d['deal_id']}", "url": d["alt_url"], "sub_id": d.get("alt_sub_id", f"ig_bio_{d['deal_id']}_alt")})
+    return router_batch(requests)
+
+
+FILTER_JS = (
+    '<script>(function(){var q=document.getElementById("bio-search"),'
+        'pills=document.querySelectorAll(".bio-pill"),cards=document.querySelectorAll(".bio-card"),cur="all";'
+        'function run(){var t=(q?q.value:"").trim().toLowerCase().replace(/^#/,"");'
+        'cards.forEach(function(c){var tags=(c.getAttribute("data-tags")||"").split(/\\s+/),'
+        'txt=c.textContent.toLowerCase(),id=(c.getAttribute("data-id")||"").toLowerCase();'
+        'var okF=(cur==="all")||tags.indexOf(cur)>=0, okQ=!t||txt.indexOf(t)>=0||id===t;'
+        'c.style.display=(okF&&okQ)?"":"none";});}'
+        'function markHash(){var h=location.hash.replace(/^#/,"");cards.forEach(function(c){'
+        'c.classList.toggle("is-target",!!h&&c.id===h);});}'
+        'if(q){q.addEventListener("input",run);}'
+        'pills.forEach(function(b){b.addEventListener("click",function(){pills.forEach(function(x){x.classList.remove("active");});'
+        'b.classList.add("active");cur=b.getAttribute("data-filter");run();});});'
+        'window.addEventListener("hashchange",markHash);markHash();})();</script>'
+)
 
 
 def render_bio(c):
@@ -289,19 +459,7 @@ def render_bio(c):
         )
 
     parts.append(
-        '</div><script>(function(){var q=document.getElementById("bio-search"),'
-        'pills=document.querySelectorAll(".bio-pill"),cards=document.querySelectorAll(".bio-card"),cur="all";'
-        'function run(){var t=(q?q.value:"").trim().toLowerCase().replace(/^#/,"");'
-        'cards.forEach(function(c){var tags=(c.getAttribute("data-tags")||"").split(/\\s+/),'
-        'txt=c.textContent.toLowerCase(),id=(c.getAttribute("data-id")||"").toLowerCase();'
-        'var okF=(cur==="all")||tags.indexOf(cur)>=0, okQ=!t||txt.indexOf(t)>=0||id===t;'
-        'c.style.display=(okF&&okQ)?"":"none";});}'
-        'function markHash(){var h=location.hash.replace(/^#/,"");cards.forEach(function(c){'
-        'c.classList.toggle("is-target",!!h&&c.id===h);});}'
-        'if(q){q.addEventListener("input",run);}'
-        'pills.forEach(function(b){b.addEventListener("click",function(){pills.forEach(function(x){x.classList.remove("active");});'
-        'b.classList.add("active");cur=b.getAttribute("data-filter");run();});});'
-        'window.addEventListener("hashchange",markHash);markHash();})();</script>'
+        '</div>' + FILTER_JS
     )
     return "\n".join(parts)
 
@@ -311,6 +469,11 @@ def render(c, body, r):
     has_bio = "{{BIO_FEED}}" in body
     if has_bio:
         body = body.replace("{{BIO_FEED}}", render_bio(c))
+    has_recalls = "{{RECALLS}}" in body
+    if has_recalls:
+        rc_html, _ = render_recalls(c)
+        body = body.replace("{{RECALLS}}", rc_html)
+    body, routed_amazon = route_markers(body)
 
     def tab(m):
         kind, arg, mode = m.group(1), m.group(2), m.group(3)
@@ -334,7 +497,8 @@ def render(c, body, r):
                 .replace("{{SEASON_NOTE}}", html.escape(s.get("note", "")))
                 .replace("{{CHECKED_AT}}", checked or "not yet")
                 .replace("{{ROOT}}", r))
-    return body, bool(used) or has_bio, checked, any(i.get("source") == "amazon" for i in used) or has_bio
+    return (body, bool(used) or has_bio or has_recalls or routed_amazon, checked,
+            any(i.get("source") == "amazon" for i in used) or has_bio or has_recalls or routed_amazon)
 
 
 def analytics_tags(site):

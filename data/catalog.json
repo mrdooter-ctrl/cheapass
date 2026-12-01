@@ -3719,6 +3719,379 @@
     "keepa": "https://keepa.com/#!product/1-B075ZTJ9XR",
     "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB075ZTJ9XR"
    }
+  },
+  {
+   "id": "pg-film-printer-ecotank",
+   "group": "print_film",
+   "brand": "Epson",
+   "name": "Epson EcoTank wide-format printer (13x19 in)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Epson+EcoTank+wide+format+printer+13x19",
+   "cols": {
+    "Role": "Prints film positives",
+    "Best for": "Shirt-size art up to 13x19 in"
+   },
+   "note": "Refillable tanks keep film runs cheap. Pair with waterproof inkjet film; print a test strip and check density before exposing.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-film-inkjet-film",
+   "group": "print_film",
+   "brand": "",
+   "name": "Waterproof inkjet film for screen printing (13x19 in)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=waterproof+inkjet+film+screen+printing+13x19",
+   "cols": {
+    "Role": "Film positives",
+    "Best for": "Dense, sharp-edged blacks"
+   },
+   "note": "Made to hold heavy ink without pooling. Match the sheet size to your printer.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-film-lightpad",
+   "group": "print_film",
+   "brand": "",
+   "name": "LED light pad (A3 size)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=LED+light+pad+A3+tracing",
+   "cols": {
+    "Role": "Film density check",
+    "Best for": "Spotting thin blacks before exposure"
+   },
+   "note": "Cheap way to catch a weak film before it wastes a coated screen.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-screen-frames",
+   "group": "print_screen",
+   "brand": "",
+   "name": "Pre-stretched aluminum screens, 156 to 160 mesh (20x24 in)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=pre+stretched+aluminum+screen+printing+frame+20x24+156+mesh",
+   "cols": {
+    "Role": "Screens",
+    "Best for": "Everyday one-color shirt work"
+   },
+   "note": "Aluminum stays flat and holds tension longer than wood. Add a 110 for heavy whites and a 230 for detail later.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-screen-emulsion",
+   "group": "print_screen",
+   "brand": "Speedball",
+   "name": "Speedball diazo photo emulsion kit",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Speedball+diazo+photo+emulsion+kit",
+   "cols": {
+    "Role": "Emulsion",
+    "Best for": "Beginners, plastisol and water-based"
+   },
+   "note": "Diazo is forgiving on exposure time. Mix in low light and note the shelf life once sensitized.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-screen-scoop",
+   "group": "print_screen",
+   "brand": "",
+   "name": "Scoop coater (14 in)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=screen+printing+scoop+coater+14+inch",
+   "cols": {
+    "Role": "Coating screens",
+    "Best for": "Even emulsion layers"
+   },
+   "note": "Pick a coater a little narrower than the inside of your frame.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-screen-exposure",
+   "group": "print_screen",
+   "brand": "",
+   "name": "UV LED exposure unit for screen printing",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=UV+LED+exposure+unit+screen+printing",
+   "cols": {
+    "Role": "Burning screens",
+    "Best for": "Repeatable exposure times"
+   },
+   "note": "Steadier than sunlight or a halogen work light. Run an exposure calculator test on the first screen.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-screen-remover",
+   "group": "print_screen",
+   "brand": "",
+   "name": "Emulsion remover and degreaser",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=screen+printing+emulsion+remover+degreaser",
+   "cols": {
+    "Role": "Reclaiming screens",
+    "Best for": "Reusing frames"
+   },
+   "note": "Degrease before coating; most pinholes come from oily mesh.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-press-1color",
+   "group": "print_press",
+   "brand": "",
+   "name": "Tabletop 1-color screen printing press",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=tabletop+1+color+screen+printing+press",
+   "cols": {
+    "Role": "Press",
+    "Best for": "Registered, repeatable prints"
+   },
+   "note": "Holds the screen square to the platen. Look for adjustable off-contact.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-press-squeegee",
+   "group": "print_press",
+   "brand": "",
+   "name": "Squeegee, 70 durometer",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=screen+printing+squeegee+70+durometer",
+   "cols": {
+    "Role": "Printing",
+    "Best for": "General shirt printing"
+   },
+   "note": "70 durometer is the all-rounder. Size it about an inch wider than your design.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-press-adhesive",
+   "group": "print_press",
+   "brand": "",
+   "name": "Pallet adhesive for screen printing",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=screen+printing+pallet+adhesive+spray",
+   "cols": {
+    "Role": "Holding the shirt",
+    "Best for": "Stopping shifts between strokes"
+   },
+   "note": "A light coat is enough. Tape over the platen to keep it clean.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-press-tape",
+   "group": "print_press",
+   "brand": "",
+   "name": "Screen printing tape (2 in)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=screen+printing+tape+2+inch",
+   "cols": {
+    "Role": "Blocking open mesh",
+    "Best for": "Edges and pinholes"
+   },
+   "note": "Tape the inside edges so ink doesn't leak under the frame.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-cure-flash",
+   "group": "print_cure",
+   "brand": "",
+   "name": "Flash dryer for screen printing",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=flash+dryer+screen+printing",
+   "cols": {
+    "Role": "Curing and flashing",
+    "Best for": "Multi-color and plastisol work"
+   },
+   "note": "Lets you flash between colors and fully cure on the press.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-cure-heatpress",
+   "group": "print_cure",
+   "brand": "",
+   "name": "Heat press (15x15 in)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=heat+press+machine+15x15",
+   "cols": {
+    "Role": "Curing and transfers",
+    "Best for": "Small runs and heat transfers"
+   },
+   "note": "Also handles vinyl and DTF transfers. Use a cover sheet when curing ink.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-cure-strips",
+   "group": "print_cure",
+   "brand": "",
+   "name": "Temperature indicator strips (270 to 330°F)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=temperature+indicator+strips+270+330+F",
+   "cols": {
+    "Role": "Cure check",
+    "Best for": "Proving the ink reached temperature"
+   },
+   "note": "Stick one under the print. Cheaper than a reprint.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-cure-thermometer",
+   "group": "print_cure",
+   "brand": "",
+   "name": "Infrared thermometer gun",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=infrared+thermometer+gun",
+   "cols": {
+    "Role": "Quick temperature reads",
+    "Best for": "Checking platen and dryer heat"
+   },
+   "note": "Surface readings only. Use strips to confirm the cure through the ink.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-design-tablet",
+   "group": "print_film",
+   "brand": "Wacom",
+   "name": "Wacom Intuos pen tablet",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Wacom+Intuos+pen+tablet",
+   "cols": {
+    "Role": "Drawing and cleanup",
+    "Best for": "Tracing, lettering, cleaning client art"
+   },
+   "note": "A small tablet is enough for most vector cleanup.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-design-colorimeter",
+   "group": "print_film",
+   "brand": "Calibrite",
+   "name": "Calibrite monitor calibrator (colorimeter)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Calibrite+Display+Plus+HL+colorimeter",
+   "cols": {
+    "Role": "Screen color accuracy",
+    "Best for": "Matching proofs to ink"
+   },
+   "note": "Calibrate before you pick spot colors on screen.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-sw-inkscape",
+   "group": "print_software",
+   "brand": "",
+   "name": "Inkscape",
+   "source": "manual",
+   "url": "https://inkscape.org/",
+   "price_label": "Free download",
+   "cols": {
+    "Role": "Vector artwork, spot-color layers",
+    "Cost": "Free, open source"
+   },
+   "note": "Handles vector cleanup and one layer per spot color.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-sw-gimp",
+   "group": "print_software",
+   "brand": "",
+   "name": "GIMP",
+   "source": "manual",
+   "url": "https://www.gimp.org/",
+   "price_label": "Free download",
+   "cols": {
+    "Role": "Raster editing, halftones",
+    "Cost": "Free, open source"
+   },
+   "note": "Good for cleaning up scans and making halftone bitmaps.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-sw-krita",
+   "group": "print_software",
+   "brand": "",
+   "name": "Krita",
+   "source": "manual",
+   "url": "https://krita.org/",
+   "price_label": "Free download",
+   "cols": {
+    "Role": "Drawing and illustration",
+    "Cost": "Free, open source"
+   },
+   "note": "Pairs well with a pen tablet for hand-drawn art.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-sw-illustrator",
+   "group": "print_software",
+   "brand": "",
+   "name": "Adobe Illustrator",
+   "source": "manual",
+   "url": "https://www.adobe.com/products/illustrator.html",
+   "price_label": "See plans",
+   "cols": {
+    "Role": "Vector artwork, separations",
+    "Cost": "Subscription"
+   },
+   "note": "Industry standard. Most shops and clients send AI or EPS files.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "pg-sw-photoshop",
+   "group": "print_software",
+   "brand": "",
+   "name": "Adobe Photoshop",
+   "source": "manual",
+   "url": "https://www.adobe.com/products/photoshop.html",
+   "price_label": "See plans",
+   "cols": {
+    "Role": "Raster art, simulated-process seps",
+    "Cost": "Subscription"
+   },
+   "note": "Needed for most paid separation plugins.",
+   "price": null,
+   "was": null,
+   "checked": null
   }
  ],
  "_awin": {
