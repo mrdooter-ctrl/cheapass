@@ -52,7 +52,13 @@ export function formatSubId(channel, placement, dealId) {
 }
 
 export function canonicalizeUrl(rawUrl, stripParams = []) {
-  const parsed = new URL(rawUrl);
+  if (typeof rawUrl !== 'string' || !rawUrl.trim()) {
+    throw new TypeError('affiliate_router: url must be a non-empty string');
+  }
+  const parsed = new URL(rawUrl.trim());
+  if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+    throw new TypeError(`affiliate_router: only http(s) URLs are allowed, got ${parsed.protocol}`);
+  }
   const stripSet = new Set(stripParams.map((p) => p.toLowerCase()));
   for (const key of [...parsed.searchParams.keys()]) {
     if (stripSet.has(key.toLowerCase()) || key.toLowerCase().startsWith('utm_')) {
@@ -89,6 +95,7 @@ function sovrnRoute(cleanUrl, subId, sovrn, env, route) {
 }
 
 export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), env = loadAffiliateEnv()) {
+  subId = subId == null ? '' : String(subId);
   const cleanUrl = canonicalizeUrl(rawUrl, config.strip_params || []);
   const u = new URL(cleanUrl);
   const host = u.hostname.toLowerCase();
