@@ -188,7 +188,7 @@ def season(c):
     return {"heading": "This week's price drops", "note": ""}
 
 
-RAW_NETWORKS = ("raw", "woot_raw", "walmart_raw")
+RAW_NETWORKS = ("raw", "woot_raw", "walmart_raw", "cj_raw")
 ROUTE_RE = re.compile(r"\{\{ROUTE:([^|}]+)\|([\w-]+)\}\}")
 GOV_HOSTS = ("cpsc.gov", "saferproducts.gov", "fda.gov", "usda.gov", "fsis.usda.gov")
 

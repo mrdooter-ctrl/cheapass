@@ -1,0 +1,19 @@
+name: Router tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Router self-test
+        run: node scripts/affiliate_router.js --test
+      - name: Deep-link test suite
+        run: node --test tests/*.test.mjs

@@ -21,14 +21,37 @@
     "amazon": {
       "enabled": true,
       "tag": "cheapass00-20",
-      "domains": ["amazon.com", "www.amazon.com", "smile.amazon.com", "m.amazon.com", "amzn.to"]
+      "domains": [
+        "amazon.com",
+        "www.amazon.com",
+        "smile.amazon.com",
+        "m.amazon.com",
+        "amzn.to"
+      ]
     },
     "woot_cj": {
       "enabled": false,
       "cj_domain_env": "CJ_DOMAIN",
       "pid_env": "CJ_PID",
       "link_id_env": "CJ_WOOT_LINK_ID",
-      "domains": ["woot.com", "*.woot.com"]
+      "domains": [
+        "woot.com",
+        "*.woot.com"
+      ]
+    },
+    "cj_merchants": {
+      "enabled": true,
+      "_note": "CJ advertisers approved for dudcheck.com. Deep link: https://{CJ_DOMAIN}/click-{CJ_PID}-{LINK_ID}?url={ENC_URL}&sid={SUB_ID}. CJ_DOMAIN, CJ_PID and each link id live in affiliates.env, never here. Missing ids -> clean store URL.",
+      "cj_domain_env": "CJ_DOMAIN",
+      "pid_env": "CJ_PID",
+      "merchants": {
+        "discountelectronics.com": {
+          "name": "Discount Electronics",
+          "advertiser_id": "15351716",
+          "link_id_env": "CJ_DISCOUNTELECTRONICS_LINK_ID",
+          "approved": "2026-11-30"
+        }
+      }
     },
     "walmart_impact": {
       "enabled": false,
@@ -36,13 +59,18 @@
       "acct_env": "IMPACT_ACCT",
       "ad_env": "IMPACT_AD",
       "camp_env": "IMPACT_CAMP",
-      "domains": ["walmart.com", "*.walmart.com"]
+      "domains": [
+        "walmart.com",
+        "*.walmart.com"
+      ]
     },
     "awin": {
-      "enabled": false,
-      "_note": "Phase 2. Add merchant domain -> Awin merchant id here once a programme approves dudcheck.com. AWIN_AFF_ID lives in affiliates.env.",
+      "enabled": true,
+      "_note": "Only approved programmes are mapped (domain -> Awin merchant id). AWIN_AFF_ID lives in affiliates.env. Blackview MID 90283 approved 2026-12-01 (secondary CTA only; Amazon stays primary).",
       "aff_id_env": "AWIN_AFF_ID",
-      "merchants": {}
+      "merchants": {
+        "blackview.hk": "90283"
+      }
     },
     "sovrn": {
       "enabled": false,

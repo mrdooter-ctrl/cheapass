@@ -4,6 +4,8 @@
  *
  * Route 1 - Amazon Direct:        amazon.com  -> tag=cheapass00-20 + ascsubtag={SUB_ID}
  * Route 2 - Woot via CJ:          woot.com    -> https://{CJ_DOMAIN}/click-{PID}-{LINK_ID}?url={ENC_URL}&sid={SUB_ID}
+ * Route 2b - CJ merchants:        mapped domains (e.g. discountelectronics.com) -> same CJ deep-link shape,
+ *            per-merchant LINK_ID from env. Missing ids -> clean canonical URL (network cj_raw).
  * Route 3 - Walmart via Impact:   walmart.com -> https://{IMP_DOMAIN}/c/{ACCT_ID}/{AD_ID}/{CAMP_ID}?u={ENC_URL}&subId1={SUB_ID}
  *            Fallback while Impact is disabled: Sovrn (if enabled) else clean canonical URL.
  * Route 4 - Awin (allowlist):     mapped domains -> https://www.awin1.com/cread.php?awinmid={MID}&awinaffid={AFF_ID}&clickref={SUB_ID}&ued={ENC_URL}
@@ -130,6 +132,25 @@ export function routeAffiliateUrl(rawUrl, subId, config = loadRouterConfig(), en
     return { url: cleanUrl, network: 'woot_raw', route: 'route2_woot_pending_cj', sub_id: subId };
   }
 
+  // Route 2b: other approved CJ advertisers (domain allowlist -> per-merchant link id env)
+  const cjm = routes.cj_merchants || {};
+  const cjDomain = Object.keys(cjm.merchants || {}).find((d) => hostMatches(host, [d, `*.${d}`]));
+  if (cjDomain) {
+    const m = cjm.merchants[cjDomain] || {};
+    const domain = env[cjm.cj_domain_env || 'CJ_DOMAIN'];
+    const pid = env[cjm.pid_env || 'CJ_PID'];
+    const linkId = m.link_id_env ? env[m.link_id_env] : undefined;
+    if (cjm.enabled && domain && pid && linkId) {
+      return {
+        url: `https://${domain}/click-${encodeURIComponent(pid)}-${encodeURIComponent(linkId)}?url=${encUrl}&sid=${encSubId}`,
+        network: 'cj',
+        route: 'route2b_cj_merchant',
+        sub_id: subId,
+      };
+    }
+    return { url: cleanUrl, network: 'cj_raw', route: 'route2b_cj_pending_ids', sub_id: subId };
+  }
+
   // Route 3: Walmart via Impact (fallback: Sovrn if enabled, else clean canonical URL)
   if (hostMatches(host, routes.walmart_impact?.domains || ['walmart.com', 'www.walmart.com'])) {
     const r = routes.walmart_impact || {};
@@ -185,7 +206,9 @@ function runSelfTest() {
   assert.equal(cfg.routes.amazon.enabled, true);
   assert.equal(cfg.routes.woot_cj.enabled, false);
   assert.equal(cfg.routes.walmart_impact.enabled, false);
-  assert.equal(cfg.routes.awin.enabled, false);
+  assert.equal(cfg.routes.awin.enabled, true);
+  assert.deepEqual(Object.keys(cfg.routes.awin.merchants), ['blackview.hk']);
+  assert.equal(cfg.routes.cj_merchants.enabled, true);
   assert.equal(cfg.routes.sovrn.enabled, false);
 
   const amz = routeAffiliateUrl('https://www.amazon.com/dp/B0D9?ref=abc&tag=other-20', 'fix_zigbee_003', cfg, {});
@@ -285,7 +308,7 @@ function runSelfTest() {
     'https://sovrn.co?key=abckey&u=https%3A%2F%2Fwww.newegg.com%2Fp%2FN82E168&cuid=wootsub_promo_099'
   );
 
-  console.log('AFFILIATE_ROUTER_TESTS_PASS routes=5 sub_ids=5 walmart_fallback=ok domains=ok bad_input=ok missing_subid=ok');
+  console.log('AFFILIATE_ROUTER_TESTS_PASS routes=6 sub_ids=5 walmart_fallback=ok domains=ok bad_input=ok missing_subid=ok');
 }
 
 if (process.argv.includes('--test')) {
