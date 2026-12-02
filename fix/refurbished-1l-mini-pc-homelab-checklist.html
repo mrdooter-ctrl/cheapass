@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refurbished 1L Mini PC for a Homelab: 7-Point Checklist + BOM | DudCheck</title>
+<meta name="description" content="Buying a refurbished Dell OptiPlex Micro, Lenovo ThinkCentre Tiny or HP EliteDesk Mini for Plex, Proxmox or Home Assistant? The 7 checks that stop a dud, plus the upgrade BOM.">
+<link rel="canonical" href="https://dudcheck.com/fix/refurbished-1l-mini-pc-homelab-checklist.html">
+<meta name="google-site-verification" content="91UfakA9Ba9zV5V_xalPakTi9GctIQcD5MZqdWn_8v8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YDYY2TYLDX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-YDYY2TYLDX");document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href*=\"amazon.com\"]");if(a){gtag("event","amazon_outbound_click",{link_url:a.href,page_path:location.pathname});}});</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zkhv4f8n7g");</script>
+<script data-goatcounter="https://dudcheck.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a refurbished business mini PC better than a new N100 box for a homelab?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. An 8th gen or newer 1L business PC has more PCIe lanes, two RAM slots and enterprise build quality. A new N100 box uses less power at idle and has a warranty from new. Pick on power cost and expansion, not on the sticker alone."}}, {"@type": "Question", "name": "Which generation should I buy?", "acceptedAnswer": {"@type": "Answer", "text": "8th gen Intel Core (Dell 7060, Lenovo M720q, HP 800 G4) or newer. That gets Windows 11 support and a Quick Sync block that handles most Plex transcodes."}}, {"@type": "Question", "name": "What is the most common refurb dud?", "acceptedAnswer": {"@type": "Answer", "text": "A BIOS admin password or a missing power brick. Ask the seller before you buy, and check both the minute the box arrives."}}]}</script>
+<style>
+body{font-family:Georgia,serif;max-width:780px;margin:0 auto;padding:14px 16px;background:#fff;color:#111;line-height:1.5}
+h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .tag{color:#555;margin:2px 0 10px}
+.brand{font-weight:bold;color:#111;text-decoration:none} nav{font-size:.9em;margin-bottom:6px;line-height:1.8} nav a{margin-right:10px}
+.comm{font-size:.86em;color:#444;margin:0 0 8px} .comm a{margin-right:8px}
+.note{background:#ffffcc;border:1px solid #cc9;padding:6px 8px;font-size:.86em;margin:6px 0 10px} .sale{background:#111;color:#fff;padding:7px 10px;font-weight:bold;margin:8px 0}
+.complete{background:#f7f7f7;border:1px solid #ddd;padding:10px 12px;margin:14px 0;font-size:.93em}
+.cta{display:inline-block;background:#111;color:#fff !important;padding:5px 10px;border-radius:4px;text-decoration:none;font-family:system-ui,-apple-system,sans-serif;font-size:.84em;font-weight:600;white-space:nowrap}
+.cta:hover{background:#333}
+.wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
+td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
+.was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
+label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}}
+.bio-controls{margin:12px 0 14px}
+.bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+.bio-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.bio-pill{background:#f3f3f3;border:1px solid #ccc;border-radius:999px;padding:5px 11px;font-size:.84em;cursor:pointer;font-family:system-ui,-apple-system,sans-serif}
+.bio-pill.active{background:#111;color:#fff;border-color:#111;font-weight:600}
+.bio-card{border:1px solid #ddd;border-radius:8px;padding:12px 14px;margin:12px 0;background:#fff}
+.bio-card.is-target{outline:2px solid #060;box-shadow:0 0 0 3px rgba(0,102,0,.18)}
+.bio-card.is-trap{border-left:4px solid #b00020}
+.bio-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-family:system-ui,-apple-system,sans-serif;font-size:.82em;margin-bottom:4px}
+.bio-num{font-weight:700;background:#111;color:#fff;padding:2px 7px;border-radius:4px}
+.bio-badge{font-weight:700;color:#060}
+.bio-card.is-trap .bio-badge{color:#b00020}
+.bio-price{margin:6px 0;font-family:system-ui,-apple-system,sans-serif;font-size:.94em}
+.bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="../index.html">DudCheck</a> <a href="../bio/index.html">Live Bio Feed</a><a href="../deals/gmktec.html">GMKtec</a><a href="../deals/beelink.html">Beelink</a><a href="../deals/unifydrive.html">UnifyDrive</a><a href="../deals/blackview.html">Blackview</a><a href="../guides/cheap-nas.html">NAS guide</a><a href="../guides/mini-pc-homelab.html">Mini PC guide</a><a href="../guides/index.html">All guides</a><a href="../index.html#under-30">Under $30</a><a href="../index.html#ladders">Ladders</a><a href="../index.html#fixes">Fix BOMs</a></nav>
+<p class="comm"><b>Get daily deal drops:</b> <a href="https://x.com/CheapAssHomelab" rel="noopener" target="_blank">X (@CheapAssHomelab)</a></p>
+<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. DudCheck also uses affiliate links for Woot, Walmart, and partner retailers — if you buy through our links, we may earn a commission at no extra cost to you. We also earn commissions through other affiliate programs, including Awin. <b>Picks reviewed: 2026-12-03.</b> Check Amazon for today's price &amp; clippable coupons — prices change by the hour. <b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>
+<h1>Refurbished 1L mini PC for a homelab: the 7-point checklist</h1>
+<p class="tag">Ex-office OptiPlex Micro, ThinkCentre Tiny and EliteDesk Mini boxes are the cheapest serious homelab hosts. These checks keep you from buying the dud.</p>
+<p class="sale">This week&#x27;s price drops</p>
+<p>Leased office PCs come back in bulk every year. Most are fine. The bad ones fail on the same handful of things, and all of them are visible on the listing or in the first ten minutes after unboxing.</p>
+<h2>7 checks before and after you buy</h2>
+<ol>
+<li><b>Generation:</b> 8th gen Intel Core or newer (Dell 7060, Lenovo M720q, HP 800 G4 and up). Older boxes run Plex and Proxmox but miss Windows 11 and newer Quick Sync codecs.</li>
+<li><b>Power brick in the box:</b> 1L PCs use proprietary barrel or slim-tip bricks. A missing one is a hidden extra cost. Match the wattage on the label (65W or 90W).</li>
+<li><b>BIOS not locked:</b> ask the seller to confirm no admin password and no Computrace/absolute lock. Enter the BIOS the day it arrives.</li>
+<li><b>Expansion you need:</b> M720q/M920q take a PCIe riser for a 2.5GbE or dual-port NIC. EliteDesk 800 G4/G5 Mini has two M.2 NVMe slots. OptiPlex Micro is the quietest.</li>
+<li><b>RAM slots:</b> two SODIMM slots on all three. A listing with 8GB is a cheap DDR4 top-up away from 32GB.</li>
+<li><b>Drive:</b> refurb drives have unknown hours. Put the OS on a fresh NVMe and keep the old drive as scratch.</li>
+<li><b>Warranty and returns:</b> read the term on the listing before you pay, then run a memtest and a full disk SMART check in the first week.</li>
+</ol>
+<h2>Refurb + upgrade BOM (Amazon)</h2>
+<p>Each row opens the matching Amazon search. Tip: check Amazon for today's price, condition grade and seller rating before adding to cart.</p>
+<div class="wrap"><table>
+<tr><th>Product</th><th>Price</th><th>Role</th><th>Best for</th><th>Why it's here</th></tr>
+<tr><td><a href="https://www.amazon.com/s?k=Dell+OptiPlex+7070+Micro+renewed+i5&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_optiplex_micro" rel="sponsored nofollow noopener" target="_blank">Dell OptiPlex Micro (Renewed, 8th gen Core or newer)</a></td><td><a class="cta" href="https://www.amazon.com/s?k=Dell+OptiPlex+7070+Micro+renewed+i5&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_optiplex_micro" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>Quietest 1L pick</td><td>Plex with Quick Sync, Home Assistant, Pi-hole</td><td>Look for 8th gen (7060) or newer: Windows 11 support and a better Quick Sync block. Confirm the power adapter is in the box.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=Lenovo+ThinkCentre+M720q+Tiny+renewed&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_thinkcentre_tiny" rel="sponsored nofollow noopener" target="_blank">Lenovo ThinkCentre M720q / M920q Tiny (Renewed)</a></td><td><a class="cta" href="https://www.amazon.com/s?k=Lenovo+ThinkCentre+M720q+Tiny+renewed&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_thinkcentre_tiny" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>Most expandable 1L pick</td><td>Proxmox, a PCIe NIC via riser</td><td>The M720q/M920q have a PCIe slot that takes a riser for a 2.5GbE or dual-port NIC. Check that the listing includes the slim-tip power brick.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=HP+EliteDesk+800+G4+Mini+renewed&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_elitedesk_mini" rel="sponsored nofollow noopener" target="_blank">HP EliteDesk 800 G4 / G5 Mini (Renewed)</a></td><td><a class="cta" href="https://www.amazon.com/s?k=HP+EliteDesk+800+G4+Mini+renewed&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_elitedesk_mini" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>Two NVMe slots</td><td>Mirrored boot drives, small NAS-style builds</td><td>The 800 G4/G5 Mini has two M.2 NVMe slots. Ask the seller to confirm BIOS is not admin-password locked.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=Crucial+16GB+DDR4+3200+SODIMM+laptop+memory&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_ddr4_sodimm_16" rel="sponsored nofollow noopener" target="_blank">DDR4-2666/3200 SODIMM, 16GB stick</a></td><td><a class="cta" href="https://www.amazon.com/s?k=Crucial+16GB+DDR4+3200+SODIMM+laptop+memory&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_ddr4_sodimm_16" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>RAM top-up</td><td>Refurbs that ship with 8GB</td><td>Most 8th-10th gen 1L boxes take DDR4 SODIMM. Faster 3200 sticks run at the board&#x27;s speed.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=WD+Blue+SN580+1TB+NVMe+M.2+2280&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_nvme_500" rel="sponsored nofollow noopener" target="_blank">M.2 2280 NVMe SSD, 500GB-1TB</a></td><td><a class="cta" href="https://www.amazon.com/s?k=WD+Blue+SN580+1TB+NVMe+M.2+2280&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_refurb_refurb_nvme_500" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>Boot drive swap</td><td>Replacing an unknown used drive</td><td>Refurb drives have unknown hours. A fresh NVMe for the OS is the cheapest reliability fix.</td></tr>
+</table></div>
+<h2>Also compare</h2>
+<p>Refurb stock moves fast, so check a second store before you buy:</p>
+<ul>
+<li><a href="https://discountelectronics.com/refurbished-computers/micro" rel="sponsored nofollow">Discount Electronics: refurbished micro desktops</a> (US refurbisher, business 1L models).</li>
+<li><a href="https://store.blackview.hk/en-us/collections/mini-pc" rel="sponsored nofollow">Blackview: new mini PCs</a> if you would rather buy new with a full warranty.</li>
+</ul>
+<p class="complete"><b>Next checks:</b> adding a NIC? See the <a href="../fix/proxmox-linux-25gbe-usb-nic.html">2.5GbE USB NIC driver fix</a>. Swapping the SSD? Check the <a href="../fix/barebone-mini-pc-nvme-clearance.html">NVMe clearance fix</a>. Planning Proxmox? Read <a href="../q/mini-pc-for-proxmox.html">mini PC for Proxmox</a>.</p>
+<p><small>See <a href="../index.html#fixes">all /fix/ hardware BOMs</a> or <a href="../index.html#ladders">variant ladders</a>.</small></p>
+
+<h2>FAQ</h2>
+<h3>Is a refurbished business mini PC better than a new N100 box for a homelab?</h3>
+<p>Often, yes. An 8th gen or newer 1L business PC has more PCIe lanes, two RAM slots and enterprise build quality. A new N100 box uses less power at idle and has a warranty from new. Pick on power cost and expansion, not on the sticker alone.</p>
+<h3>Which generation should I buy?</h3>
+<p>8th gen Intel Core (Dell 7060, Lenovo M720q, HP 800 G4) or newer. That gets Windows 11 support and a Quick Sync block that handles most Plex transcodes.</p>
+<h3>What is the most common refurb dud?</h3>
+<p>A BIOS admin password or a missing power brick. Ask the seller before you buy, and check both the minute the box arrives.</p>
+<hr>
+<p><small><a href="../about.html">About</a> &middot; <a href="../contact.html">Contact</a> &middot; <a href="../privacy.html">Privacy Policy</a><br>DudCheck is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, DudCheck earns from qualifying purchases. Page built 2026-12-03.</small></p>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!-- {"title": "Mini PC Overheating or Throttling: 60-Second Check + Cooling BOM | DudCheck", "description": "Fan screaming, clocks dropping, NVMe hitting 70C? Read the sensors, clear the dust, set the power limit, repaste. In order, with the cheap parts that actually help.", "faq": [["How do I know if my mini PC is thermal throttling?", "Run a load and watch CPU clock and temperature together. On Linux use sensors and watch -n1 grep MHz /proc/cpuinfo; on Windows use HWiNFO and look for the thermal throttling flag. Clocks falling while temps sit at 95-100C is throttling."], ["Will a USB fan really help a mini PC?", "If the box sits in a cabinet or on a shelf, yes. Most mini PCs are starved of intake air, and a quiet USB fan pointed at the intake often drops temps by several degrees."], ["When is repasting worth it?", "On boxes older than 2-3 years, or when temps jump straight to the limit under light load. Dust out first, then repaste if nothing changes."]]} -->
+<h1>Mini PC overheating or throttling</h1>
+<p class="tag">Loud fan, clocks dropping, Plex transcodes stuttering? Check, clean, cap, then repaste.</p>
+<p class="sale">{{SEASON}}</p>
+<p>Small boxes run hot by design. The fix is rarely a new box. It is usually airflow, dust or a power limit set higher than the cooler can handle.</p>
+<h2>60-second check, then four fixes</h2>
+<ol>
+<li><b>Read the sensors under load.</b> Linux: <code>sensors</code> plus <code>watch -n1 "grep MHz /proc/cpuinfo"</code>. Windows: HWiNFO, look for the thermal throttling flag. Note CPU and NVMe temps.</li>
+<li><b>Give it air.</b> Out of the cabinet, off the carpet, 1-2cm off the desk if it breathes from the bottom. Point a quiet USB fan at the intake if it lives on a shelf.</li>
+<li><b>Dust out.</b> Unplug, open, hold the fan still and blow the fin stack clean.</li>
+<li><b>Cap the power limit.</b> In BIOS, drop PL1/sustained power by 5-10W or pick a quiet/balanced profile. You lose little speed and a lot of heat.</li>
+<li><b>Repaste and cool the SSD.</b> On older boxes, clean and repaste the CPU. If the NVMe hits 70C+, add a slim heatsink only if the clearance allows.</li>
+</ol>
+<h2>Cooling BOM (Amazon)</h2>
+<p>Each row opens the matching Amazon search. Tip: check Amazon for today's price &amp; clippable coupons before adding to cart.</p>
+{{TABLE:fix_thermal}}
+<h2>Also compare</h2>
+<p>If the box is an old 35W unit that cannot keep up even when clean, replacing it can be cheaper than more fans:</p>
+<ul>
+<li><a href="{{ROUTE:https://discountelectronics.com/refurbished-computers/micro|fix_thermal_de_micro}}" rel="sponsored nofollow">Discount Electronics: refurbished micro desktops</a> (8th gen and newer 1L boxes).</li>
+<li><a href="{{ROUTE:https://store.blackview.hk/en-us/collections/mini-pc|fix_thermal_bv_minipc}}" rel="sponsored nofollow">Blackview: new low-power mini PCs</a>.</li>
+</ul>
+<p class="complete"><b>Next checks:</b> NVMe heatsink fit: see the <a href="{{ROOT}}fix/barebone-mini-pc-nvme-clearance.html">NVMe clearance fix</a>. Mounting and airflow: <a href="{{ROOT}}deals/mini-pc-mounts-cooling-under-30.html">mini PC mounts and cooling under $30</a>. Power draw: <a href="{{ROOT}}q/home-server-power-cost.html">home server power cost</a>.</p>
+<p><small>See <a href="{{ROOT}}index.html#fixes">all /fix/ hardware BOMs</a> or <a href="{{ROOT}}index.html#ladders">variant ladders</a>.</small></p>
