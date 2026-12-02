@@ -1,7 +1,7 @@
 {
  "_readme": "Drives dudcheck.com/recalls/. refresh_recalls.py reads 'feed'; build.py matches each recall to the first category whose keyword appears in its title, product text or hazard (whole words). Recalls that hit no_affiliate_keywords never get a shopping link. Replacement links are Amazon searches wrapped by scripts/affiliate_router.js; no product is named as safe and no price is shown. Checklists name the safety standard to look for on a listing.",
  "feed": {
-  "apify_actor": "tallyhaus~us-product-recalls",
+  "apify_actor": "ethical_catbird~us-product-recalls",
   "_actor_note": "[VERIFY] actor id as it appears in the Apify console (username~actor-name). Override with env APIFY_RECALLS_ACTOR.",
   "sources": ["cpsc"],
   "days_back": 60,

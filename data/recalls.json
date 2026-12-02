@@ -1,6 +1,798 @@
 {
  "_readme": "Written by tools/refresh_recalls.py from the Tallyhaus US Product Recalls Feed (Apify). Do not edit by hand. Empty until the first --write run.",
- "fetched_at": null,
+ "fetched_at": "2026-12-02 13:06 UTC",
  "source_label": "Tallyhaus US Product Recalls Feed (CPSC data)",
- "recalls": []
+ "recalls": [
+  {
+   "id": "cpsc:27104",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27104",
+   "date": "2026-11-25",
+   "title": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+   "productDescription": "HOMEAL Adult Portable Bed Rails",
+   "reason": "This recall involves HOMEAL-branded adult portable bed rails. The gray or black steel bed rails measure about 40 inches tall by 12 inches wide and have rounded gray foam rubber handle grips and a black fabric pouch. “Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the bed rail’s fabric pouch.",
+   "hazards": [
+    "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation."
+   ],
+   "firm": "Foshan Yuekangkanghu Equipment Co., Ltd., of China",
+   "distribution": "Sold Online At:\nAmazon.com from December 2025 through October 2026 for about $48.",
+   "remedies": [
+    "Consumers should stop using the bed rails immediately and contact HOMEAL US for a full refund. Consumers will be asked to cut the black storage bag and straps and to cut the foam padding on the bed rails, write “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to Homealrecall@outlook.com. Consumers should then dispose of the recalled product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails"
+  },
+  {
+   "id": "cpsc:27103",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27103",
+   "date": "2026-11-25",
+   "title": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans",
+   "productDescription": "Justforjoyful Farm Animals Refrigerator Magnets",
+   "reason": "This recall includes Justforjoyful Refrigerator Magnets with 24 pieces, model JJ0212. The rubber magnets are available in various colors and depict farm animals, farm-related figures and farm children. The model number JJ0212 is printed on the outer polybag packaging. Each magnet features a fully magnetic backing.",
+   "hazards": [
+    "The refrigerator magnets contain levels of lead that exceed the federal lead content ban and levels of phthalates that exceed the federal phthalates ban. Lead and phthalates are toxic if ingested by young children and can cause adverse health issues."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from September 2024 through July 2025 for about $17. | Shenzhen Jijia Trading Co., Ltd., dba Justforjoyful, of China",
+   "remedies": [
+    "Consumers should stop using the recalled Refrigerator Magnets immediately and contact Justforjoyful for refund. Consumers will be asked to send photos of the refrigerator magnets in a sealed bag marked “RECALLED” to JustforJoyful@outlook.com and then dispose of the magnets in accordance with their local waste disposal requirements.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans"
+  },
+  {
+   "id": "cpsc:27101",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27101",
+   "date": "2026-11-25",
+   "title": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+   "productDescription": "YATORP MXMOTO and MXRACING Youth All-Terrain Vehicles (ATVs)",
+   "reason": "This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1. The youth ATVs come in red and blue colors and have either “MXMOTO” and “MX49” or “MXRACING” and “MX49-A1” decals on the ATV’s main body. The ATVs have an identification plate with the model numbers “MX49-A2” or “MX49-A1” under the front fender attached to the frame.  The recalled ATVs were sold with safety gear including chest protector, elbow pads, and knee pads.",
+   "hazards": [
+    "The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension and maximum speed requirements for ATVs intended for children ages six and older, posing a high-speed crash hazard. Additionally, the youth ATVs are missing safety reflectors, reducing visibility of the youth ATVs to other vehicles, posing a deadly crash hazard.  \n\nThe youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, including free rider training, dissemination of safety information, age recommendations and other safety measures."
+   ],
+   "firm": "Shenzhen Yale Innovation Technology Co., Ltd., doing business as YALE-Direct, of China",
+   "distribution": "Sold Online At:\nAmazon.com from March 2026 through July 2026 for about $611.",
+   "remedies": [
+    "Consumers should stop using the recalled youth ATVs immediately and contact YALE-Direct for a full refund. Consumers will be asked to go to https://wqqkqa-dk.myshopify.com/pages/cpsc-recall or contact yaletech2021@outlook.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up from consumers’ homes and transportation to a designated destruction facility.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs"
+  },
+  {
+   "id": "cpsc:27106",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27106",
+   "date": "2026-11-25",
+   "title": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+   "productDescription": "Easymake Adult Portable Bed Rails",
+   "reason": "This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
+   "hazards": [
+    "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from March 2026 through July 2026 for about $60. | Yihebaozhuangsheji(shenzhen)youxiangongsi (Shenzhen Yi He Packaging Design Co., Ltd.) dba YiHe-US, of China",
+   "remedies": [
+    "Consumers should stop using the recalled adult portable bed rails immediately and contact YiHe-US for a full refund. Consumers will be asked to cut the black safety strap in half, write “RECALLED” on the upper portion of the bed rail with a permanent marker and email a photo of the marked bed rail to FWproductrecall@163.com. Consumers should then dispose of the destroyed product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails"
+  },
+  {
+   "id": "cpsc:27105",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27105",
+   "date": "2026-11-25",
+   "title": "YY Vertical Recalls VerticalBase Hangboard Doorway Mount Holders Due to Risk of Serious Injury or Death from Fall Hazard",
+   "productDescription": "YY Vertical VerticalBase Hangboard Doorway Mount Holders",
+   "reason": "This recall involves the VerticalBase doorframe mounted support system designed to hold a climbing training hangboard for hanging exercises. The system includes safety clamps and the hangboard is sold separately. The products were sold as ASIN B0FNS2SNSX and EAN 3760305272935 which are printed on the side of the product packaging.",
+   "hazards": [
+    "The expansion system can lose pressure over time, causing the recalled doorframe mount to detach during use, posing a risk of serious injury or death from a fall hazard."
+   ],
+   "firm": "YY Vertical, of Saint Vincent de Mercuze, France",
+   "distribution": "Sold Online At:\nAmazon.com from November 2025 through October 2026 for about $300.",
+   "remedies": [
+    "Consumers should stop using the recalled doorframe mount immediately and contact YY Vertical for free repair kit, including shipping at no cost to the consumer. The repair kit consists of replacement safety clamps, with availability beginning in late January 2027. If the replacement safety clamps are not suitable for a consumer’s installation, the consumer will receive a full refund. Consumers should email yyvertical.mkp@gmail.com and provide their name, full mailing address, telephone number, Amazon order number (if available), installation details including the doorframe trim thickness and width or the hallway width and a photo of the installed product. A receipt is not required to participate in the recall.",
+    "Refund",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/YY-Vertical-Recalls-VerticalBase-Hangboard-Doorway-Mount-Holders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard"
+  },
+  {
+   "id": "cpsc:27109",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27109",
+   "date": "2026-11-25",
+   "title": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO",
+   "productDescription": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors",
+   "reason": "This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03. The detectors are 4-in-1 plug in CO and natural gas detectors. The KH158 model is rounded at the top and bottom and has a matte gray or a white plastic housing with a glossy black digital display in front. The Steadfast logo is printed on the front of units with gray housing. The GC03 model is rectangular, with a black housing and a glossy black digital display in front. The model number is located on t…",
+   "hazards": [
+    "The detectors can fail to alert consumers to the presence of hazardous levels of CO posing a risk of serious injury or death."
+   ],
+   "distribution": "Sold Online At:\ntruststeadfast.com from February 2026 through September 2026 for between $48 and $70. | Zenara Commerce LLC, of Sheridan, Wyoming",
+   "remedies": [
+    "Consumers should contact Zenara immediately for a free replacement and continue to use the recalled detectors until they install the replacement. Consumers will be asked to register at www.truststeadfast.com/pages/recall, write in permanent marker the word “RECALLED” and their initials on the product and upload a photograph of the marked product to the registration page. Once registration is confirmed, consumers should dispose of the product in their household trash.",
+    "Replace"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO"
+  },
+  {
+   "id": "cpsc:27107",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27107",
+   "date": "2026-11-25",
+   "title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+   "productDescription": "Zero XB and XE Electric Off-Road Motorcycles",
+   "reason": "This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. “Zero” and the model are printed on the motorcycles’ frame.",
+   "hazards": [
+    "The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard."
+   ],
+   "firm": "Zero Motorcycles, Inc., of Scotts Valley, California",
+   "distribution": "Sold At:\nZero Motorcycles dealers nationwide and online at zeromotorcycles.com from April 2025 through October 2026 for between $4,400 and $6,000.",
+   "remedies": [
+    "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware.",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard"
+  },
+  {
+   "id": "cpsc:27096",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27096",
+   "date": "2026-11-19",
+   "title": "CHE-US Recalls Magnetic Robot Toys Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+   "productDescription": "CHE-US Magnetic Robot Toys",
+   "reason": "This recall involves CHE-US magnetic stick figure toys. The robot-shaped toys were sold in sets of five or 10 purple, blue, yellow, red and green stick figures. Each stick figure has four small magnets, one in each hand and foot. “X004N3MGCB” is printed on the back of the product packaging.",
+   "hazards": [
+    "The recalled magnetic stick figures violate the mandatory standard for toys because when pulled apart, the figures’ arms and legs liberate high-powered magnets posing an ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from April 2025 through August 2026 for between t $9 and $18. | Guangzhou Shian Trading Co., Ltd., dba CHE-US/CHESLICR, of China.",
+   "remedies": [
+    "Consumers should stop using the stick figures immediately, take them away from children and contact CHE-US for a full refund. Consumers will be asked to send a photo of the toys in the trash to CHE-USMagneticRobotToysRecall@outlook.com. Consumers should then dispose of the recalled product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/CHE-US-Recalls-Magnetic-Robot-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "id": "cpsc:27098",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27098",
+   "date": "2026-11-19",
+   "title": "Cipton Recalls Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+   "productDescription": "Cipton Bike Helmets",
+   "reason": "This recall involves Cipton-branded bicycle helmets. They were sold in white and in youth size small (S), fitting a head circumference of about 19.7 to 21.3 inches. The helmets have black padding, black straps, black buckle and a built-in, multi-colored LED light strip. Model “CPSK300CC” is printed on a label on the inside of the helmet.",
+   "hazards": [
+    "The recalled helmets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with the impact attenuation, positional stability and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury."
+   ],
+   "firm": "Hardline Group, dba Cipton, of Brooklyn, New York",
+   "distribution": "Sold At:\nDicks Sporting Goods and JC Penny nationwide and online at Dickssportinggoods.com from April 2024 through May 2026 for about $35.",
+   "remedies": [
+    "Consumers should stop using the helmets immediately and contact Cipton for a full refund. Consumers will be asked to destroy the helmet by cutting the straps and writing in permanent marker “Recalled” on the helmet and send a photo of the destroyed helmet to Reply@customersupport123.com. Consumers should then dispose of the recalled product. \n\n\nNote: Do not throw this defective lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or in used battery recycling boxes found at various retail and home improvement stores. Defective lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this defective lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact it ahead of time and ask whether it accepts defective lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Cipton-Recalls-Bicycle-Helmets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets"
+  },
+  {
+   "id": "cpsc:27093",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27093",
+   "date": "2026-11-19",
+   "title": "Fidlock GmbH Recalls Hermetic Dry Bags Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard",
+   "productDescription": "Fidlock Hermetic Dry Bags",
+   "reason": "This recall involves Fidlock Hermetic dry bags. The medium-sized, watertight plastic bags are clear and measure about 8 inches tall by 4.6 inches wide. They have a blue closure strip with magnets at the top and a black lanyard. “Fidlock” is printed in white on the front of the strip and lot number 2409140930201 is on the back. “Hermetic” is printed on the product packaging.",
+   "hazards": [
+    "The recalled bags’ adhesive closure strips can detach, causing the magnets to fall out, posing a risk of serious injury or death from a magnet ingestion hazard."
+   ],
+   "firm": "Fidlock GmbH, of Hannover, Germany",
+   "distribution": "Sold At:\nSports, water sports and outdoor stores nationwide and online at Fidlock.us and Amazon.com from January 2025 through September 2026 for between $30 and $35.",
+   "remedies": [
+    "Consumers should stop using the bags immediately and contact Fidlock USA to receive a replacement bag or a gift card for the Fidlock USA online shop. Customers who purchased the product from the FIDLOCK online store can receive a full refund in the form of a credit card refund or PayPal refund. Consumers will be asked to go to www.fidlock.us/pages/recall and send a photo of the product. Consumers should then dispose of the recalled product.",
+    "Refund",
+    "Replace"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Fidlock-GmbH-Recalls-Hermetic-Dry-Bags-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard"
+  },
+  {
+   "id": "cpsc:27090",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27090",
+   "date": "2026-11-19",
+   "title": "Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+   "productDescription": "Custom Leather Craft (CLC) Lighted Portfolio, Johnson Level & Tool (Johnson Level) Digital Angle Locator, Digital Caliper and Building Calculator",
+   "reason": "This recall involves CLC Lighted Portfolio & Johnson Level Digital Angle Locator, Digital Caliper and Building Calculator, with the model numbers located on the unit and the package labeling. The following models, UPC Codes and retail prices are included in this recall.",
+   "hazards": [
+    "The various trade tools violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death."
+   ],
+   "firm": "Hultafors Group North America, Inc., of Mequon, Wisconsin",
+   "distribution": "Sold At:\nThe Johnson Level Digital Angle Locator, Digital Caliper and Building Calculator were sold at Lowe’s Home Improvement, Menards, W.W. Grainger, True Value Hardware and other hardware stores nationwide and online at Amazon.com from February 2023 through November 2026 between $64 and $400. Th…",
+   "remedies": [
+    "Consumers should stop using the recalled trade tools immediately, place them in an area inaccessible to children and contact Hultafors Group North America. To obtain a refund, consumers will be asked to upload a photograph of the product at  www.HG2026.expertinquiry.com and certify that the product has been disposed of and will no longer be used. Upon verification, consumers will receive the retail price, as shown in table below in the form of a virtual Visa gift card. The virtual Visa gift card may be redeemed at any establishment that accepts Visa.\n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Hultafors-Group-North-America-Recalls-Lighted-Portfolios-Angle-Locators-Calipers-and-Calculators-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries"
+  },
+  {
+   "id": "cpsc:27092",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27092",
+   "date": "2026-11-19",
+   "title": "Kidsview Recalls Infant Bouncers Due to Risk of Collapse and Impact Injury to Infants",
+   "productDescription": "Kidsview Infant Bouncer",
+   "reason": "This recall involves Kidsview infant bouncers manufactured in August, September, or October 2022. The recalled bouncers have date codes beginning with 2022/08, 2022/09 or 2022/10 located on a label sewn on the back of the fabric seat. The bouncers were sold in khaki and include an accessory bar with animal toys hanging from the bar.",
+   "hazards": [
+    "The bouncers can collapse while in use, posing a risk of impact injury to infants in the bouncer."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from August 2022 through November 2023 for between $60 and $170. | Zhongshan Haimao Cross-border Information Technology Co., Ltd., dba Kidsview, of China",
+   "remedies": [
+    "Consumers should stop using the recalled infant bouncers immediately and contact Kidsview for an Amazon gift card. Consumers will be asked to check if their infant bouncer is recalled by viewing the date code located on a label on the back of the bouncer’s seat. Consumers with recalled bouncers will be instructed to write “RECALLED” on the product’s fabric seat with permanent marker, take a photo of it, including the label with the date code in the photo and email to haimaoziying@163.com.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Kidsview-Recalls-Infant-Bouncers-Due-to-Risk-of-Collapse-and-Impact-Injury-to-Infants"
+  },
+  {
+   "id": "cpsc:27097",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27097",
+   "date": "2026-11-19",
+   "title": "Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards",
+   "productDescription": "Ororo PD10K-Pro Rechargeable Lithium-Ion Battery Packs",
+   "reason": "This recall involves ororo’s rechargeable lithium-ion battery packs, model PD10K-Pro. The black battery packs have a built-in USB-C cable and a digital display. “ororo” is written on the front of the battery pack. The model and a seven alphanumeric serial number starting with 67U, 685, 686 or 68A is printed on the back.",
+   "hazards": [
+    "The recalled lithium-ion battery packs can overheat, posing a risk of serious injury from fire and burn hazards."
+   ],
+   "firm": "Langis LLC, dba ororo, of Las Vegas, Nevada",
+   "distribution": "Sold Online At:\nOrorowear.com and Amazon.com from September 2026 through October 2026 for about $109.",
+   "remedies": [
+    "Consumers should stop using the battery packs immediately and contact ororo for a full refund. Consumers will be asked to go to Ororowear.com/pd10k-pro-recall to register and to receive disposal instructions. Once registered, consumers should dispose of the recalled battery packs in accordance with local and state regulations.  \n\nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Ororo-Recalls-Rechargeable-Lithium-Ion-Battery-Packs-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "id": "cpsc:27094",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27094",
+   "date": "2026-11-19",
+   "title": "Qpancy Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+   "productDescription": "Qpancy Children’s Pajama Sets",
+   "reason": "This recall involves Qpancy-branded matching pajama sets. They include children’s pajamas that consist of a long-sleeve, button-front top with a front pocket and shorts, and matching pajamas for dolls. The sets were sold in multicolored cat, pink bow, pink and white striped bow, and pink and white stripes, and in sizes 120 (4–5T) through 150 (10–11Y). The brand is printed on a neck label and the size on a sewn-in side-seam label.",
+   "hazards": [
+    "The recalled children’s pajama sets violate the mandatory safety standards for children’s sleepwear posing a risk of serious burn injuries."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from March 2026 through August 2026 for about $20. | Shanghai Shengkailong Trading Co., Ltd., dba Qpancy, of China",
+   "remedies": [
+    "Consumers should stop using the recalled pajama sets immediately and contact Qpancy for a full refund. Consumers will be asked to cut the pajama in half and send a photo of the destroyed pajamas to qpancyrecall@outlook.com. Consumers should then dispose of the destroyed product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Qpancy-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear"
+  },
+  {
+   "id": "cpsc:27091",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27091",
+   "date": "2026-11-19",
+   "title": "Vanderhall Recalls Brawley GTS Electric Recreational Off Highway Vehicles (ROVs) Due to Risk of Serious Injury or Death from Crash Hazard",
+   "productDescription": "Model Year 2024-2026 Vanderhall Brawley GTS electric recreational off highway vehicles",
+   "reason": "This recall involves all Vanderhall model years 2024, 2025, and 2026 Brawley GTS electric recreational off highway vehicles. The ROVs come in Emerald Green, Ida Rose, Ivory White, Jean Grey, Obsidian Black, and Royal Blue. The VIN Numbers for the affected vehicles range from XXXXXXXXXXXXX5927 - XXXXXXXXXXXXX 6152 and can be found under the dashboard on the driver’s side of the vehicle.",
+   "hazards": [
+    "The braking system can unexpectedly engage when the vehicle is airborne causing the operator to experience a sudden brake lockup upon landing, posing a risk of serious injury or death from a crash hazard."
+   ],
+   "firm": "Vanderhall North America, LLC, of Provo, Utah",
+   "distribution": "Sold At:\nVanderhall North America dealers in Utah, Ohio, Michigan, Texas, Montana, North Carolina, Oklahoma, Minnesota, Illinois, and Arizona from April 2024 through August 2026 for about $50,000.",
+   "remedies": [
+    "Consumers should stop using their vehicles immediately and contact Vanderhall North America for instructions on how to receive updated firmware version 8.1.2 through the Vanderhall customer mobile app. The updated firmware was released on September 18, 2026, and can be identified by the Vanderhall logo. Owners requiring assistance updating their firmware should contact their dealer or Vanderhall directly for assistance.",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Vanderhall-Recalls-Brawley-GTS-Electric-Recreational-Off-Highway-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard"
+  },
+  {
+   "id": "cpsc:27099",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27099",
+   "date": "2026-11-19",
+   "title": "Xentrawave Recalls Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; One Death Reported",
+   "productDescription": "Xentrawave XT016 and XT026 Adult Portable Bed Rails",
+   "reason": "Washington, D.C. -- The U.S. Consumer Product Safety Commission (CPSC) and Guangzhouyupinkejiyouxiangongsi (Guangzhou Yupin Technology Co., Ltd) dba Xentrawave, of China, are announcing the recall of the Xentrawave adult portable bed rails, models XT016 (all batches) and XT026 (batch number 20251212).  \n\nThe adult portable bed rails fail to meet mandatory standard requirements, because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a …",
+   "hazards": [
+    "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the XT016 model adult bed rail does not meet structural stability or retention strap requirements, posing entrapment hazards, and its push pins and push pin holes are incorrectly sized, posing a laceration hazard."
+   ],
+   "firm": "Guangzhou Nanyu Medical Technology Co., Ltd, of China.",
+   "distribution": "Sold Online At:\nXentrawave at Amazon.com",
+   "remedies": [
+    "Consumers should stop using the recalled adult portable bed rails immediately and contact Xentrawave for a full refund. Consumers will be asked to cut the foam padding on the bed rail handle grips, take a photo of the destroyed bed rail and email the photo to xentrawavedirect@163.com or submit it online at https://xentrawahelp.com/xentrawave-bed-rail-safety-recall/.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Xentrawave-Recalls-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails-One-Death-Reported"
+  },
+  {
+   "id": "cpsc:27082",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27082",
+   "date": "2026-11-12",
+   "title": "Allstar Recalls Sharper Image Tabletop and Infinity Fire Pits Due to Risk of Serious Injury from Burn and Fire Hazards",
+   "productDescription": "Sharper Image Tabletop Fire Pits and Sharper Image Tabletop Infinity Fire Pits",
+   "reason": "This recall involves outdoor Sharper Image-Branded Tabletop Fire Pits and Sharper Image-Branded Tabletop Infinity Fire Pits. The units have a “77” logo on the front, a Lot Code sticker in the center of the base, a round black sticker marked “CHINA” with a 5-digit code, the letters KS-CY or KS-FC, and a date code in YYYY-MM-DD format. The Sharper Image-Branded Tabletop Fire Pits feature a small cylindrical concrete body with a removable snuffing lid and an open burn chamber at the top. The Sharp…",
+   "hazards": [
+    "Ignited flammable liquid can escape from the recalled fire pits or trigger flame jetting from the fuel containers, posing a risk of serious injury from burn and fire hazards."
+   ],
+   "firm": "Allstar Marketing Group, LLC, of Winston-Salem, North Carolina",
+   "distribution": "Sold At:\nAce Hardware, Burlington, Home Depot, Lowe’s, Kohl’s, Marshalls, Nordstrom, Rite Aid, Target, TJ Maxx, Walgreens, Walmart and other retailers nationwide, and online, including Amazon.com and Hsn.com from January 2023 through June 2026 for between $30 and $50.",
+   "remedies": [
+    "Consumers should stop using the recalled fire pits immediately and contact Allstar for a full refund. Consumers will be asked to register at www.firepitrecall.expertinquiry.com, write “RECALLED – DO NOT USE” in permanent marker, and submit three photographs following the instructions on Allstar’s recall page. After registration is confirmed, consumers should dispose of any remaining fuel in accordance with local hazardous-waste requirements and discard the recalled fire pits safely.",
+    "Refund"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Allstar-Recalls-Sharper-Image-Tabletop-and-Infinity-Fire-Pits-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards"
+  },
+  {
+   "id": "cpsc:27088",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27088",
+   "date": "2026-11-12",
+   "title": "Boshengya Recalls Rugs Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Carpets and Rugs",
+   "productDescription": "Boshengya Shag Area Rugs",
+   "reason": "This recall involves Boshengya-branded rugs. The pink or orange shag area rugs measure about 5 or 6 feet wide and 8 feet long. ‘INCREDIBLY SOFT’ is printed on a label on the product packaging.",
+   "hazards": [
+    "The recalled rugs violate the mandatory standard for the flammability of carpets and rugs, posing a risk of serious injury or death from fire hazard."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from September 2026 through October 2026 for between $30 and $65. | Boshengya Dianzi Shangwu (Tianjin) Youxian Gongsi (Boshengya E-Commerce Tianjin Co., Ltd.), dba Boshengya, of China",
+   "remedies": [
+    "Consumers should stop using the rugs immediately and contact Boshengya for a full refund. Consumers will be asked to destroy the rug by cutting it in half and send a photo of the destroyed rug to boshengya666@outlook.com. Consumers will then dispose of the recalled product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Boshengya-Recalls-Rugs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Carpets-and-Rugs"
+  },
+  {
+   "id": "cpsc:27087",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27087",
+   "date": "2026-11-12",
+   "title": "Cummins Recalls Portable Generators Due to Risk of Serious Injury from Fire and Burn Hazards",
+   "productDescription": "Cummins Onan P5000iDF EFI Dual Fuel Portable Generators",
+   "reason": "This recall involves the Cummins Onan P5000iDF EFI Dual Fuel Portable Generators sold in a dark gray color. The generators can operate on gasoline or propane, and produce between 4,500 and 5,000 watts, depending on fuel. “Cummins” is printed in white on the front of the unit and the handle above the control panel. The Cummins \"C\" logo and \"Onan P5000iDF EFI\" are printed on the side. The model and part number can be found on the label attached to the side of the generator.",
+   "hazards": [
+    "The valves in the recalled generators were installed incorrectly, preventing fuel vapors from venting properly from the gasoline tank, causing excessive pressure to build up. This pressure can cause fuel to discharge or the fuel cap to eject, posing a risk of serious injury from fire and burn hazards."
+   ],
+   "firm": "Cummins Inc., of Columbus, Indiana",
+   "distribution": "Sold At:\nCamping World, Factory Pure, Northern Tool, AP Electric stores and online atCummins.com from May 2025 through August 2026 for between $1,640 and $1,930.",
+   "remedies": [
+    "Consumers should stop using the recalled portable generators immediately and go to https://www.cummins.com/en-na/na/generators/portable-generators/safety-recalls/campaigns/7308 to check if the model and part number is included in the recall.  If your unit is affected, contact an authorized Cummins service location and arrange for a free repair at the service location. To find a service location near you, please use the Service Locator link at https://quickserve.cummins.com.",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Cummins-Recalls-Portable-Generators-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards"
+  },
+  {
+   "id": "cpsc:27086",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27086",
+   "date": "2026-11-12",
+   "title": "Huffy Recalls Buzz Bicycles Cerana T2 E-Trikes Due to Risk of Serious Injury from Fall Hazard",
+   "productDescription": "Buzz Bicycles Cerana T2 E-Trike",
+   "reason": "This recall involves Buzz Bicycles Cerana T2 E-Trike, model E4004. The tricycle is a pedal assist tricycle. The tricycle is gray with \"BUZZ\" logos on the left and right side. The tricycle has a 500-Watt motor and a 48-Volt battery. The tricycle has three 24-inch wheels. The model number is printed on a label near the pedals on the bottom side of the frame’s downtube. ",
+   "hazards": [
+    "The recalled tricycles’ rear wheels can become loose or separate from the rear frame, posing a risk of serious injury from a fall hazard."
+   ],
+   "firm": "Huffy Corporation, of Miamisburg, Ohio",
+   "distribution": "Sold At:\nIndependent bike shops nationwide and online atwww.buzzbicycles.com from November 2024 through July 2026 for between $1,400 and $2,500.",
+   "remedies": [
+    "Consumers should stop using the recalled tricycles immediately and contact Huffy for free replacement rear axle assemblies. The rear wheel axle assemblies will be sent directly to consumers or to a third-party who will repair the tricycle. Huffy Corporation will reimburse consumers up to $100 for charges incurred by the third-party repair.",
+    "Repair"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Huffy-Recalls-Buzz-Bicycles-Cerana-T2-E-Trikes-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+  },
+  {
+   "id": "cpsc:27085",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27085",
+   "date": "2026-11-12",
+   "title": "Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "productDescription": "Kakgold 4WD Stunt Vehicle Toys",
+   "reason": "This recall involves the Kakgold 4WD stunt vehicles with a remote-control containing button cell and lithium-ion batteries. The toy car has a lime green and blue body, a black chassis and four black wheels with lime green trim and diagonal rollers. The vehicle body features checkered patterns, an “X” design and the words “PRO” and “RACING.” A white hang tag attached to the vehicle body displays “Do Not Twist the Shaft” in red lettering and illustrations marked with red crosses. ",
+   "hazards": [
+    "The recalled remote-controlled cars violate the mandatory standard for toys because they contain button cell and lithium-ion batteries in the remote control that can be easily accessed by children, posing a deadly ingestion hazard to children. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death"
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from July 2026 throughSeptember 2026 for between $34 and $50. | Shenzhenshi Juteng Lechuang Technology Co., Ltd., dba Kakgold, of China",
+   "remedies": [
+    "Consumers should stop using the remote-controlled car toys immediately and contact Kakgold for information on how to receive a full refund. Consumers will be asked to write “RECALLED” on the product and email a photograph showing the product being properly disposed of in the trash to kakrecall@outlook.com.\n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+    "Refund"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Kakgold-Recalls-4WD-Remote-Controlled-Car-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys"
+  },
+  {
+   "id": "cpsc:27084",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27084",
+   "date": "2026-11-12",
+   "title": "QIOMALA Pressure Washers Recalled Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards",
+   "productDescription": "QIOMALA Pressure Washers",
+   "reason": "This recall involves QIOMALA-branded pressure washers with model number “HWT12P”. The 1.2 GPM electric pressure washers were sold in green with black and in blue with black and measure about 14 inches deep, 11 inches wide and 15 inches high. The pressure washers came with a 500 ml soap tank, four quick disconnect nozzles and a 20-foot hose. Model number “HWT12P” is printed on a label on back of the unit, near the power cord entry point.",
+   "hazards": [
+    "The recalled pressure washers lack an adequate-length power cord, which can encourage use of an extension cord, posing a serious risk of injury or death from shock and electrocution hazards."
+   ],
+   "firm": "Ningbo Miyao E-Commerce Co., dba QIOMALA, of China",
+   "distribution": "Sold Online At:\nAmazon.comfrom April 2026through June 2026 for about $130.",
+   "remedies": [
+    "Consumers should stop using the recalled pressure washers immediately and contact QIOMALA for a full refund. Consumers will be asked to unplug the pressure washer, cut the power cord in half and send a photo of the destroyed power washer, showing the model number, to QIOMALA@163.com. Consumers should then dispose of the destroyed recalled product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/QIOMALA-Pressure-Washers-Recalled-Due-to-Serious-Risk-of-Injury-or-Death-from-Shock-and-Electrocution-Hazards"
+  },
+  {
+   "id": "cpsc:27083",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27083",
+   "date": "2026-11-12",
+   "title": "SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Small Parts Ban",
+   "productDescription": "Baby Rattle and Teether Toy Sets",
+   "reason": "This recall involves Baby Rattle and Teether Toy Sets. The sets include seven toys in a variety of pastel colors and shapes. SKU “sk25070936134444119” is located on the upper right corner of a label on the product packaging.",
+   "hazards": [
+    "The recalled toy sets violate the small parts ban because they are intended for children under three years old and the purple and orange knobs can detach from the product, posing a deadly choking hazard to young children."
+   ],
+   "firm": "SHEIN Distribution Corporation, of Los Angeles, California",
+   "distribution": "Sold Online At:\nUS.Shein.com from November 2025 through July 2026 for about $10",
+   "remedies": [
+    "Consumers should stop using the recalled toy sets immediately, take them away from children, and contact SHEIN for a refund. Consumers will be asked to affirm they disposed of the toy sets to receive a refund.",
+    "Refund"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban"
+  },
+  {
+   "id": "cpsc:27066",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27066",
+   "date": "2026-11-05",
+   "title": "Arlopu Recalls Slide Playsets Due to Risk of Serious Injury and Death from Head and Neck Entrapment Hazards",
+   "productDescription": "Arlopu Slide Playsets",
+   "reason": "This recall involves Arlopu Slide Playsets with model numbers KT-CS17 and LY-31. The plastic playsets are designed for indoor or outdoor use and contain multiple activity components, including a slide and a basketball hoop. The playsets are available in tan, red, blue, yellow, gray and green. Model number KT-CS17 is printed on a label located on the underside of the elevated platform of the playset.  Model LY-31 is printed on a label located on the upper back panel behind the slide of the plays…",
+   "hazards": [
+    "The recalled products contain multiple openings where a child’s torso can fit through the opening, but a child’s head cannot, posing a risk of serious injury and death due to head and neck entrapment hazards. Additionally, the basketball nets on the recalled products with model number KT-CS17 can come unhooked from the rim, forming a loop large enough for a child’s head, posing entanglement and strangulation hazards."
+   ],
+   "firm": "SHENZHENSHIMINGXIAOSHANGMAOYOUXIANGONGSI dba Arlopu, of China",
+   "distribution": "Sold Online At:\nAmazon.com and Walmart.com from April 2023 through August 2026 for between $90 and $130.",
+   "remedies": [
+    "Consumers should stop using the Arlopu Slide Playsets immediately and store them away from children. Contact Arlopu for a free repair kit, which includes redesigned panels, basketball hoops and installation instructions. Consumers will be asked to provide a photo of the product showing the model number to arlopu_support@163.com. Upon receipt of the photo, the firm will mail the free repair kit directly to consumers. Once the repair has been completed, consumers should write “RECALLED” with permanent marker on the removed components and dispose of the removed components.",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Arlopu-Recalls-Slide-Playsets-Due-to-Risk-of-Serious-Injury-and-Death-from-Head-and-Neck-Entrapment-Hazards"
+  },
+  {
+   "id": "cpsc:27072",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27072",
+   "date": "2026-11-05",
+   "title": "Baby Brezza Enterprises Recalls SuperFast Sterilizer Dryers Due to Overheating and Burn Hazards",
+   "productDescription": "SuperFast Sterilizer Dryers",
+   "reason": "This recall involves the SuperFast Sterilizer Dryer, a countertop appliance that uses a push-button control to sterilize and dry baby bottles, breast pump parts and accessories in ten minutes. The recalled units have model numbers BRZ0083, BRZ0154 and BRZ0156. The model number is printed on the product label located on the bottom of the unit. ",
+   "hazards": [
+    "The recalled sterilizer dryers can overheat when plugged in and operating, posing a risk of injury from a burn hazard if the surface is handled."
+   ],
+   "firm": "Baby Brezza Enterprises LLC, of Newark, New Jersey",
+   "distribution": "Sold At:\nTJ Maxx and Marshall’s storesnationwide and online at babybrezza.com, target.com and babylist.com from January 2024 through October 2026 for between $160 and $180.",
+   "remedies": [
+    "Consumers should stop using the recalled sterilizer dryers immediately and contact Baby Brezza Enterprises for a free replacement sterilizer dryer, including shipping at no cost to the consumer. Consumers will be asked to register at https://babybrezza.com/pages/about?view=v3-recalls, complete the recall form, unplug the product, cut the power cord to destroy the sterilizer dryer and upload photos. Send photos of the model number on the label of the dryer the destroyed appliance and the return authorization number to recall@babybrezza.com. After uploading the photos, consumers should dispose of the recalled sterilizer dryers in accordance with local and state ordinances.",
+    "Replace"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Baby-Brezza-Enterprises-Recalls-SuperFast-Sterilizer-Dryers-Due-to-Overheating-and-Burn-Hazards"
+  },
+  {
+   "id": "cpsc:27065",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27065",
+   "date": "2026-11-05",
+   "title": "Bose Recalls Lithium-Ion Battery Packs for S1 Pro and S1 Pro+ Bluetooth Speaker Systems Due to Risk of Injury from Fire and Overheating Hazards",
+   "productDescription": "Bose S1 Pro System Battery Pack and S1 Pro+ System Battery Packs for use with Bose S1 Pro and Bose S1 Pro+ Speaker Systems.",
+   "reason": "This recall involves lithium-ion rechargeable battery packs intended for use with Bose S1 Pro and S1 Pro+ Portable Bluetooth Speaker Systems. The serial number of the battery packs included in this recall begins with any one of the following six digits: 083723, 078352, 084105, 078591, 078592, 084106, or 086409.  The 17-digit serial number for the battery pack is printed on a label placed at the bottom of the battery pack. The affected battery packs were sold with S1 Pro and S1 Pro+ Portable Blu…",
+   "hazards": [
+    "The recalled lithium-ion battery packs can overheat and ignite, posing a risk of injury from fire and overheating hazards."
+   ],
+   "firm": "Bose Corporation, of Framingham, Massachusetts",
+   "distribution": "Sold At:\nBose, Best Buy and other retail stores and distributors nationwide and online at Amazon.com, Bose.com, BestBuy.com, Walmart.com and other websites from December 2017 through July 2026 for between $100 and $160 for the individual battery packs. The speaker systems were sold with the battery…",
+   "remedies": [
+    "Consumers should remove the recalled battery packs installed in any S1 Pro and S1 Pro+ Portable Bluetooth Speaker Systems and stop using the battery packs immediately. Once the battery pack is removed, consumers may continue to use their S1 Pro and S1 Pro+ Portable Bluetooth Speakers while connected to AC power. Consumers will be asked to register and provide the affected battery pack’s serial number at www.support.bose.com/s1-battery-recall to receive a free replacement battery pack. For battery packs that are not installed in the speaker systems, consumers can simply view the serial number and provide that number to the website listed above. Consumers should dispose of the affected battery pack in accordance with local and state regulations. \n\nNote: Do not throw this recalled lithium-ion battery pack in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery pack for disposal. Before taking your battery pack to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+    "Replace"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Bose-Recalls-Lithium-Ion-Battery-Packs-for-S1-Pro-and-S1-Pro-Bluetooth-Speaker-Systems-Due-to-Risk-of-Injury-from-Fire-and-Overheating-Hazards-0"
+  },
+  {
+   "id": "cpsc:27070",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27070",
+   "date": "2026-11-05",
+   "title": "C.A.M.P. Recalls Mountain Ice Axes Due to Risk of Serious Injury or Death from Fall Hazard",
+   "productDescription": "X-Dream, X-Dream Total Dry, X-All Mountain Hammer and X-All Mountain Adze",
+   "reason": "This recall includes X-Dream, X-Dream Total Dry, X-All Mountain Hammer and X-All Mountain Adze. These products are designed for vertical ice climbing. The batch number is located on the side of the shaft.  “CAMP” is written in white lettering on the ice axes shaft. The recalled nut and bolt kit were also sold as an accessory item as model number 3641.\n\nRecalled Models and Batches\n\n• X-Dream (model: 3570): Batches 10/24, 07/25, 10/25, 12/25\n\n• X-Dream Total Dry (model: 3609): Batches 10/24, 07/2…",
+   "hazards": [
+    "A screw on the recalled mountain ice axes can loosen during use, causing the handle or pick to detach, posing a risk of serious injury or death from fall hazard."
+   ],
+   "firm": "C.A.M.P. USA Inc., of Golden, Colorado",
+   "distribution": "Sold At:\nREI stores nationwide and online at Camp-usa.com, Backcountry.com, Amazon.com and REI.com from November 2025 through September 2026 for between $30 and $330.",
+   "remedies": [
+    "Consumers should stop using the recalled mountain ice axes immediately and register at https://www.camp-usa.com/x-bolt-recall-102026 to receive a free repair kit. Consumers should have the model and batch number available, which can be found on the side of the axes’ shaft. Consumers can either contact C.A.M.P. for a free repair kit with instructions to repair the axes themselves or have the firm repair the ice axes.  The firm will send the consumer a prepaid shipping label and packaging to return the recalled axes to the firm.",
+    "Repair"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/CAMP-Recalls-Mountain-Ice-Axes-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard"
+  },
+  {
+   "id": "cpsc:27069",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27069",
+   "date": "2026-11-05",
+   "title": "Gourmia Recalls 9-Slice Digital Air Fryer Ovens Due to Burn Hazard",
+   "productDescription": "Gourmia Stainless Steel Digital 9 Slice Digital Air Fryer Ovens",
+   "reason": "This recall involves Gourmia 9-SliceDigitalAir Fryer Ovens with model number GTF7530, and UPC Code 810002862779. The recalled ovens are stainless steel and have two spring-loaded glass front French doors with metal handles. The Ovens can be identified with model and UPC codes on packaging. The Model number GTF7530 and codes 3021 to 0126 can also be found on a label on back of the unit.",
+   "hazards": [
+    "The oven’s doors can unexpectedly close when bumped, posing a burn hazard to consumers retrieving hot food."
+   ],
+   "firm": "The Steelstone Group LLC, dba Gourmia, of Brooklyn, New York.",
+   "distribution": "Sold At:\nTarget stores nationwide and online at Target.com from October 2021 through June 2026 for about $150.",
+   "remedies": [
+    "Consumers should stop using the recalled Ovens immediately and contact Gourmia for a free repair kit by mail. The repair kit will include an added doorstop and instructions on how to install.",
+    "Repair"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Gourmia-Recalls-9-Slice-Digital-Air-Fryer-Ovens-Due-to-Burn-Hazard"
+  },
+  {
+   "id": "cpsc:27068",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27068",
+   "date": "2026-11-05",
+   "title": "Jiastfeng Recalls HAUOMS Eight-drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units",
+   "productDescription": "HAUOMS Eight-drawer Dressers",
+   "reason": "This recall involves HAUOM-branded Eight-drawer dressers. The wooden black dressers measure about 27.6 inches wide, 15.8 inches long, 59.1 inches tall, and weigh about 112.4 pounds. \"SKU: AJ_DJ504298_1\" is printed on the product packaging.",
+   "hazards": [
+    "The recalled dressers are unstable if they are not anchored to the wall, posing tip-over and entrapment hazards that can result in risks of serious injuries or death to children. The dressers violate the mandatory safety standards as required by the STURDY Act."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from May 2025 through September 2026 for about $150. | Zhengzhoushi Rupiao Electronic Commerce Co., Ltd., dba Jiastfeng, of China",
+   "remedies": [
+    "Consumers should stop using the recalled dressers immediately if they are not anchored to the wall, place them in an area that children cannot access and contact Jiastfeng for a full refund. Consumers will be asked to write in permanent marker “RECALLED” on the top, front and sides of the dresser, remove all drawers and send photos of the marked and disassembled dresser to recall@hauoms.com. Consumers should then dispose of the product.",
+    "Refund"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Jiastfeng-Recalls-HAUOMS-Eight-drawer-Dressers-Due-to-Risk-of-Serious-Injury-or-Death-from-Tip-Over-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Clothing-Storage-Units"
+  },
+  {
+   "id": "cpsc:27071",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27071",
+   "date": "2026-11-05",
+   "title": "Kikea Store Recalls X-VESOLJE Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation; Violate Mandatory Standards for Nursing Pillows",
+   "productDescription": "X-VESOLJE Nursing Pillows",
+   "reason": "This recall involves X-VESOLJE Nursing Pillows, model number NP001. The nursing pillows are C-shaped and sold in white with leaves pattern, dark brown with multicolored feather pattern and multicolored puzzle piece pattern. There are no markings or labels on the product.",
+   "hazards": [
+    "The recalled nursing pillows violate the mandatory safety standards for nursing pillows because they can obstruct an infant’s breathing, posing a serious risk of injury or death from suffocation."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from April 2025 through June 2026 for between $24 and $34. | Shenzhen Yiyi Jiajia Trading Co., Ltd., doing business asKikea Store, of China",
+   "remedies": [
+    "Consumers should stop using the recalled nursing pillows immediately and contact Kikea Store for a full refund. Consumers will be asked to cut the pillow in half after confirming the recalled pillow with the firm and send a photo of the destroyed pillow to zsally929@gmail.com. Consumers should then dispose of the product.",
+    "Refund"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Kikea-Store-Recalls-X-VESOLJE-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows"
+  },
+  {
+   "id": "cpsc:27067",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27067",
+   "date": "2026-11-05",
+   "title": "Little Giant Recalls Ladders with Rapid Locks Due to Risk of Serious Injury from Fall Hazard",
+   "productDescription": "Little Giant ladders with Rapid Locks",
+   "reason": "This recall involves Little Giant ladders with Rapid Locks. Rapid Locks are designed to insert into ladder rungs for the purpose of adjusting the ladder’s height. Rapid Locks are black or orange and are located on each ladder leg. The affected models are Adjustable Fortress 2.0, Conquest 2.0, Dark Horse 2.0, Epic, King Kombo XT, Leveler, MegaLite, MegaLite+, Multi, Quantum and Vector. The brand name Little Giant and the model name are located on the side of the ladder. Only ladders without an o…",
+   "hazards": [
+    "The ladders can suddenly retract if the Rapid Locks are not fully engaged, posing a fall hazard to consumers."
+   ],
+   "firm": "Little Giant Ladder Systems, LLC, of Springville, Utah",
+   "distribution": "Sold At:\nLowe’s, Costco and other stores nationwide and online at Lowes.com, Amazon.com, Costco.com, LittleGiantLadders.com and other websites from December 2015 through October 2026 for about $100 to $1,000.",
+   "remedies": [
+    "Consumers should stop using the recalled ladders immediately until they review the information at www.littlegiantladders.com/pages/recalls or via the QR code on the ladder and contact Little Giant for a repair kit containing warning labels and instructions. The additional instructions and labels, which should be affixed to the ladder, advise consumers to verify that their Rapid Locks are properly engaged before every use and to maintain their locks with lubrication. Consumers who follow the provided instructions and have a Rapid Lock that does not function properly after the application of lubrication should contact Little Giant for evaluation. If a lock does not function properly after this evaluation, the company will offer the choice of a replacement ladder of the same or equivalent model or a refund ranging from a depreciated value determined by date of purchase up to full purchase price for ladders purchased within the past 12 months.",
+    "Refund",
+    "Replace",
+    "Repair"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Little-Giant-Recalls-Ladders-with-Rapid-Locks-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+  },
+  {
+   "id": "cpsc:27076",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27076",
+   "date": "2026-11-05",
+   "title": "Magnetopia Recalls Magnetic Building Cubes and Blocks Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard",
+   "productDescription": "Magnetopia Magnetic Building Cubes and Blocks",
+   "reason": "This recall involves Magnetopia-branded Magnetic Building Cubes and Blocks, which are magnetic cubes sold in sets of 60, 100, 150 and 200. The cubes contain small, powerful magnets that allow the cubes to stick together and create 3D designs. The sets are available in a variety of themed building/landscape designs and colors. The following styles and models are included in the recall:\n\nStyle Name\tModel Number\nDarkhouse\tMAT-030\nArean\tMAT-031\nDarkgrass\tMAT-032\nFarmday\tMAT-033\nBluehous\tMAT-034\nPin…",
+   "hazards": [
+    "The recalled magnetic building cubes contain magnets that can become loose if the cubes break or open, posing a magnet ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death."
+   ],
+   "firm": "HBT LTD, dba Magnetopia, of Hong Kong",
+   "distribution": "Sold Online At:\nMagnetopia.comfrom April 2025 through October 2026 for between $20 and $40.",
+   "remedies": [
+    "Consumers should stop using the recalled magnetic building cubes immediately and contact Magnetopia for a full refund. Consumers will be provided with a pre-paid label to return the recalled magnetic cubes to receive a refund.",
+    "Refund"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Magnetopia-Recalls-Magnetic-Building-Cubes-and-Blocks-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Hazard"
+  },
+  {
+   "id": "cpsc:27073",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27073",
+   "date": "2026-11-05",
+   "title": "Sanven Technology Recalls Vevor BMX Bicycles Due to Risk of Serious Injury or Death from Crash Hazard; Violate Federal Requirements for Bicycles",
+   "productDescription": "Vevor BMX Bicycles",
+   "reason": "This recall involves Vevor-branded 20-inch and 24-inch BMX bicycles, models SS24001 and SS24002. The model numbers are printed on the product packaging.  The bicycles were sold in black. The Vevor logo is printed across the downtube of the frame on the bikes.",
+   "hazards": [
+    "The bicycles violate the mandatory safety regulation for bicycles, because they are not equipped with a chain guard. Loose clothing can get entrapped in the chain drive, posing a risk of serious injury or deadly crash hazard. In addition, the bicycles do not comply with the labeling requirements."
+   ],
+   "firm": "Sanven Technology Ltd., Rancho Cucamonga, California.",
+   "distribution": "Vevorstores nationwide and online at www.vevor.com from October 2024 through April 2026 for between $152 and $188.",
+   "remedies": [
+    "Consumers should stop using the BMX bicycles immediately and contact Sanven Technology for a free repair kit. Consumers will be shipped free chain guards, with detailed installation tutorials and provided with after-sales support (such as customer service email) to help solve any issues arising during self-installation.",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-BMX-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Federal-Requirements-for-Bicycles"
+  },
+  {
+   "id": "cpsc:27074",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27074",
+   "date": "2026-11-05",
+   "title": "U.S. Titan Recalls X-Pro Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+   "productDescription": "X-PRO’s Eagle Youth All-Terrain Vehicles (ATVs)",
+   "reason": "This recall involves X-Pro Eagle youth ATVs. The gas-powered, 110cc vehicles were sold in black, blue, red, pink, spider black, spider blue, spider red, leaf pink and tree camo. “X-PRO” is printed on the ATV’s side panel and “This ATV is subject to Titan Imports Inc.’s Action Plan approved by the U.S. Consumer Product Safety Commission” on a plate on the left front side of the frame.",
+   "hazards": [
+    "The recalled ATVs violate the mandatory ATV safety standard because the speed-adjusting module included with the vehicle allows for the ATV’s speed to be adjusted in excess of the maximum speed for vehicles intended for children 6 years old and older, posing a risk of serious injury or death from a crash."
+   ],
+   "firm": "Titan Imports, Inc., dba U.S. Titan, of Ontario, California",
+   "distribution": "Sold Online At:\nWalmart.com, Powersportsmax.com, Xprousa.com, Amazon.com and eBay.comfrom July 2025 through September 2025for between $680 and $980. | Moshin, LLC., dba. X-PRO, of Carrollton, Texas",
+   "remedies": [
+    "Consumers should  stop using the speed-adjusting module included with the vehicle immediately and contact X-PRO for a $100 refund. Consumers can continue using the vehicle without the module. Consumers will be asked to return the module using a prepaid shipping label.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/U-S-Titan-Recalls-X-Pro-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs"
+  },
+  {
+   "id": "cpsc:27064",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27064",
+   "date": "2026-11-05",
+   "title": "Vanderhall North America Recalls All Model Year 2024-2026 Brawley Electric Recreational Off-road Vehicles Due to Injury and Crash Hazards",
+   "productDescription": "Model Year 2024-2026 Brawley GTS Electric Recreational Off-road Vehicles (ROVs)",
+   "reason": "This recall involves all Model Year 2024-2026 Brawley GTS Electric ROVs. Each vehicle has a unique VIN number located under the dashboard on the driver’s side of the vehicle. The VIN Numbers for the recalled vehicles range from XXXXXXXXXXX005927-XXXXXXXXXXX005990 (2024 models), XXXXXXXXXXX005992- XXXXXXXXXXX006074 (2025 models) and XXXXXXXXXXX006077- XXXXXXXXXXX006152 (2026 models) and can be found under the dashboard on the driver’s side of the vehicle. The Vanderhall logo is located on the bo…",
+   "hazards": [
+    "The seat belts in Brawley ROVs can permanently lockup in the fully retracted position. If this occurs, consumers would be unable to reset the seat belt and put it on when the vehicle is operating, posing injury and crash hazards to consumers."
+   ],
+   "firm": "Vanderhall North America LLC, of Provo, Utah",
+   "distribution": "Sold At:\nVanderhall dealers in Utah, Ohio, Michigan, Texas, Montana, North Carolina, Oklahoma and Arizona from April 2024 to June 2026 for about $50,000.",
+   "remedies": [
+    "Consumers should stop using the recalled vehicles immediately and contact an authorized Vanderhall dealer to schedule a free repair. A technician will install an insert into the seat belt guide slot on each seat that will reduce the speed the seat belt retracts, preventing the lockup from occurring.",
+    "Repair"
+   ],
+   "url": "https://www.cpsc.gov/Recalls/2027/Vanderhall-North-America-Recalls-All-Model-Year-2024-2026-Brawley-Electric-Recreational-Off-road-Vehicles-Due-to-Injury-and-Crash-Hazards"
+  },
+  {
+   "id": "cpsc:27055",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27055",
+   "date": "2026-10-29",
+   "title": "Bodum USA Recalls 5.9 Million French Press Coffee Makers with Replaceable Glass Carafes Due to Risk of Serious Burn Injury",
+   "productDescription": "Bodum French Press coffee makers with 8-cup and 12-cup replaceable glass carafes (Bistro, Brazil, Caffettiera, Chambord, Crema, Java, Jesper, and Kenya models)",
+   "reason": "This recall involves Bodum 8-cup and 12-cup Bistro, Brazil, Caffettiera, Chambord, Crema, Java, Jesper, and Kenya model French Press coffee makers with replaceable glass carafes. The Bodum name appears on the frame and inner lid of most models, and is engraved, along with product warnings, on the glass carafes. Additional photos and model-identifying information are available on the recall website.\n\n",
+   "hazards": [
+    "The carafe can unexpectedly break during use if the glass carafe is damaged or cracked, including by use of a metal spoon to stir the coffee, posing a risk of serious burn injuries."
+   ],
+   "firm": "Bodum USA, Inc., of New York, New York",
+   "distribution": "Sold At:\nTarget, Walmart, and coffee and home goods stores nationwide and online at Bodum.com, Amazon.com, Target.com, Walmart.com and other online retailers from 1974 through October 2026 for about $15 to $65.",
+   "remedies": [
+    "Consumers should stop using metal spoons or utensils to stir coffee in the glass carafe immediately and contact Bodum to receive a plastic Bodum stirring spoon and warning label. The label reminds consumers not to use cracked or damaged carafes and not to use metal spoons to stir contents in the glass carafe in order to avoid damaging the glass, which can lead to breakage during use.",
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Bodum-USA-Recalls-5-9-Million-French-Press-Coffee-Makers-with-Replaceable-Glass-Carafes-Due-to-Risk-of-Serious-Burn-Injury"
+  },
+  {
+   "id": "cpsc:27054",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27054",
+   "date": "2026-10-29",
+   "title": "DREO Recalls DR-HSH015 Space Heaters Due to Fire and Burn Hazards",
+   "productDescription": "DREO Space Heaters, model DR-HSH015",
+   "reason": "This recall involves DREO space heaters, model number DR-HSH015. The ceramic, electric heaters are black and measure about 11.5 inches wide and 13 inches tall and include a remote control. Only units manufactured from April 2025 through January 2026 are included in this recall. The manufacture date, in YYYY/MM format, and the model number are printed on a label on the heater’s underside and “DREO” on the front of the unit. ",
+   "hazards": [
+    "The recalled space heaters can overheat and ignite, posing fire and burn hazards."
+   ],
+   "firm": "Hesung Innovation Corp, dba DREO, of Clifton, New Jerse",
+   "distribution": "Sold At:\nCostco stores nationwide and online at Dreo.com, BestBuy.com, Kohls.com, Lowes.com, QVC.com, HomeDepot.com, B2BRenew.com and Costco.com from September 2025 through October 2026 for between $70 and $110.",
+   "remedies": [
+    "Consumers should stop using the recalled space heaters immediately and contact DREO for a free replacement space heater. Consumers will be asked to unplug the space heater, destroy it by cutting the electrical cord and follow instructions to send a photo of the destroyed heater.",
+    "Replace"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/DREO-Recalls-DR-HSH015-Space-Heaters-Due-to-Fire-and-Burn-Hazards"
+  },
+  {
+   "id": "cpsc:27045",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27045",
+   "date": "2026-10-29",
+   "title": "Fashion Brand Apparel Recalls QZH.DUAO Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+   "productDescription": "QZH.DUAO Children’s Pajama Sets",
+   "reason": "This recall involves QZH.DUAO pajama sets. The pajama sets consist of short-sleeve tops and matching pants. They were sold in Pink Bow, Pink, Black, Light Blue, Purple, Mint Green, Hot Pink, Pink Bowknot, Blue Bowknot, Pink Strawberry and Pink Bow Flower and in sizes 4-5T through 13-14 years. ",
+   "hazards": [
+    "The recalled children’s pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious burn injuries."
+   ],
+   "distribution": "Sold Online At:\nAmazon.com from February 2026 through July 2026 for about $23. | Xingtai Yunchuang Commerce and Trade Ltd., dba Fashion Brand Apparel Co., of China",
+   "remedies": [
+    "Consumers should stop using the recalled pajama sets immediately and contact Fashion Brand Apparel for a full refund. Consumers will be asked to cut the pajamas in half and email a photo of the destroyed pajama set to qzh.duaoproductrecall@outlook.com to receive the refund. Consumers should then dispose of the destroyed product.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Fashion-Brand-Apparel-Recalls-QZH-DUAO-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear"
+  },
+  {
+   "id": "cpsc:27056",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27056",
+   "date": "2026-10-29",
+   "title": "HAIARA Power Banks Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards; Sold on Amazon.com by Mitrytech",
+   "productDescription": "HAIARA power banks",
+   "reason": "This recall involves HAIARA power banks, model W5 PRO, sold on Amazon.com by Mitrytech. The power banks are black and have “20W” printed on the front and “Model: W5 PRO” printed on the side. The seller name, Mitrytech, and brand name, HAIARA, are located on the purchase receipt. This warning applies to power banks with no date code (formatted “YYYYMMDD”) printed on the side.",
+   "hazards": [
+    "The power bank’s lithium battery can explode and ignite, posing fire and burn hazards to consumers."
+   ],
+   "distribution": "Sold At:\nAmazon.com from May 2025 through September 2026 for between $18 to $22. | Huizhou Yancheng Trading Co., Ltd. d/b/a Mitrytech, of China",
+   "remedies": [
+    "Consumers should stop using the recalled power banks immediately. Consumers who purchased their power banks on Amazon.com from Mitrytech should contact Mitrytech for instructions on how to receive a full refund. To receive a refund, consumers will be required to submit a photo of their recalled power bank with the word “recalled” written on it in permanent marker and confirm disposal of the power bank in accordance with applicable laws and regulations.",
+    "Refund"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech"
+  },
+  {
+   "id": "cpsc:27060",
+   "source": "cpsc",
+   "agency": "CPSC",
+   "recallNumber": "27060",
+   "date": "2026-10-29",
+   "title": "Harkla Recalls Children’s Sensory Swings Due to Risk of Serious Injury from Fall Hazard",
+   "productDescription": "Harkla Sensory Swings",
+   "reason": "This recall involves Harkla’s children’s sensory swings. The compression swings have a blue fabric seat and come with a four-hole hook and ceiling mounting hardware for suspension, with a drop length of 18 to 24 inches. Only swings with a four-hole hook are included in this recall. SKU number LS-COMP-1BLU or LS-COMP-1BLU-SW is printed on the side of the product packaging.",
+   "hazards": [
+    "The recalled swings’ ceiling hook can separate from its plate, posing a risk of serious injury from a fall hazard."
+   ],
+   "firm": "Base Products LLC, dba Harkla, of Boise, Idaho",
+   "distribution": "Sold At:\nSensory Tool House, Hammer & Jacks, Loaded Sensory and Renew (Faire), and online at Amazon.com and Harkla.co from March 2020 through December 2025 for between $100 and $130.",
+   "remedies": [
+    "Repair"
+   ],
+   "url": "https://cpsc.gov/Recalls/2027/Harkla-Recalls-Childrens-Sensory-Swings-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+  }
+ ]
 }
