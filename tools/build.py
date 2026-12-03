@@ -36,7 +36,7 @@ h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .t
 .cta:hover{background:#333}
 .wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
 td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
-.was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
+.was{color:#767676;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
 label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
 .bio-controls{margin:12px 0 14px}
 .bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
@@ -54,7 +54,7 @@ label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1
 .bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .related{border-top:1px solid #ddd;margin-top:18px;padding-top:4px} .related ul{padding-left:1.2em;margin:6px 0}
 /* Dark mode must stay LAST: same-specificity rules after it would override it (HT-09). */
-@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}.bio-num{background:#eee;color:#111}.related{border-color:#333}}"""
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}.bio-num{background:#eee;color:#111}.related{border-color:#333}.comm{color:#bbb}.pct{color:#5cd65c}.was{color:#999}.bio-badge{color:#6fd36f}.bio-card.is-trap .bio-badge{color:#ff7a8a}}"""
 
 
 def nav(r, brand="DudCheck"):
