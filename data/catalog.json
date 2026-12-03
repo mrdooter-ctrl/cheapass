@@ -100,7 +100,7 @@
    "name": "GMKtec NucBox KB2 Max (barebone)",
    "source": "shopify",
    "feed": "https://www.gmktec.com",
-   "match": "gmktec-nucbox-kb2-max-mini-pc-intel®-11th-i5-11320h",
+   "match": "gmktec-nucbox-kb2-max-mini-pc-intel\u00ae-11th-i5-11320h",
    "cols": {
     "CPU": "Intel i5-11320H",
     "Comes with": "No RAM or SSD"
@@ -109,7 +109,7 @@
    "price": 239.99,
    "was": null,
    "checked": "2026-12-02",
-   "url": "https://www.gmktec.com/products/gmktec-nucbox-kb2-max-mini-pc-intel®-11th-i5-11320h",
+   "url": "https://www.gmktec.com/products/gmktec-nucbox-kb2-max-mini-pc-intel\u00ae-11th-i5-11320h",
    "amazon": "GMKtec NucBox KB2 Max",
    "tracking_links": {
     "pricehistory": "https://pricehistory.app/?search=https%3A%2F%2Fwww.gmktec.com%2Fproducts%2Fgmktec-nucbox-kb2-max-mini-pc-intel%C2%AE-11th-i5-11320h"
@@ -2510,7 +2510,7 @@
     "Tier": "4TB (heavy workload)",
     "Best for": "Heavy ZFS / Proxmox / creator rigs"
    },
-   "note": "Top-tier 4TB Gen4 drive with 2,400 TBW endurance and DRAM. Double-sided — check clearance in tight mini PCs.",
+   "note": "Top-tier 4TB Gen4 drive with 2,400 TBW endurance and DRAM. Double-sided \u2014 check clearance in tight mini PCs.",
    "price": null,
    "was": null,
    "checked": null,
@@ -2534,7 +2534,7 @@
     "Tier": "425VA (entry, no USB data)",
     "Best for": "Router, modem and Pi"
    },
-   "note": "Keeps Wi-Fi and a Raspberry Pi up through short flickers. No USB shutdown cable — step up to 600VA+ for a NAS.",
+   "note": "Keeps Wi-Fi and a Raspberry Pi up through short flickers. No USB shutdown cable \u2014 step up to 600VA+ for a NAS.",
    "price": null,
    "was": null,
    "checked": null,
@@ -2942,7 +2942,7 @@
     "Role": "USB 2.0 protocol step-down hub",
     "Best for": "Mini PCs that only have USB 3.0 ports"
    },
-   "note": "No USB 3.0 SuperSpeed lines inside the hub — cleanly isolates Zigbee + Bluetooth sticks from USB 3.0 noise.",
+   "note": "No USB 3.0 SuperSpeed lines inside the hub \u2014 cleanly isolates Zigbee + Bluetooth sticks from USB 3.0 noise.",
    "price": null,
    "was": null,
    "checked": null,
@@ -3086,7 +3086,7 @@
     "Form / Thermal": "Single-sided Gen4 (4TB max fit)",
     "Best for": "Single-slot mini PCs & all-SSD NAS"
    },
-   "note": "Confirmed single-sided at 4TB (rare!) — avoids bottom-component crush in slim cases.",
+   "note": "Confirmed single-sided at 4TB (rare!) \u2014 avoids bottom-component crush in slim cases.",
    "price": null,
    "was": null,
    "checked": null,
@@ -3110,7 +3110,7 @@
     "Form / Thermal": "Single-sided TLC + DRAM (1TB)",
     "Best for": "Proxmox OS & VM write endurance"
    },
-   "note": "Buy the non-heatsink bare version — pre-mounted desktop heatsinks fail mini-PC lid clearance.",
+   "note": "Buy the non-heatsink bare version \u2014 pre-mounted desktop heatsinks fail mini-PC lid clearance.",
    "price": null,
    "was": null,
    "checked": null,
@@ -3948,7 +3948,7 @@
    "id": "pg-cure-strips",
    "group": "print_cure",
    "brand": "",
-   "name": "Temperature indicator strips (270 to 330°F)",
+   "name": "Temperature indicator strips (270 to 330\u00b0F)",
    "source": "amazon",
    "route_url": "https://www.amazon.com/s?k=temperature+indicator+strips+270+330+F",
    "cols": {
@@ -4092,6 +4092,40 @@
    "price": null,
    "was": null,
    "checked": null
+  },
+  {
+   "id": "blackview-mp20-8-256",
+   "group": "minipc",
+   "brand": "Blackview",
+   "name": "Blackview MP20 Mini PC (AMD Ryzen 3 3300U, 8GB / 256GB)",
+   "source": "manual",
+   "price": 283.0,
+   "was": 471.0,
+   "checked": "2026-12-03",
+   "cols": {
+    "Chip": "AMD Ryzen 3 3300U",
+    "Memory": "8GB RAM / 256GB SSD",
+    "Extras": "Windows 11 Pro, VESA mount"
+   },
+   "note": "Blackview Official Store. Compact desktop/homelab box. Price as of Dec 3, 2026. Check the store for the current price.",
+   "url": "https://store.blackview.hk/products/mp20-price"
+  },
+  {
+   "id": "blackview-mp20-16-512",
+   "group": "minipc",
+   "brand": "Blackview",
+   "name": "Blackview MP20 Mini PC (AMD Ryzen 3 3300U, 16GB / 512GB)",
+   "source": "manual",
+   "price": 346.0,
+   "was": 471.0,
+   "checked": "2026-12-03",
+   "cols": {
+    "Chip": "AMD Ryzen 3 3300U",
+    "Memory": "16GB RAM / 512GB SSD",
+    "Extras": "Windows 11 Pro, VESA mount"
+   },
+   "note": "Blackview Official Store. Compact desktop/homelab box. Price as of Dec 3, 2026. Check the store for the current price.",
+   "url": "https://store.blackview.hk/products/mp20-price"
   }
  ],
  "_awin": {

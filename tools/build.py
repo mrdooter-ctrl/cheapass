@@ -60,6 +60,7 @@ def nav(r, brand="DudCheck"):
             f'<a href="{r}bio/index.html">Live Bio Feed</a>'
             f'<a href="{r}deals/gmktec.html">GMKtec</a><a href="{r}deals/beelink.html">Beelink</a>'
             f'<a href="{r}deals/unifydrive.html">UnifyDrive</a>'
+            f'<a href="{r}deals/blackview.html">Blackview</a>'
             f'<a href="{r}guides/cheap-nas.html">NAS guide</a><a href="{r}guides/mini-pc-homelab.html">Mini PC guide</a>'
             f'<a href="{r}guides/index.html">All guides</a><a href="{r}index.html#under-30">Under $30</a>'
             f'<a href="{r}index.html#ladders">Ladders</a><a href="{r}index.html#fixes">Fix BOMs</a></nav>')
@@ -131,9 +132,10 @@ class Ctx:
 
     def link(self, it, text, cls=""):
         u, aff = self.url(it)
-        rel = "sponsored nofollow" if aff else "nofollow"
+        rel = "sponsored nofollow noopener" if aff else "nofollow"
+        extra = ' target="_blank"' if aff else ""
         c_attr = f' class="{cls}"' if cls else ""
-        return f'<a{c_attr} href="{html.escape(u)}" rel="{rel}">{html.escape(text)}</a>'
+        return f'<a{c_attr} href="{html.escape(u)}" rel="{rel}"{extra}>{html.escape(text)}</a>'
 
 
     def amazon(self, it):
@@ -553,12 +555,14 @@ def build_page(c, src):
         disclosure = ('<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. '
                       f'{ebrand} also uses affiliate links for Woot, Walmart, and partner retailers — '
                       'if you buy through our links, we may earn a commission at no extra cost to you. '
+                      'We also earn commissions through other affiliate programs, including Awin. '
                       f'<b>Picks reviewed: {TODAY.isoformat()}.</b> '
                       'Check Amazon for today\'s price &amp; clippable coupons — prices change by the hour. '
                       '<b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>')
     elif has_products:
         disclosure = ('<p class="note"><b>Disclosure:</b> Some links on this page are affiliate links for Amazon, Woot, Walmart, and partner retailers. '
                       f'If you buy through them, {ebrand} may earn a commission at no extra cost to you. '
+                      'We also earn commissions through other affiliate programs, including Awin. '
                       f'Prices last checked: <b>{checked or "not yet"}</b> on each brand\'s own US store. '
                       'Prices change fast. Check at checkout. '
                       f'As an Amazon Associate, {ebrand} earns from qualifying purchases.</p>')
