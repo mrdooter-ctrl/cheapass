@@ -4092,6 +4092,244 @@
    "price": null,
    "was": null,
    "checked": null
+  },
+  {
+   "id": "refurb-optiplex-micro",
+   "group": "fix_refurb",
+   "brand": "Dell",
+   "name": "Dell OptiPlex Micro (Renewed, 8th gen Core or newer)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Dell+OptiPlex+7070+Micro+renewed+i5",
+   "sub_id": "web_fix_refurb_refurb_optiplex_micro",
+   "cols": {
+    "Role": "Quietest 1L pick",
+    "Best for": "Plex with Quick Sync, Home Assistant, Pi-hole"
+   },
+   "note": "Look for 8th gen (7060) or newer: Windows 11 support and a better Quick Sync block. Confirm the power adapter is in the box.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "refurb-thinkcentre-tiny",
+   "group": "fix_refurb",
+   "brand": "Lenovo",
+   "name": "Lenovo ThinkCentre M720q / M920q Tiny (Renewed)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Lenovo+ThinkCentre+M720q+Tiny+renewed",
+   "sub_id": "web_fix_refurb_refurb_thinkcentre_tiny",
+   "cols": {
+    "Role": "Most expandable 1L pick",
+    "Best for": "Proxmox, a PCIe NIC via riser"
+   },
+   "note": "The M720q/M920q have a PCIe slot that takes a riser for a 2.5GbE or dual-port NIC. Check that the listing includes the slim-tip power brick.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "refurb-elitedesk-mini",
+   "group": "fix_refurb",
+   "brand": "HP",
+   "name": "HP EliteDesk 800 G4 / G5 Mini (Renewed)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=HP+EliteDesk+800+G4+Mini+renewed",
+   "sub_id": "web_fix_refurb_refurb_elitedesk_mini",
+   "cols": {
+    "Role": "Two NVMe slots",
+    "Best for": "Mirrored boot drives, small NAS-style builds"
+   },
+   "note": "The 800 G4/G5 Mini has two M.2 NVMe slots. Ask the seller to confirm BIOS is not admin-password locked.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "refurb-ddr4-sodimm-16",
+   "group": "fix_refurb",
+   "brand": "Crucial",
+   "name": "DDR4-2666/3200 SODIMM, 16GB stick",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Crucial+16GB+DDR4+3200+SODIMM+laptop+memory",
+   "sub_id": "web_fix_refurb_refurb_ddr4_sodimm_16",
+   "cols": {
+    "Role": "RAM top-up",
+    "Best for": "Refurbs that ship with 8GB"
+   },
+   "note": "Most 8th-10th gen 1L boxes take DDR4 SODIMM. Faster 3200 sticks run at the board's speed.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "refurb-nvme-500",
+   "group": "fix_refurb",
+   "brand": "WD",
+   "name": "M.2 2280 NVMe SSD, 500GB-1TB",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=WD+Blue+SN580+1TB+NVMe+M.2+2280",
+   "sub_id": "web_fix_refurb_refurb_nvme_500",
+   "cols": {
+    "Role": "Boot drive swap",
+    "Best for": "Replacing an unknown used drive"
+   },
+   "note": "Refurb drives have unknown hours. A fresh NVMe for the OS is the cheapest reliability fix.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "ram-ddr4-3200-16",
+   "group": "fix_ram",
+   "brand": "Crucial",
+   "name": "DDR4-3200 SODIMM 16GB (1.2V)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Crucial+16GB+DDR4+3200+SODIMM+CT16G4SFRA32A",
+   "sub_id": "web_fix_ram_ram_ddr4_3200_16",
+   "cols": {
+    "Role": "DDR4 boards",
+    "Best for": "Older N5105/N6005 and 8th-11th gen boxes"
+   },
+   "note": "Single-rank 1.2V JEDEC sticks are the safest pick. Avoid XMP-only kits in mini PCs.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "ram-ddr5-4800-16",
+   "group": "fix_ram",
+   "brand": "Crucial",
+   "name": "DDR5-4800 SODIMM 16GB",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Crucial+16GB+DDR5+4800+SODIMM+laptop+memory",
+   "sub_id": "web_fix_ram_ram_ddr5_4800_16",
+   "cols": {
+    "Role": "DDR5 boards",
+    "Best for": "Intel N100/N150/N305 boxes"
+   },
+   "note": "N-series chips run one memory channel and Intel lists 16GB as the official maximum. 16GB is the no-surprises upgrade.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "ram-ddr5-5600-32kit",
+   "group": "fix_ram",
+   "brand": "Crucial",
+   "name": "DDR5-5600 SODIMM 32GB kit (2x16GB)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=Crucial+32GB+kit+DDR5+5600+SODIMM+2x16GB",
+   "sub_id": "web_fix_ram_ram_ddr5_5600_32kit",
+   "cols": {
+    "Role": "Dual-channel DDR5",
+    "Best for": "Ryzen 7000/8000 and Core Ultra mini PCs"
+   },
+   "note": "Install as a matched pair. Expect a long first boot while the board trains the new memory.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "ram-esd-strap",
+   "group": "fix_ram",
+   "brand": "Rosewill",
+   "name": "Anti-static wrist strap",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=anti+static+wrist+strap+grounding",
+   "sub_id": "web_fix_ram_ram_esd_strap",
+   "cols": {
+    "Role": "Handling",
+    "Best for": "Working inside any mini PC"
+   },
+   "note": "Cheap insurance when the RAM slot sits next to the CPU and NVMe.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "thermal-paste-mx4",
+   "group": "fix_thermal",
+   "brand": "ARCTIC",
+   "name": "ARCTIC MX-4 thermal paste (4g)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=ARCTIC+MX-4+thermal+paste+4g",
+   "sub_id": "web_fix_thermal_thermal_paste_mx4",
+   "cols": {
+    "Role": "Repaste",
+    "Best for": "Boxes older than 2-3 years"
+   },
+   "note": "Non-conductive, easy to spread. Clean the old paste off with isopropyl alcohol first.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "thermal-blower",
+   "group": "fix_thermal",
+   "brand": "Generic",
+   "name": "Cordless electric air duster",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=cordless+electric+air+duster+computer",
+   "sub_id": "web_fix_thermal_thermal_blower",
+   "cols": {
+    "Role": "Dust out",
+    "Best for": "Clogged fan and fin stack"
+   },
+   "note": "Hold the fan still while you blow it out so it does not overspin.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "thermal-usb-fan",
+   "group": "fix_thermal",
+   "brand": "AC Infinity",
+   "name": "Quiet USB fan (80-120mm)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=AC+Infinity+MULTIFAN+USB+quiet+fan",
+   "sub_id": "web_fix_thermal_thermal_usb_fan",
+   "cols": {
+    "Role": "Extra airflow",
+    "Best for": "Boxes in a cabinet or rack shelf"
+   },
+   "note": "Point it at the intake side. USB power from the mini PC itself is enough.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "thermal-nvme-heatsink",
+   "group": "fix_thermal",
+   "brand": "Generic",
+   "name": "Slim M.2 2280 NVMe heatsink (copper/graphene pad)",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=thin+M.2+2280+SSD+heatsink+copper+graphene",
+   "sub_id": "web_fix_thermal_thermal_nvme_heatsink",
+   "cols": {
+    "Role": "SSD throttling",
+    "Best for": "NVMe drives that hit 70C+ under load"
+   },
+   "note": "Check clearance first: most mini PCs have 1-2mm above the drive. See the NVMe clearance fix.",
+   "price": null,
+   "was": null,
+   "checked": null
+  },
+  {
+   "id": "thermal-vertical-stand",
+   "group": "fix_thermal",
+   "brand": "Generic",
+   "name": "Vertical stand / raised feet for mini PC",
+   "source": "amazon",
+   "route_url": "https://www.amazon.com/s?k=mini+PC+vertical+stand",
+   "sub_id": "web_fix_thermal_thermal_vertical_stand",
+   "cols": {
+    "Role": "Bottom intake",
+    "Best for": "Boxes that pull air from underneath"
+   },
+   "note": "Raising the box 1-2cm off the desk often drops temps more than a new fan.",
+   "price": null,
+   "was": null,
+   "checked": null
   }
  ],
  "_awin": {

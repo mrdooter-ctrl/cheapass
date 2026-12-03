@@ -1,0 +1,26 @@
+<!-- {"title": "Refurbished 1L Mini PC for a Homelab: 7-Point Checklist + BOM | DudCheck", "description": "Buying a refurbished Dell OptiPlex Micro, Lenovo ThinkCentre Tiny or HP EliteDesk Mini for Plex, Proxmox or Home Assistant? The 7 checks that stop a dud, plus the upgrade BOM.", "faq": [["Is a refurbished business mini PC better than a new N100 box for a homelab?", "Often, yes. An 8th gen or newer 1L business PC has more PCIe lanes, two RAM slots and enterprise build quality. A new N100 box uses less power at idle and has a warranty from new. Pick on power cost and expansion, not on the sticker alone."], ["Which generation should I buy?", "8th gen Intel Core (Dell 7060, Lenovo M720q, HP 800 G4) or newer. That gets Windows 11 support and a Quick Sync block that handles most Plex transcodes."], ["What is the most common refurb dud?", "A BIOS admin password or a missing power brick. Ask the seller before you buy, and check both the minute the box arrives."]]} -->
+<h1>Refurbished 1L mini PC for a homelab: the 7-point checklist</h1>
+<p class="tag">Ex-office OptiPlex Micro, ThinkCentre Tiny and EliteDesk Mini boxes are the cheapest serious homelab hosts. These checks keep you from buying the dud.</p>
+<p class="sale">{{SEASON}}</p>
+<p>Leased office PCs come back in bulk every year. Most are fine. The bad ones fail on the same handful of things, and all of them are visible on the listing or in the first ten minutes after unboxing.</p>
+<h2>7 checks before and after you buy</h2>
+<ol>
+<li><b>Generation:</b> 8th gen Intel Core or newer (Dell 7060, Lenovo M720q, HP 800 G4 and up). Older boxes run Plex and Proxmox but miss Windows 11 and newer Quick Sync codecs.</li>
+<li><b>Power brick in the box:</b> 1L PCs use proprietary barrel or slim-tip bricks. A missing one is a hidden extra cost. Match the wattage on the label (65W or 90W).</li>
+<li><b>BIOS not locked:</b> ask the seller to confirm no admin password and no Computrace/absolute lock. Enter the BIOS the day it arrives.</li>
+<li><b>Expansion you need:</b> M720q/M920q take a PCIe riser for a 2.5GbE or dual-port NIC. EliteDesk 800 G4/G5 Mini has two M.2 NVMe slots. OptiPlex Micro is the quietest.</li>
+<li><b>RAM slots:</b> two SODIMM slots on all three. A listing with 8GB is a cheap DDR4 top-up away from 32GB.</li>
+<li><b>Drive:</b> refurb drives have unknown hours. Put the OS on a fresh NVMe and keep the old drive as scratch.</li>
+<li><b>Warranty and returns:</b> read the term on the listing before you pay, then run a memtest and a full disk SMART check in the first week.</li>
+</ol>
+<h2>Refurb + upgrade BOM (Amazon)</h2>
+<p>Each row opens the matching Amazon search. Tip: check Amazon for today's price, condition grade and seller rating before adding to cart.</p>
+{{TABLE:fix_refurb}}
+<h2>Also compare</h2>
+<p>Refurb stock moves fast, so check a second store before you buy:</p>
+<ul>
+<li><a href="{{ROUTE:https://discountelectronics.com/refurbished-computers/micro|fix_refurb_de_micro}}" rel="sponsored nofollow">Discount Electronics: refurbished micro desktops</a> (US refurbisher, business 1L models).</li>
+<li><a href="{{ROUTE:https://store.blackview.hk/en-us/collections/mini-pc|fix_refurb_bv_minipc}}" rel="sponsored nofollow">Blackview: new mini PCs</a> if you would rather buy new with a full warranty.</li>
+</ul>
+<p class="complete"><b>Next checks:</b> adding a NIC? See the <a href="{{ROOT}}fix/proxmox-linux-25gbe-usb-nic.html">2.5GbE USB NIC driver fix</a>. Swapping the SSD? Check the <a href="{{ROOT}}fix/barebone-mini-pc-nvme-clearance.html">NVMe clearance fix</a>. Planning Proxmox? Read <a href="{{ROOT}}q/mini-pc-for-proxmox.html">mini PC for Proxmox</a>.</p>
+<p><small>See <a href="{{ROOT}}index.html#fixes">all /fix/ hardware BOMs</a> or <a href="{{ROOT}}index.html#ladders">variant ladders</a>.</small></p>
