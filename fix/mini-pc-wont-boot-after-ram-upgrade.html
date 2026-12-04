@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini PC Won&#x27;t Boot After a RAM Upgrade: 6-Step Fix + Compatible SODIMM BOM | DudCheck</title>
+<meta name="description" content="Black screen or no POST after new RAM in an N100, Ryzen or Intel mini PC? Memory training, DDR4 vs DDR5, single-channel limits and CMOS reset, in order, plus SODIMMs that work.">
+<link rel="canonical" href="https://dudcheck.com/fix/mini-pc-wont-boot-after-ram-upgrade.html">
+<meta name="google-site-verification" content="91UfakA9Ba9zV5V_xalPakTi9GctIQcD5MZqdWn_8v8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YDYY2TYLDX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-YDYY2TYLDX");document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href*=\"amazon.com\"]");if(a){gtag("event","amazon_outbound_click",{link_url:a.href,page_path:location.pathname});}});</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zkhv4f8n7g");</script>
+<script data-goatcounter="https://dudcheck.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my mini PC black screen after I added RAM?", "acceptedAnswer": {"@type": "Answer", "text": "Most often it is memory training: on the first boot with new DDR5 the board tests the sticks and can show nothing for 1 to 3 minutes. Wait before you pull the plug. If it never comes up, reseat and test one stick in the first slot."}}, {"@type": "Question", "name": "How much RAM does an Intel N100 mini PC support?", "acceptedAnswer": {"@type": "Answer", "text": "Intel lists 16GB as the official maximum for the N100, on one memory channel and one SODIMM slot. Many boxes run a 32GB stick, but it is outside spec, so 16GB is the no-surprises upgrade."}}, {"@type": "Question", "name": "Can I put DDR4 in a DDR5 slot?", "acceptedAnswer": {"@type": "Answer", "text": "No. DDR4 and DDR5 SODIMMs have the key notch in different places and will not seat. Check the old stick's label before you order."}}]}</script>
+<style>
+body{font-family:Georgia,serif;max-width:780px;margin:0 auto;padding:14px 16px;background:#fff;color:#111;line-height:1.5}
+h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .tag{color:#555;margin:2px 0 10px}
+.brand{font-weight:bold;color:#111;text-decoration:none} nav{font-size:.9em;margin-bottom:6px;line-height:1.8} nav a{margin-right:10px}
+.comm{font-size:.86em;color:#444;margin:0 0 8px} .comm a{margin-right:8px}
+.note{background:#ffffcc;border:1px solid #cc9;padding:6px 8px;font-size:.86em;margin:6px 0 10px} .sale{background:#111;color:#fff;padding:7px 10px;font-weight:bold;margin:8px 0}
+.complete{background:#f7f7f7;border:1px solid #ddd;padding:10px 12px;margin:14px 0;font-size:.93em}
+.cta{display:inline-block;background:#111;color:#fff !important;padding:5px 10px;border-radius:4px;text-decoration:none;font-family:system-ui,-apple-system,sans-serif;font-size:.84em;font-weight:600;white-space:nowrap}
+.cta:hover{background:#333}
+.wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
+td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
+.was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
+label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}}
+.bio-controls{margin:12px 0 14px}
+.bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
+.bio-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.bio-pill{background:#f3f3f3;border:1px solid #ccc;border-radius:999px;padding:5px 11px;font-size:.84em;cursor:pointer;font-family:system-ui,-apple-system,sans-serif}
+.bio-pill.active{background:#111;color:#fff;border-color:#111;font-weight:600}
+.bio-card{border:1px solid #ddd;border-radius:8px;padding:12px 14px;margin:12px 0;background:#fff}
+.bio-card.is-target{outline:2px solid #060;box-shadow:0 0 0 3px rgba(0,102,0,.18)}
+.bio-card.is-trap{border-left:4px solid #b00020}
+.bio-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-family:system-ui,-apple-system,sans-serif;font-size:.82em;margin-bottom:4px}
+.bio-num{font-weight:700;background:#111;color:#fff;padding:2px 7px;border-radius:4px}
+.bio-badge{font-weight:700;color:#060}
+.bio-card.is-trap .bio-badge{color:#b00020}
+.bio-price{margin:6px 0;font-family:system-ui,-apple-system,sans-serif;font-size:.94em}
+.bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="../index.html">DudCheck</a> <a href="../bio/index.html">Live Bio Feed</a><a href="../deals/gmktec.html">GMKtec</a><a href="../deals/beelink.html">Beelink</a><a href="../deals/unifydrive.html">UnifyDrive</a><a href="../deals/blackview.html">Blackview</a><a href="../guides/cheap-nas.html">NAS guide</a><a href="../guides/mini-pc-homelab.html">Mini PC guide</a><a href="../guides/index.html">All guides</a><a href="../index.html#under-30">Under $30</a><a href="../index.html#ladders">Ladders</a><a href="../index.html#fixes">Fix BOMs</a></nav>
+<p class="comm"><b>Get daily deal drops:</b> <a href="https://x.com/CheapAssHomelab" rel="noopener" target="_blank">X (@CheapAssHomelab)</a></p>
+<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. DudCheck also uses affiliate links for Woot, Walmart, and partner retailers — if you buy through our links, we may earn a commission at no extra cost to you. We also earn commissions through other affiliate programs, including Awin. <b>Picks reviewed: 2026-12-03.</b> Check Amazon for today's price &amp; clippable coupons — prices change by the hour. <b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>
+<h1>Mini PC won't boot after a RAM upgrade</h1>
+<p class="tag">Black screen, fan spinning, no BIOS logo after new SODIMMs? Work these six steps in order before you return anything.</p>
+<p class="sale">This week&#x27;s price drops</p>
+<p>Nine times out of ten the new RAM is fine. The box is training it, the stick is half seated, or the board needs its settings cleared.</p>
+<h2>6-step fix (in this order)</h2>
+<ol>
+<li><b>Wait 3 minutes on the first boot.</b> DDR5 boxes run memory training after a change and may show nothing until it finishes. Pulling power mid-training restarts it.</li>
+<li><b>Reseat with power off.</b> Unplug the brick, press the stick in at 30 degrees until the contacts disappear, then press down until both clips click.</li>
+<li><b>One stick, slot 1.</b> Boot with a single stick in the slot nearest the CPU. If it boots, add the second stick and retry. A bad pair shows up here.</li>
+<li><b>Right generation and speed.</b> DDR4 and DDR5 are keyed differently. Use plain 1.2V (DDR4) or 1.1V (DDR5) JEDEC sticks. XMP/EXPO gaming kits often fail in mini PCs.</li>
+<li><b>Respect the channel limit.</b> Intel N100/N150/N305 boxes have one channel and one slot. Intel lists 16GB as the N100 maximum. 32GB may work but it is outside spec.</li>
+<li><b>Clear CMOS.</b> Unplug for 60 seconds, then use the CMOS button or jumper if the board has one (check the manual). Boot once with the old stick, then swap again.</li>
+</ol>
+<h2>Compatible SODIMM BOM (Amazon)</h2>
+<p>Each row opens the matching Amazon search. Tip: match the generation on your old stick's label, then check Amazon for today's price before adding to cart.</p>
+<div class="wrap"><table>
+<tr><th>Product</th><th>Price</th><th>Role</th><th>Best for</th><th>Why it's here</th></tr>
+<tr><td><a href="https://www.amazon.com/s?k=Crucial+16GB+DDR4+3200+SODIMM+CT16G4SFRA32A&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_ddr4_3200_16" rel="sponsored nofollow noopener" target="_blank">DDR4-3200 SODIMM 16GB (1.2V)</a></td><td><a class="cta" href="https://www.amazon.com/s?k=Crucial+16GB+DDR4+3200+SODIMM+CT16G4SFRA32A&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_ddr4_3200_16" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>DDR4 boards</td><td>Older N5105/N6005 and 8th-11th gen boxes</td><td>Single-rank 1.2V JEDEC sticks are the safest pick. Avoid XMP-only kits in mini PCs.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=Crucial+16GB+DDR5+4800+SODIMM+laptop+memory&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_ddr5_4800_16" rel="sponsored nofollow noopener" target="_blank">DDR5-4800 SODIMM 16GB</a></td><td><a class="cta" href="https://www.amazon.com/s?k=Crucial+16GB+DDR5+4800+SODIMM+laptop+memory&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_ddr5_4800_16" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>DDR5 boards</td><td>Intel N100/N150/N305 boxes</td><td>N-series chips run one memory channel and Intel lists 16GB as the official maximum. 16GB is the no-surprises upgrade.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=Crucial+32GB+kit+DDR5+5600+SODIMM+2x16GB&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_ddr5_5600_32kit" rel="sponsored nofollow noopener" target="_blank">DDR5-5600 SODIMM 32GB kit (2x16GB)</a></td><td><a class="cta" href="https://www.amazon.com/s?k=Crucial+32GB+kit+DDR5+5600+SODIMM+2x16GB&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_ddr5_5600_32kit" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>Dual-channel DDR5</td><td>Ryzen 7000/8000 and Core Ultra mini PCs</td><td>Install as a matched pair. Expect a long first boot while the board trains the new memory.</td></tr>
+<tr><td><a href="https://www.amazon.com/s?k=anti+static+wrist+strap+grounding&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_esd_strap" rel="sponsored nofollow noopener" target="_blank">Anti-static wrist strap</a></td><td><a class="cta" href="https://www.amazon.com/s?k=anti+static+wrist+strap+grounding&amp;tag=cheapass00-20&amp;ascsubtag=web_fix_ram_ram_esd_strap" rel="sponsored nofollow noopener" target="_blank">Check Amazon price &amp; coupons →</a></td><td>Handling</td><td>Working inside any mini PC</td><td>Cheap insurance when the RAM slot sits next to the CPU and NVMe.</td></tr>
+</table></div>
+<h2>Also compare</h2>
+<p>If the board is capped below what you need, a box that ships with more memory can cost less than fighting it:</p>
+<ul>
+<li><a href="https://www.awin1.com/cread.php?awinmid=90283&amp;awinaffid=3166128&amp;clickref=fix_ram_bv_mp20&amp;ued=https%3A%2F%2Fstore.blackview.hk%2Fproducts%2Fmp20-price" rel="sponsored nofollow noopener">Blackview MP20: a mini PC with RAM preinstalled</a>.</li>
+<li><a href="https://discountelectronics.com/refurbished-mini-computers" rel="sponsored nofollow noopener">Discount Electronics: refurbished micro desktops</a> (two SODIMM slots, dual channel).</li>
+</ul>
+<p class="complete"><b>Next checks:</b> SSD swap at the same time? See the <a href="../fix/barebone-mini-pc-nvme-clearance.html">NVMe clearance fix</a>. Running hot after the upgrade? See the <a href="../fix/mini-pc-overheating-throttling.html">overheating and throttling fix</a>. Need a precision driver? Check <a href="../deals/thermal-paste-precision-toolkits-under-30.html">precision toolkits under $30</a>.</p>
+<p><small>See <a href="../index.html#fixes">all /fix/ hardware BOMs</a> or <a href="../index.html#ladders">variant ladders</a>.</small></p>
+
+<h2>FAQ</h2>
+<h3>Why is my mini PC black screen after I added RAM?</h3>
+<p>Most often it is memory training: on the first boot with new DDR5 the board tests the sticks and can show nothing for 1 to 3 minutes. Wait before you pull the plug. If it never comes up, reseat and test one stick in the first slot.</p>
+<h3>How much RAM does an Intel N100 mini PC support?</h3>
+<p>Intel lists 16GB as the official maximum for the N100, on one memory channel and one SODIMM slot. Many boxes run a 32GB stick, but it is outside spec, so 16GB is the no-surprises upgrade.</p>
+<h3>Can I put DDR4 in a DDR5 slot?</h3>
+<p>No. DDR4 and DDR5 SODIMMs have the key notch in different places and will not seat. Check the old stick&#x27;s label before you order.</p>
+<hr>
+<p><small><a href="../about.html">About</a> &middot; <a href="../contact.html">Contact</a> &middot; <a href="../privacy.html">Privacy Policy</a><br>DudCheck is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, DudCheck earns from qualifying purchases. Page built 2026-12-03.</small></p>
+</body>
+</html>
