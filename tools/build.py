@@ -36,9 +36,8 @@ h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .t
 .cta:hover{background:#333}
 .wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
 td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
-.was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
+.was{color:#767676;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
 label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
-@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}}
 .bio-controls{margin:12px 0 14px}
 .bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
 .bio-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
@@ -52,7 +51,10 @@ label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1
 .bio-badge{font-weight:700;color:#060}
 .bio-card.is-trap .bio-badge{color:#b00020}
 .bio-price{margin:6px 0;font-family:system-ui,-apple-system,sans-serif;font-size:.94em}
-.bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}"""
+.bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.related{border-top:1px solid #ddd;margin-top:18px;padding-top:4px} .related ul{padding-left:1.2em;margin:6px 0}
+/* Dark mode must stay LAST: same-specificity rules after it would override it (HT-09). */
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}.bio-num{background:#eee;color:#111}.related{border-color:#333}.comm{color:#bbb}.pct{color:#5cd65c}.was{color:#999}.bio-badge{color:#6fd36f}.bio-card.is-trap .bio-badge{color:#ff7a8a}}"""
 
 
 def nav(r, brand="DudCheck"):
@@ -64,6 +66,43 @@ def nav(r, brand="DudCheck"):
             f'<a href="{r}guides/cheap-nas.html">NAS guide</a><a href="{r}guides/mini-pc-homelab.html">Mini PC guide</a>'
             f'<a href="{r}guides/index.html">All guides</a><a href="{r}index.html#under-30">Under $30</a>'
             f'<a href="{r}index.html#ladders">Ladders</a><a href="{r}index.html#fixes">Fix BOMs</a></nav>')
+
+
+def page_titles():
+    """Short page names (meta title minus the brand suffix) keyed by site path, for internal links."""
+    out = {}
+    for src in SRC.rglob("*.html"):
+        meta = json.loads(src.read_text().split("\n", 1)[0].strip()[4:-3])
+        out[src.relative_to(SRC).as_posix()] = re.sub(r"\s*[|\u2014-]\s*DudCheck\s*$", "", meta["title"]).strip()
+    return out
+
+
+# Site-wide footer links to hub and tool pages that the top nav leaves out (HT-09 crawl paths).
+FOOTER_MORE = (("q/index.html", "Buyer Q&amp;A"), ("recalls/index.html", "Recall checker"),
+               ("woot-search/index.html", "Woot calculator"), ("print-gear/index.html", "Screen printing BOM"))
+
+
+def footer_more(c, r):
+    links = [f'<a href="{r}{p}">{label}</a>' for p, label in FOOTER_MORE if p in c.titles]
+    return ("More from DudCheck: " + " &middot; ".join(links) + "<br>") if links else ""
+
+
+def related_block(c, rel_path, r, body):
+    """'Related on DudCheck' list from data/related.json (editorial internal links, no prices)."""
+    items = []
+    for t in (c.related.get("pages") or {}).get(rel_path) or []:
+        if t == rel_path:
+            continue
+        if t not in c.titles:
+            print(f"related.json: {rel_path} -> {t} has no source page, skipped", file=sys.stderr)
+            continue
+        href = r + t
+        if f'href="{href}"' in body:
+            continue
+        items.append(f'<li><a href="{html.escape(href)}">{html.escape(c.titles[t])}</a></li>')
+    if not items:
+        return ""
+    return '<section class="related"><h2>Related on DudCheck</h2><ul>' + "".join(items) + "</ul></section>"
 
 
 def community_bar(site):
@@ -109,6 +148,8 @@ class Ctx:
         self.bio = load("bio_deals.json", {})
         self.recalls = load("recalls.json", {})
         self.recall_map = load("recall_replacements.json", {})
+        self.related = load("related.json", {})
+        self.titles = page_titles()
         self.routed = route_catalog_urls(self.items)
 
     def url(self, it):
@@ -142,7 +183,7 @@ class Ctx:
         if not (self.amazon_tag and it.get("amazon")):
             return ""
         u = "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": it["amazon"], "tag": self.amazon_tag})
-        return f'<br><small><a href="{html.escape(u)}" rel="sponsored nofollow">Check Amazon</a></small>'
+        return f'<br><small><a href="{html.escape(u)}" rel="sponsored nofollow noopener">Check Amazon</a></small>'
 
 
 def price_cell(c, it):
@@ -303,7 +344,7 @@ def render_recalls(c):
             amz = routed.get(cat["id"], {}).get("url")
             links = []
             if amz:
-                links.append(f'<a class="cta" href="{html.escape(amz)}" rel="sponsored nofollow">{html.escape(cat.get("cta_label", "Check Amazon for certified replacements"))} &rarr;</a>')
+                links.append(f'<a class="cta" href="{html.escape(amz)}" rel="sponsored nofollow noopener">{html.escape(cat.get("cta_label", "Check Amazon for certified replacements"))} &rarr;</a>')
             if cat.get("page"):
                 links.append(f'<a href="{r}{html.escape(cat["page"])}">{html.escape(cat.get("page_label", "Our picks"))}</a>')
             firm = clip(rec.get("firm"), 80)
@@ -426,7 +467,7 @@ def render_bio(c):
             alt_lbl = d.get("alt_label", "Check Amazon for today's price & clippable coupons")
             if d.get("alt_source") == "amazon" and dollar_re.search(alt_lbl):
                 raise ValueError(f"Split Compliance Wall violation on alt_label #{d['deal_id']}")
-            alt_btn = f'<a class="cta" href="{html.escape(alt_href)}" rel="sponsored nofollow">{html.escape(alt_lbl)}</a>'
+            alt_btn = f'<a class="cta" href="{html.escape(alt_href)}" rel="sponsored nofollow noopener">{html.escape(alt_lbl)}</a>'
 
         card_cls = "bio-card is-trap" if is_trap else "bio-card"
         primary_cls = "" if is_trap else "cta"
@@ -443,7 +484,7 @@ def render_bio(c):
             f'<h2 style="margin:.25em 0 .2em;font-size:1.08em">{html.escape(d.get("product", ""))}</h2>'
             f'{price_html}'
             f'<p style="margin:4px 0"><small><b>4-Point Audit:</b> {html.escape(d.get("audit_note", ""))} ({html.escape(d.get("compare_note", ""))})</small></p>'
-            f'<div class="bio-actions">{alt_btn}<a class="{primary_cls}" href="{html.escape(main_href)}" rel="sponsored nofollow">{main_cta}</a>{hist_link}</div>'
+            f'<div class="bio-actions">{alt_btn}<a class="{primary_cls}" href="{html.escape(main_href)}" rel="sponsored nofollow noopener">{main_cta}</a>{hist_link}</div>'
             f'</article>'
         )
 
@@ -615,8 +656,9 @@ def build_page(c, src):
 {community_bar(c.site)}
 {disclosure}
 {body}
+{related_block(c, rel.as_posix(), r, body)}
 <hr>
-<p><small><a href="{r}about.html">About</a> &middot; <a href="{r}contact.html">Contact</a> &middot; <a href="{r}privacy.html">Privacy Policy</a><br>{ebrand} is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, {ebrand} earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
+<p><small>{footer_more(c, r)}<a href="{r}about.html">About</a> &middot; <a href="{r}contact.html">Contact</a> &middot; <a href="{r}privacy.html">Privacy Policy</a><br>{ebrand} is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, {ebrand} earns from qualifying purchases. Page built {TODAY.isoformat()}.</small></p>
 {sovrn_snip}</body>
 </html>
 """
