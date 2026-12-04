@@ -23,9 +23,8 @@ h1{font-size:1.55em;margin:.2em 0 .15em} h2{font-size:1.2em;margin-top:1.4em} .t
 .cta:hover{background:#333}
 .wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.95em}
 td,th{border-bottom:1px solid #ddd;padding:7px 5px;text-align:left;vertical-align:top} th{font-size:.85em;color:#555}
-.was{color:#888;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
+.was{color:#767676;text-decoration:line-through} .pct{color:#060;font-weight:bold} a{color:#00c} small{color:#666}
 label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1.1em;background:#f4f4f4;padding:8px}
-@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}}
 .bio-controls{margin:12px 0 14px}
 .bio-search{width:100%;max-width:460px;padding:9px 11px;font-size:1em;border:1px solid #bbb;border-radius:6px;box-sizing:border-box}
 .bio-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
@@ -40,12 +39,15 @@ label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1
 .bio-card.is-trap .bio-badge{color:#b00020}
 .bio-price{margin:6px 0;font-family:system-ui,-apple-system,sans-serif;font-size:.94em}
 .bio-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.related{border-top:1px solid #ddd;margin-top:18px;padding-top:4px} .related ul{padding-left:1.2em;margin:6px 0}
+/* Dark mode must stay LAST: same-specificity rules after it would override it (HT-09). */
+@media (prefers-color-scheme: dark){body{background:#111;color:#eee}.brand{color:#eee}.sale{background:#eee;color:#111}.note{background:#332;border-color:#665}.complete{background:#1c1c1c;border-color:#333}.cta{background:#f0c14b;color:#111 !important}.cta:hover{background:#ffd262}td,th{border-color:#333}a{color:#8af}.tag,th,small{color:#aaa}.out{background:#222}input{background:#222;color:#eee;border:1px solid #555}.bio-card{border-color:#333;background:#181818}.bio-pill{background:#222;color:#eee;border-color:#444}.bio-pill.active{background:#f0c14b;color:#111;border-color:#f0c14b}.bio-search{background:#222;color:#eee;border-color:#555}.bio-num{background:#eee;color:#111}.related{border-color:#333}.comm{color:#bbb}.pct{color:#5cd65c}.was{color:#999}.bio-badge{color:#6fd36f}.bio-card.is-trap .bio-badge{color:#ff7a8a}}
 </style>
 </head>
 <body>
 <nav><a class="brand" href="../index.html">DudCheck</a> <a href="../bio/index.html">Live Bio Feed</a><a href="../deals/gmktec.html">GMKtec</a><a href="../deals/beelink.html">Beelink</a><a href="../deals/unifydrive.html">UnifyDrive</a><a href="../deals/blackview.html">Blackview</a><a href="../guides/cheap-nas.html">NAS guide</a><a href="../guides/mini-pc-homelab.html">Mini PC guide</a><a href="../guides/index.html">All guides</a><a href="../index.html#under-30">Under $30</a><a href="../index.html#ladders">Ladders</a><a href="../index.html#fixes">Fix BOMs</a></nav>
 <p class="comm"><b>Get daily deal drops:</b> <a href="https://x.com/CheapAssHomelab" rel="noopener" target="_blank">X (@CheapAssHomelab)</a></p>
-<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. DudCheck also uses affiliate links for Woot, Walmart, and partner retailers — if you buy through our links, we may earn a commission at no extra cost to you. We also earn commissions through other affiliate programs, including Awin. <b>Picks reviewed: 2026-12-03.</b> Check Amazon for today's price &amp; clippable coupons — prices change by the hour. <b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>
+<p class="note"><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases. DudCheck also uses affiliate links for Woot, Walmart, Mobile Pixels, and partner retailers — if you buy through our links, we may earn a commission at no extra cost to you. We also earn commissions through other affiliate programs, including Awin. <b>Picks reviewed: 2026-12-04.</b> Check Amazon for today's price &amp; clippable coupons — prices change by the hour. <b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>
 <h1>Refurbished 1L mini PC for a homelab: the 7-point checklist</h1>
 <p class="tag">Ex-office OptiPlex Micro, ThinkCentre Tiny and EliteDesk Mini boxes are the cheapest serious homelab hosts. These checks keep you from buying the dud.</p>
 <p class="sale">This week&#x27;s price drops</p>
@@ -74,7 +76,7 @@ label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1
 <p>Refurb stock moves fast, so check a second store before you buy:</p>
 <ul>
 <li><a href="https://discountelectronics.com/refurbished-mini-computers" rel="sponsored nofollow noopener">Discount Electronics: refurbished micro desktops</a> (US refurbisher, business 1L models).</li>
-<li><a href="https://www.awin1.com/cread.php?awinmid=90283&amp;awinaffid=3166128&amp;clickref=fix_refurb_bv_mp20&amp;ued=https%3A%2F%2Fstore.blackview.hk%2Fproducts%2Fmp20-price" rel="sponsored nofollow noopener">Blackview MP20</a> if you would rather buy a new mini PC.</li>
+<li><a href="https://store.blackview.hk/products/mp20-price" rel="sponsored nofollow noopener">Blackview MP20</a> if you would rather buy a new mini PC.</li>
 </ul>
 <p class="complete"><b>Next checks:</b> adding a NIC? See the <a href="../fix/proxmox-linux-25gbe-usb-nic.html">2.5GbE USB NIC driver fix</a>. Swapping the SSD? Check the <a href="../fix/barebone-mini-pc-nvme-clearance.html">NVMe clearance fix</a>. Planning Proxmox? Read <a href="../q/mini-pc-for-proxmox.html">mini PC for Proxmox</a>.</p>
 <p><small>See <a href="../index.html#fixes">all /fix/ hardware BOMs</a> or <a href="../index.html#ladders">variant ladders</a>.</small></p>
@@ -86,7 +88,8 @@ label{display:block;margin:6px 0} input{font:inherit;width:7em} .out{font-size:1
 <p>8th gen Intel Core (Dell 7060, Lenovo M720q, HP 800 G4) or newer. That gets Windows 11 support and a Quick Sync block that handles most Plex transcodes.</p>
 <h3>What is the most common refurb dud?</h3>
 <p>A BIOS admin password or a missing power brick. Ask the seller before you buy, and check both the minute the box arrives.</p>
+
 <hr>
-<p><small><a href="../about.html">About</a> &middot; <a href="../contact.html">Contact</a> &middot; <a href="../privacy.html">Privacy Policy</a><br>DudCheck is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, DudCheck earns from qualifying purchases. Page built 2026-12-03.</small></p>
+<p><small>More from DudCheck: <a href="../q/index.html">Buyer Q&amp;A</a> &middot; <a href="../recalls/index.html">Recall checker</a> &middot; <a href="../woot-search/index.html">Woot calculator</a> &middot; <a href="../print-gear/index.html">Screen printing BOM</a><br><a href="../about.html">About</a> &middot; <a href="../contact.html">Contact</a> &middot; <a href="../privacy.html">Privacy Policy</a><br>DudCheck is a one-person deal &amp; hardware fix list. No sponsored rankings. If a deal dies, it comes off the page. As an Amazon Associate, DudCheck earns from qualifying purchases. Page built 2026-12-04.</small></p>
 </body>
 </html>
