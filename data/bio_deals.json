@@ -1,11 +1,14 @@
 {
   "updated_at_utc": "2026-11-28T22:58:00Z",
-  "active_promo_banner": "BIGFRIDAY — 20% off eligible Woot items (30% new customers), capped at $40 off ($60 new). Expires Nov 29, 2026.",
+  "active_promo_banner": "",
   "deals": [
     {
       "deal_id": "008",
       "category": "Monitors / OLED",
-      "tags": ["woot-verified", "homelab"],
+      "tags": [
+        "woot-verified",
+        "homelab"
+      ],
       "verdict": "BUY w/ CODE",
       "product": "(NEW) Samsung 27\" Odyssey QHD-OLED G6 Gaming Monitor (2026 Model)",
       "condition": "New (OEM Warranty)",
@@ -17,7 +20,7 @@
       "effective_price": 299.99,
       "true_discount_pct": 11.77,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "Well under standard QHD OLED street pricing ($599 MSRP / recent BF lows)",
       "audit_note": "Over $200 cap threshold so true discount is 11.77%, yet $299.99 still clears current QHD OLED street lows.",
       "expires": "2026-11-29",
@@ -29,7 +32,9 @@
     {
       "deal_id": "007",
       "category": "Audio / Commute",
-      "tags": ["woot-verified"],
+      "tags": [
+        "woot-verified"
+      ],
       "verdict": "BUY w/ CODE",
       "product": "(NEW) Sennheiser MOMENTUM 4 Wireless ANC Headphones",
       "condition": "New (OEM Warranty)",
@@ -41,7 +46,7 @@
       "effective_price": 151.96,
       "true_discount_pct": 20.0,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "Clears record-low street pricing ($159.95-$299.99 MSRP)",
       "audit_note": "Sweet spot under the $200 cap limit: full 20% off drops brand-new Momentum 4 to $151.96.",
       "expires": "2026-11-29",
@@ -53,7 +58,9 @@
     {
       "deal_id": "006",
       "category": "Audio / Sleep Tech",
-      "tags": ["woot-verified"],
+      "tags": [
+        "woot-verified"
+      ],
       "verdict": "BUY w/ CODE",
       "product": "(NEW) Ozlo Sleepbuds Side Sleeper Noise Masking Earbuds",
       "condition": "New (OEM Warranty)",
@@ -65,7 +72,7 @@
       "effective_price": 119.99,
       "true_discount_pct": 20.0,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "Normal street $239-$279 (3P low ~$179)",
       "audit_note": "Saves ~$120 vs typical promo channels with zero cap throttling.",
       "expires": "2026-11-29",
@@ -77,7 +84,9 @@
     {
       "deal_id": "005",
       "category": "Smart Home",
-      "tags": ["woot-verified"],
+      "tags": [
+        "woot-verified"
+      ],
       "verdict": "BUY w/ CODE",
       "product": "Dreame MF10 Bladeless Smart Tower Fan",
       "condition": "New",
@@ -89,7 +98,7 @@
       "effective_price": 79.99,
       "true_discount_pct": 20.0,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "MSRP $239.99; prior retail promo lows $149.99-$159.99",
       "audit_note": "Nearly half off prior retail promo lows after BIGFRIDAY checkout code.",
       "expires": "2026-11-29"
@@ -97,7 +106,11 @@
     {
       "deal_id": "004",
       "category": "Handheld / USB-C",
-      "tags": ["woot-verified", "under-30", "homelab"],
+      "tags": [
+        "woot-verified",
+        "under-30",
+        "homelab"
+      ],
       "verdict": "BUY w/ CODE",
       "product": "JSAUX Docking Station for ROG Xbox Ally / Handhelds",
       "condition": "New",
@@ -109,7 +122,7 @@
       "effective_price": 21.59,
       "true_discount_pct": 20.0,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "Typical street pricing $25-$45",
       "audit_note": "Low-risk under-$30 dock buy that stays well below normal retail.",
       "expires": "2026-11-29",
@@ -121,7 +134,9 @@
     {
       "deal_id": "003",
       "category": "Drones / Cap Trap",
-      "tags": ["traps"],
+      "tags": [
+        "traps"
+      ],
       "verdict": "SKIP: CAP TRAP",
       "product": "(NEW) DJI Mini 5 Pro + Fly More Combo with DJI RC 2",
       "condition": "New",
@@ -133,11 +148,11 @@
       "effective_price": 879.0,
       "true_discount_pct": 4.35,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "MSRP/retail ~$979-$1,099 (4.35% real off after cap)",
       "audit_note": "SKIP THE HYPE: $40 max cap turns '20% off' into 4.35% off ($879). Compare official Prime return support on Amazon instead.",
       "expires": "2026-11-29",
-      "alt_label": "Check DJI Mini 5 Pro Fly More Combo on Amazon →",
+      "alt_label": "Check DJI Mini 5 Pro Fly More Combo on Amazon \u2192",
       "alt_source": "amazon",
       "alt_url": "https://www.amazon.com/dp/B0F6XN1J7K",
       "alt_sub_id": "ig_bio_003_pivot"
@@ -145,7 +160,9 @@
     {
       "deal_id": "002",
       "category": "Audio / Refurb Trap",
-      "tags": ["traps"],
+      "tags": [
+        "traps"
+      ],
       "verdict": "SKIP: OLD MODEL & REFURB TRAP",
       "product": "Sonos Arc Gen 1 (Grade A Refurbished)",
       "condition": "Refurbished (90-Day Woot Warranty)",
@@ -157,11 +174,11 @@
       "effective_price": 409.0,
       "true_discount_pct": 8.91,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "Walmart refurb dipped to $249; superseded by Arc Ultra",
       "audit_note": "SKIP: $409 buys a discontinued Gen 1 refurb with a 90-day warranty after Walmart hit $249. Step up to full-warranty Sonos Arc Ultra on Amazon.",
       "expires": "2026-11-29",
-      "alt_label": "Check current-gen Sonos Arc Ultra on Amazon →",
+      "alt_label": "Check current-gen Sonos Arc Ultra on Amazon \u2192",
       "alt_source": "amazon",
       "alt_url": "https://www.amazon.com/dp/B0DFK28LBB",
       "alt_sub_id": "ig_bio_002_pivot"
@@ -169,7 +186,9 @@
     {
       "deal_id": "001",
       "category": "Gaming / Old Gen Trap",
-      "tags": ["traps"],
+      "tags": [
+        "traps"
+      ],
       "verdict": "SKIP: OLD GEN & CAP TRAP",
       "product": "(NEW) Nintendo Switch - OLED Model w/ White Joy-Con",
       "condition": "New",
@@ -181,11 +200,11 @@
       "effective_price": 329.0,
       "true_discount_pct": 10.84,
       "app_only": false,
-      "sold_out": false,
+      "sold_out": true,
       "compare_note": "Prior-gen hardware while Switch 2 bundle promo is live",
       "audit_note": "SKIP: Only 10.84% true savings after $40 cap on 2021 Switch OLED hardware when Nintendo Switch 2 bundles are actively promoted.",
       "expires": "2026-11-29",
-      "alt_label": "Check Nintendo Switch 2 + Mario Kart World Bundle on Amazon →",
+      "alt_label": "Check Nintendo Switch 2 + Mario Kart World Bundle on Amazon \u2192",
       "alt_source": "amazon",
       "alt_url": "https://www.amazon.com/dp/B0HGHB3V16",
       "alt_sub_id": "ig_bio_001_pivot"
@@ -195,32 +214,43 @@
     {
       "deal_id": "F01",
       "category": "Homelab / Fix BOM",
-      "tags": ["fixes", "homelab", "under-30"],
+      "tags": [
+        "fixes",
+        "homelab",
+        "under-30"
+      ],
       "badge": "WEDGE #1 FIX",
       "title": "Zigbee / Thread USB 3.0 Interference Fix BOM",
       "summary": "Shielded USB 2.0 extension leads, powered USB 2.0 hubs, and interference-safe Zigbee coordinators.",
       "href": "../fix/zigbee-usb3-interference.html",
-      "cta": "Open Zigbee Fix BOM →"
+      "cta": "Open Zigbee Fix BOM \u2192"
     },
     {
       "deal_id": "F02",
       "category": "Homelab / Fix BOM",
-      "tags": ["fixes", "homelab"],
+      "tags": [
+        "fixes",
+        "homelab"
+      ],
       "badge": "WEDGE #1 FIX",
       "title": "NAS USB-Shutdown UPS Fix BOM (NUT-Verified)",
       "summary": "Disqualifies zero-USB 425VA traps (BE425M) and routes directly to NUT-verified USB HID UPS ladders.",
       "href": "../fix/nas-ups-usb-nut-shutdown.html",
-      "cta": "Open UPS Fix BOM →"
+      "cta": "Open UPS Fix BOM \u2192"
     },
     {
       "deal_id": "F03",
       "category": "Homelab / Fix BOM",
-      "tags": ["fixes", "homelab", "under-30"],
+      "tags": [
+        "fixes",
+        "homelab",
+        "under-30"
+      ],
       "badge": "WEDGE #1 FIX",
       "title": "Proxmox / Linux 2.5GbE USB NIC Driver-Safe Fix BOM",
       "summary": "In-kernel RTL8156B / AQC111U adapters verified without out-of-tree DKMS headaches.",
       "href": "../fix/proxmox-linux-25gbe-usb-nic.html",
-      "cta": "Open 2.5GbE Fix BOM →"
+      "cta": "Open 2.5GbE Fix BOM \u2192"
     }
   ]
 }
