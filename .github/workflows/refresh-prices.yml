@@ -16,6 +16,10 @@ jobs:
       - name: Pull prices from brand stores
         run: python3 tools/refresh_prices.py --write
       - name: Rebuild pages
+        env:
+          # The affiliate router needs this to wrap Blackview and other Awin links;
+          # without it {{ROUTE:...}} links fall back to plain store URLs.
+          AWIN_AFF_ID: ${{ secrets.AWIN_AFF_ID }}
         run: python3 tools/build.py
       - name: Site guard (blocks the commit on any finding)
         run: python3 scripts/dudcheck_guard.py
