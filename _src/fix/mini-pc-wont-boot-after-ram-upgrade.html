@@ -1,0 +1,25 @@
+<!-- {"title": "Mini PC Won't Boot After a RAM Upgrade: 6-Step Fix + Compatible SODIMM BOM | DudCheck", "description": "Black screen or no POST after new RAM in an N100, Ryzen or Intel mini PC? Memory training, DDR4 vs DDR5, single-channel limits and CMOS reset, in order, plus SODIMMs that work.", "faq": [["Why is my mini PC black screen after I added RAM?", "Most often it is memory training: on the first boot with new DDR5 the board tests the sticks and can show nothing for 1 to 3 minutes. Wait before you pull the plug. If it never comes up, reseat and test one stick in the first slot."], ["How much RAM does an Intel N100 mini PC support?", "Intel lists 16GB as the official maximum for the N100, on one memory channel and one SODIMM slot. Many boxes run a 32GB stick, but it is outside spec, so 16GB is the no-surprises upgrade."], ["Can I put DDR4 in a DDR5 slot?", "No. DDR4 and DDR5 SODIMMs have the key notch in different places and will not seat. Check the old stick's label before you order."]]} -->
+<h1>Mini PC won't boot after a RAM upgrade</h1>
+<p class="tag">Black screen, fan spinning, no BIOS logo after new SODIMMs? Work these six steps in order before you return anything.</p>
+<p class="sale">{{SEASON}}</p>
+<p>Nine times out of ten the new RAM is fine. The box is training it, the stick is half seated, or the board needs its settings cleared.</p>
+<h2>6-step fix (in this order)</h2>
+<ol>
+<li><b>Wait 3 minutes on the first boot.</b> DDR5 boxes run memory training after a change and may show nothing until it finishes. Pulling power mid-training restarts it.</li>
+<li><b>Reseat with power off.</b> Unplug the brick, press the stick in at 30 degrees until the contacts disappear, then press down until both clips click.</li>
+<li><b>One stick, slot 1.</b> Boot with a single stick in the slot nearest the CPU. If it boots, add the second stick and retry. A bad pair shows up here.</li>
+<li><b>Right generation and speed.</b> DDR4 and DDR5 are keyed differently. Use plain 1.2V (DDR4) or 1.1V (DDR5) JEDEC sticks. XMP/EXPO gaming kits often fail in mini PCs.</li>
+<li><b>Respect the channel limit.</b> Intel N100/N150/N305 boxes have one channel and one slot. Intel lists 16GB as the N100 maximum. 32GB may work but it is outside spec.</li>
+<li><b>Clear CMOS.</b> Unplug for 60 seconds, then use the CMOS button or jumper if the board has one (check the manual). Boot once with the old stick, then swap again.</li>
+</ol>
+<h2>Compatible SODIMM BOM (Amazon)</h2>
+<p>Each row opens the matching Amazon search. Tip: match the generation on your old stick's label, then check Amazon for today's price before adding to cart.</p>
+{{TABLE:fix_ram}}
+<h2>Also compare</h2>
+<p>If the board is capped below what you need, a box that ships with more memory can cost less than fighting it:</p>
+<ul>
+<li><a href="{{ROUTE:https://store.blackview.hk/products/mp20-price|fix_ram_bv_mp20}}" rel="sponsored nofollow noopener">Blackview MP20: a mini PC with RAM preinstalled</a>.</li>
+<li><a href="{{ROUTE:https://discountelectronics.com/refurbished-mini-computers|fix_ram_de_micro}}" rel="sponsored nofollow noopener">Discount Electronics: refurbished micro desktops</a> (two SODIMM slots, dual channel).</li>
+</ul>
+<p class="complete"><b>Next checks:</b> SSD swap at the same time? See the <a href="{{ROOT}}fix/barebone-mini-pc-nvme-clearance.html">NVMe clearance fix</a>. Running hot after the upgrade? See the <a href="{{ROOT}}fix/mini-pc-overheating-throttling.html">overheating and throttling fix</a>. Need a precision driver? Check <a href="{{ROOT}}deals/thermal-paste-precision-toolkits-under-30.html">precision toolkits under $30</a>.</p>
+<p><small>See <a href="{{ROOT}}index.html#fixes">all /fix/ hardware BOMs</a> or <a href="{{ROOT}}index.html#ladders">variant ladders</a>.</small></p>
