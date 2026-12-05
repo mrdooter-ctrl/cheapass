@@ -198,10 +198,13 @@ def price_cell(c, it):
         s += f' <span class="was">${it["was"]:,.2f}</span>'
         if pct(it) >= 5:
             s += f' <span class="pct">-{pct(it)}%</span>'
+    if it.get("cta_label"):
+        s += "<br>" + c.link(it, it["cta_label"], cls="cta")
     return s
 
 
 def table(c, rows, mode=None, show_cols=True):
+    rows = [i for i in rows if i.get("available") is not False]
     if not rows:
         return "<p><small>Nothing listed right now. Check back after the next price check.</small></p>"
     if mode == "pertb":
@@ -221,6 +224,26 @@ def table(c, rows, mode=None, show_cols=True):
         cells.append(html.escape(i.get("note", "")))
         out.append("<tr>" + "".join(f"<td>{x}</td>" for x in cells) + "</tr>")
     out.append("</table></div>")
+    return "\n".join(out)
+
+
+def blackview_instock(c):
+    rows = [
+        i for i in c.items
+        if i.get("brand") == "Blackview" and i.get("available") is not False and fresh(i)
+    ]
+    if not rows:
+        return "<li>Currently out of stock — check back soon.</li>"
+    out = []
+    for i in rows:
+        mem = html.escape(i.get("cols", {}).get("Memory") or i.get("name", "Blackview MP20"))
+        s = f"<li><b>{mem}:</b> <b>${i['price']:,.2f}</b>"
+        if drop(i):
+            s += f' <span class="was">${i["was"]:,.2f}</span>'
+            if pct(i) >= 5:
+                s += f' <span class="pct">-{pct(i)}%</span>'
+        s += "</li>"
+        out.append(s)
     return "\n".join(out)
 
 
@@ -539,6 +562,7 @@ def render(c, body, r):
     body = (body.replace("{{SEASON}}", html.escape(s["heading"]))
                 .replace("{{SEASON_NOTE}}", html.escape(s.get("note", "")))
                 .replace("{{CHECKED_AT}}", checked or "not yet")
+                .replace("{{BLACKVIEW_INSTOCK}}", blackview_instock(c))
                 .replace("{{ROOT}}", r))
     return (body, bool(used) or has_bio or has_recalls or routed_amazon, checked,
             any(i.get("source") == "amazon" for i in used) or has_bio or has_recalls or routed_amazon)
