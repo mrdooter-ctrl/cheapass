@@ -227,6 +227,26 @@ def table(c, rows, mode=None, show_cols=True):
     return "\n".join(out)
 
 
+def blackview_instock(c):
+    rows = [
+        i for i in c.items
+        if i.get("brand") == "Blackview" and i.get("available") is not False and fresh(i)
+    ]
+    if not rows:
+        return "<li>Currently out of stock — check back soon.</li>"
+    out = []
+    for i in rows:
+        mem = html.escape(i.get("cols", {}).get("Memory") or i.get("name", "Blackview MP20"))
+        s = f"<li><b>{mem}:</b> <b>${i['price']:,.2f}</b>"
+        if drop(i):
+            s += f' <span class="was">${i["was"]:,.2f}</span>'
+            if pct(i) >= 5:
+                s += f' <span class="pct">-{pct(i)}%</span>'
+        s += "</li>"
+        out.append(s)
+    return "\n".join(out)
+
+
 def season(c):
     for s in c.site.get("seasons", []):
         if s["from"] <= TODAY.isoformat() <= s["to"]:
@@ -542,6 +562,7 @@ def render(c, body, r):
     body = (body.replace("{{SEASON}}", html.escape(s["heading"]))
                 .replace("{{SEASON_NOTE}}", html.escape(s.get("note", "")))
                 .replace("{{CHECKED_AT}}", checked or "not yet")
+                .replace("{{BLACKVIEW_INSTOCK}}", blackview_instock(c))
                 .replace("{{ROOT}}", r))
     return (body, bool(used) or has_bio or has_recalls or routed_amazon, checked,
             any(i.get("source") == "amazon" for i in used) or has_bio or has_recalls or routed_amazon)
