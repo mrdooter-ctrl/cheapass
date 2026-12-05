@@ -198,10 +198,13 @@ def price_cell(c, it):
         s += f' <span class="was">${it["was"]:,.2f}</span>'
         if pct(it) >= 5:
             s += f' <span class="pct">-{pct(it)}%</span>'
+    if it.get("cta_label"):
+        s += "<br>" + c.link(it, it["cta_label"], cls="cta")
     return s
 
 
 def table(c, rows, mode=None, show_cols=True):
+    rows = [i for i in rows if i.get("available") is not False]
     if not rows:
         return "<p><small>Nothing listed right now. Check back after the next price check.</small></p>"
     if mode == "pertb":

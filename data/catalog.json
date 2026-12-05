@@ -4098,34 +4098,48 @@
    "group": "minipc",
    "brand": "Blackview",
    "name": "Blackview MP20 Mini PC (AMD Ryzen 3 3300U, 8GB / 256GB)",
-   "source": "manual",
-   "price": 283.0,
-   "was": 471.0,
-   "checked": "2026-12-03",
+   "source": "shopify_variant",
+   "price": 359.99,
+   "was": 599.99,
+   "checked": "2026-12-04",
    "cols": {
     "Chip": "AMD Ryzen 3 3300U",
     "Memory": "8GB RAM / 256GB SSD",
     "Extras": "Windows 11 Pro, VESA mount"
    },
-   "note": "Blackview Official Store. Compact desktop/homelab box. Price as of Dec 3, 2026. Check the store for the current price.",
-   "url": "https://store.blackview.hk/products/mp20-price"
+   "note": "Blackview Official Store (US). Compact desktop/homelab box. Price as of Dec 4, 2026.",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "3300U",
+    "8GB+256GB"
+   ],
+   "available": true,
+   "cta_label": "Check Blackview"
   },
   {
    "id": "blackview-mp20-16-512",
    "group": "minipc",
    "brand": "Blackview",
    "name": "Blackview MP20 Mini PC (AMD Ryzen 3 3300U, 16GB / 512GB)",
-   "source": "manual",
-   "price": 346.0,
-   "was": 471.0,
-   "checked": "2026-12-03",
+   "source": "shopify_variant",
+   "price": 439.99,
+   "was": 599.99,
+   "checked": "2026-12-04",
    "cols": {
     "Chip": "AMD Ryzen 3 3300U",
     "Memory": "16GB RAM / 512GB SSD",
     "Extras": "Windows 11 Pro, VESA mount"
    },
-   "note": "Blackview Official Store. Compact desktop/homelab box. Price as of Dec 3, 2026. Check the store for the current price.",
-   "url": "https://store.blackview.hk/products/mp20-price"
+   "note": "Blackview Official Store (US). Compact desktop/homelab box. Price as of Dec 4, 2026.",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "3300U",
+    "16GB+512GB"
+   ],
+   "available": false,
+   "cta_label": "Check Blackview"
   },
   {
    "id": "refurb-optiplex-micro",
@@ -4364,6 +4378,54 @@
    "price": null,
    "was": null,
    "checked": null
+  },
+  {
+   "id": "blackview-mp20-n150-8-256",
+   "group": "minipc",
+   "brand": "Blackview",
+   "name": "Blackview MP20 Mini PC (Intel N150, 8GB / 256GB)",
+   "source": "shopify_variant",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "N150",
+    "8GB+256GB"
+   ],
+   "price": 219.99,
+   "was": 399.99,
+   "available": false,
+   "checked": "2026-12-04",
+   "cta_label": "Check Blackview",
+   "cols": {
+    "Chip": "Intel Twin Lake N150",
+    "Memory": "8GB RAM / 256GB SSD",
+    "Extras": "Windows 11 Pro, VESA mount"
+   },
+   "note": "Cheapest Blackview homelab pick. Blackview Official Store (US).",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price"
+  },
+  {
+   "id": "blackview-mp20-n150-16-512",
+   "group": "minipc",
+   "brand": "Blackview",
+   "name": "Blackview MP20 Mini PC (Intel N150, 16GB / 512GB)",
+   "source": "shopify_variant",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "N150",
+    "16GB+512GB"
+   ],
+   "price": 249.99,
+   "was": 429.99,
+   "available": false,
+   "checked": "2026-12-04",
+   "cta_label": "Check Blackview",
+   "cols": {
+    "Chip": "Intel Twin Lake N150",
+    "Memory": "16GB RAM / 512GB SSD",
+    "Extras": "Windows 11 Pro, VESA mount"
+   },
+   "note": "Cheapest Blackview homelab pick (16GB). Blackview Official Store (US).",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price"
   }
  ],
  "_awin": {
