@@ -17,7 +17,7 @@
    "note": "The cheap 2-bay with a real Intel chip. Plex-capable. Drives not included.",
    "price": 349.0,
    "was": 399.0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.unifydrive.com/products/unifydrive-uc250",
    "amazon": "UnifyDrive UC250 NAS",
    "tracking_links": {
@@ -40,7 +40,7 @@
    "note": "A NAS with a battery built in. For photo shoots and travel, not a media library.",
    "price": 299.0,
    "was": 599.0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.unifydrive.com/products/unifydrive-ut2-copy",
    "amazon": "UnifyDrive UT2 portable NAS",
    "tracking_links": {
@@ -63,7 +63,7 @@
    "note": "Serious box. Overkill for most homes, right for a big library.",
    "price": 1449.0,
    "was": 1499.0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.unifydrive.com/products/unifydrive-uc450-pro",
    "amazon": "UnifyDrive UC450 Pro NAS",
    "tracking_links": {
@@ -86,7 +86,7 @@
    "note": "A tiny, silent all-SSD NAS. US stock was not confirmed, so check the page.",
    "price": 525.0,
    "was": 629.0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.bee-link.com/products/beelink-me-mini-n150",
    "amazon": "Beelink ME mini NAS",
    "tracking_links": {
@@ -108,7 +108,7 @@
    "note": "Cheapest real Intel box here. Bring your own RAM and SSD.",
    "price": 239.99,
    "was": null,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.gmktec.com/products/gmktec-nucbox-kb2-max-mini-pc-intel®-11th-i5-11320h",
    "amazon": "GMKtec NucBox KB2 Max",
    "tracking_links": {
@@ -130,7 +130,7 @@
    "note": "Ready to go. Fine for Home Assistant, Pi-hole and light Plex.",
    "price": 269.99,
    "was": 369.99,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.gmktec.com/products/gmktec-nucbox-g3-ultra-mini-pc-intel-pentium-gold-7505",
    "amazon": "GMKtec NucBox G3 Ultra",
    "tracking_links": {
@@ -152,7 +152,7 @@
    "note": "A lot of CPU for the money if you have spare RAM.",
    "price": 329.99,
    "was": null,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.gmktec.com/products/gmktec-nucbox-m3-pro-mini-pc-intel-core-i5-13500h",
    "amazon": "GMKtec NucBox M3 Pro",
    "tracking_links": {
@@ -174,7 +174,7 @@
    "note": "Newer Intel chip. Check the RAM is enough for your VMs.",
    "price": 389.99,
    "was": 519.99,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.gmktec.com/products/gmktec-m3s-intel-core-3-304-mini-pc",
    "amazon": "GMKtec M3S mini PC",
    "tracking_links": {
@@ -196,7 +196,7 @@
    "note": "The Proxmox pick. More cores and RAM for several VMs.",
    "price": 459.99,
    "was": 599.99,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.gmktec.com/products/gmktec-m10-amd-ryzen-5-6600h-mini-pc",
    "amazon": "GMKtec M10 mini PC",
    "tracking_links": {
@@ -218,7 +218,7 @@
    "note": "Same chip as the GMKtec M3S with more RAM and storage.",
    "price": 509.0,
    "was": 629.0,
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "url": "https://www.bee-link.com/products/beelink-eqi-wildcat-lake",
    "amazon": "Beelink EQi mini PC",
    "tracking_links": {
@@ -4098,34 +4098,48 @@
    "group": "minipc",
    "brand": "Blackview",
    "name": "Blackview MP20 Mini PC (AMD Ryzen 3 3300U, 8GB / 256GB)",
-   "source": "manual",
-   "price": 283.0,
-   "was": 471.0,
-   "checked": "2026-12-03",
+   "source": "shopify_variant",
+   "price": 359.99,
+   "was": 599.99,
+   "checked": "2026-12-05",
    "cols": {
     "Chip": "AMD Ryzen 3 3300U",
     "Memory": "8GB RAM / 256GB SSD",
     "Extras": "Windows 11 Pro, VESA mount"
    },
-   "note": "Blackview Official Store. Compact desktop/homelab box. Price as of Dec 3, 2026. Check the store for the current price.",
-   "url": "https://store.blackview.hk/products/mp20-price"
+   "note": "Blackview Official Store (US). Compact desktop/homelab box. Price as of Dec 4, 2026.",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "3300U",
+    "8GB+256GB"
+   ],
+   "available": true,
+   "cta_label": "Check Blackview"
   },
   {
    "id": "blackview-mp20-16-512",
    "group": "minipc",
    "brand": "Blackview",
    "name": "Blackview MP20 Mini PC (AMD Ryzen 3 3300U, 16GB / 512GB)",
-   "source": "manual",
-   "price": 346.0,
-   "was": 471.0,
-   "checked": "2026-12-03",
+   "source": "shopify_variant",
+   "price": 439.99,
+   "was": 599.99,
+   "checked": "2026-12-05",
    "cols": {
     "Chip": "AMD Ryzen 3 3300U",
     "Memory": "16GB RAM / 512GB SSD",
     "Extras": "Windows 11 Pro, VESA mount"
    },
-   "note": "Blackview Official Store. Compact desktop/homelab box. Price as of Dec 3, 2026. Check the store for the current price.",
-   "url": "https://store.blackview.hk/products/mp20-price"
+   "note": "Blackview Official Store (US). Compact desktop/homelab box. Price as of Dec 4, 2026.",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "3300U",
+    "16GB+512GB"
+   ],
+   "available": false,
+   "cta_label": "Check Blackview"
   },
   {
    "id": "refurb-optiplex-micro",
@@ -4364,6 +4378,54 @@
    "price": null,
    "was": null,
    "checked": null
+  },
+  {
+   "id": "blackview-mp20-n150-8-256",
+   "group": "minipc",
+   "brand": "Blackview",
+   "name": "Blackview MP20 Mini PC (Intel N150, 8GB / 256GB)",
+   "source": "shopify_variant",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "N150",
+    "8GB+256GB"
+   ],
+   "price": 219.99,
+   "was": 399.99,
+   "available": false,
+   "checked": "2026-12-05",
+   "cta_label": "Check Blackview",
+   "cols": {
+    "Chip": "Intel Twin Lake N150",
+    "Memory": "8GB RAM / 256GB SSD",
+    "Extras": "Windows 11 Pro, VESA mount"
+   },
+   "note": "Cheapest Blackview homelab pick. Blackview Official Store (US).",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price"
+  },
+  {
+   "id": "blackview-mp20-n150-16-512",
+   "group": "minipc",
+   "brand": "Blackview",
+   "name": "Blackview MP20 Mini PC (Intel N150, 16GB / 512GB)",
+   "source": "shopify_variant",
+   "feed_url": "https://store.blackview.hk/en-us/products/mp20-price.js",
+   "variant_tokens": [
+    "N150",
+    "16GB+512GB"
+   ],
+   "price": 249.99,
+   "was": 429.99,
+   "available": false,
+   "checked": "2026-12-05",
+   "cta_label": "Check Blackview",
+   "cols": {
+    "Chip": "Intel Twin Lake N150",
+    "Memory": "16GB RAM / 512GB SSD",
+    "Extras": "Windows 11 Pro, VESA mount"
+   },
+   "note": "Cheapest Blackview homelab pick (16GB). Blackview Official Store (US).",
+   "url": "https://store.blackview.hk/en-us/products/mp20-price"
   }
  ],
  "_awin": {

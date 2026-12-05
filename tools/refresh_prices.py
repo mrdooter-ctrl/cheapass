@@ -52,12 +52,57 @@ def money(v):
         return None
 
 
+def fetch_product_js(url):
+    """Fetch a single Shopify product .js JSON (prices in cents)."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def cents_to_usd(v):
+    try:
+        return round(int(v) / 100.0, 2) if v not in (None, "") else None
+    except (ValueError, TypeError):
+        return None
+
+
 def main():
     write = "--write" in sys.argv
     data = json.loads(CATALOG.read_text())
-    feeds, changes, problems = {}, [], []
+    feeds, js_feeds, changes, problems = {}, {}, [], []
     for it in data["items"]:
         if it.get("source") == "amazon":  # Amazon prices are never stored
+            continue
+        if it.get("source") == "shopify_variant":
+            furl = it["feed_url"]
+            if furl not in js_feeds:
+                try:
+                    js_feeds[furl] = fetch_product_js(furl)
+                except Exception as e:
+                    js_feeds[furl] = None
+                    problems.append(f"FEED {furl}: {e}")
+            prod = js_feeds[furl]
+            if prod is None:
+                continue
+            tokens = [t.lower() for t in it.get("variant_tokens", [])]
+            v = next(
+                (x for x in prod.get("variants", [])
+                 if all(t in x.get("title", "").lower() for t in tokens)),
+                None,
+            )
+            if v is None:
+                problems.append(f"VARIANT {it['id']}: no match for {tokens}")
+                continue
+            price = cents_to_usd(v.get("price"))
+            was = cents_to_usd(v.get("compare_at_price"))
+            if was is not None and price is not None and was <= price:
+                was = None
+            avail = bool(v.get("available", False))
+            if avail != it.get("available"):
+                changes.append(f"{'IN STOCK' if avail else 'SOLD OUT'} {it['id']}")
+            if (price, was) != (it.get("price"), it.get("was")):
+                changes.append(f"PRICE {it['id']}: {it.get('price')} -> {price} (was {was})")
+            it.update(price=price, was=was, available=avail, checked=TODAY)
             continue
         if it.get("source") != "shopify":
             if it.get("checked"):
