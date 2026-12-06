@@ -4101,7 +4101,7 @@
    "source": "shopify_variant",
    "price": 359.99,
    "was": 599.99,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "cols": {
     "Chip": "AMD Ryzen 3 3300U",
     "Memory": "8GB RAM / 256GB SSD",
@@ -4125,7 +4125,7 @@
    "source": "shopify_variant",
    "price": 439.99,
    "was": 599.99,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "cols": {
     "Chip": "AMD Ryzen 3 3300U",
     "Memory": "16GB RAM / 512GB SSD",
@@ -4393,7 +4393,7 @@
    "price": 219.99,
    "was": 399.99,
    "available": false,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "cta_label": "Check Blackview",
    "cols": {
     "Chip": "Intel Twin Lake N150",
@@ -4417,7 +4417,7 @@
    "price": 249.99,
    "was": 429.99,
    "available": false,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "cta_label": "Check Blackview",
    "cols": {
     "Chip": "Intel Twin Lake N150",
