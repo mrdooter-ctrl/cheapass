@@ -34,8 +34,12 @@ a{color:#8ab4f8}
 </div>
 
 <div class="box">
-<h2>3. Pinterest API v5 Token Handling</h2>
-<p>Our Funnel 2A integration uses <strong>Pinterest API v5</strong> exclusively to publish product pins to our own authorized <strong>LeanGridTemplates</strong> Business boards. OAuth 2.0 access and refresh tokens are stored locally with owner-only permissions (<code>chmod 600</code>), rotated via <code>grant_type=refresh_token</code>, and never shared with third parties.</p>
+<h2>3. Pinterest API v5 Data, Scopes, Retention &amp; Revocation</h2>
+<p>Our internal publishing tool uses <strong>Pinterest API v5</strong> (OAuth scopes <code>boards:read</code> and <code>pins:write</code>) exclusively to read our own <strong>LeanGridTemplates</strong> Business boards and publish product pins to those boards. We do not collect, store, or process Pinterest data from any third-party users.</p>
+<ul>
+<li><strong>Data Retention:</strong> Only our own OAuth 2.0 access/refresh tokens (stored locally with <code>chmod 600</code>) and published Pin IDs are retained.</li>
+<li><strong>Deletion &amp; Revocation:</strong> You may revoke access at any time in Pinterest Account Settings (&ldquo;Apps&rdquo;) or request immediate token/log deletion by emailing our privacy contact below; revoked tokens are purged immediately.</li>
+</ul>
 </div>
 
 <div class="box">
