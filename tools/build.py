@@ -630,7 +630,7 @@ def build_page(c, src):
                       'Check Amazon for today\'s price &amp; clippable coupons — prices change by the hour. '
                       '<b>Tip:</b> Look for the green clippable coupon box under the price before adding to cart.</p>')
     elif has_products:
-        disclosure = ('<p class="note"><b>Disclosure:</b> Some links on this page are affiliate links for Amazon, Woot, Walmart, Mobile Pixels, and partner retailers. '
+        disclosure = ('<p class="note"><b>Disclosure:</b> Some links on this page are affiliate links for Amazon, Woot, Walmart, Mobile Pixels, Anyking, and partner retailers. '
                       f'If you buy through them, {ebrand} may earn a commission at no extra cost to you. '
                       'We also earn commissions through other affiliate programs, including Awin. '
                       f'Prices last checked: <b>{checked or "not yet"}</b> on each brand\'s own US store. '
