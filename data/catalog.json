@@ -4430,7 +4430,7 @@
  ],
  "_awin": {
   "_readme": "Fill affid with the publisher ID from Awin once approved. Set approved true per brand only after Awin approves that brand. Until then pages link to the store with no tracking.",
-  "affid": "",
+  "affid": "3166128",
   "brands": {
    "GMKtec": {
     "mid": "45751",
@@ -4440,7 +4440,11 @@
     "mid": "34449",
     "approved": false
    },
-   "UnifyDrive": {
+   "Anyking": {
+        "mid": "132381",
+        "approved": true
+      },
+      "UnifyDrive": {
     "mid": "",
     "approved": false
    }
