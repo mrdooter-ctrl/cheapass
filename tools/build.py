@@ -198,7 +198,9 @@ def price_cell(c, it):
         s += f' <span class="was">${it["was"]:,.2f}</span>'
         if pct(it) >= 5:
             s += f' <span class="pct">-{pct(it)}%</span>'
-    if it.get("cta_label"):
+        elif it["was"] - it["price"] >= 25:
+            s += f' <span class="pct">${it["was"] - it["price"]:,.0f} off</span>'
+    if it.get("cta_label") and it.get("brand") != "Blackview":
         s += "<br>" + c.link(it, it["cta_label"], cls="cta")
     return s
 
@@ -214,7 +216,8 @@ def table(c, rows, mode=None, show_cols=True):
         + (["Per year, kept 5 yrs"] if mode == "cloud" else []) + cols + ["Why it's here"]
     out = ['<div class="wrap"><table>', "<tr>" + "".join(f"<th>{h}</th>" for h in head) + "</tr>"]
     for i in rows:
-        cells = [c.link(i, i["name"]) + c.amazon(i), price_cell(c, i)]
+        plain_cta = "<br><small>" + c.link(i, i["cta_label"]) + "</small>" if i.get("brand") == "Blackview" and i.get("cta_label") else ""
+        cells = [c.link(i, i["name"]) + plain_cta + c.amazon(i), price_cell(c, i)]
         if mode == "pertb":
             cells.append(f"${i['price']/i['tb']:,.2f}" if fresh(i) else "-")
         if mode == "cloud":
