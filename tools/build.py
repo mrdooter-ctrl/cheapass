@@ -106,7 +106,8 @@ def related_block(c, rel_path, r, body):
 
 
 def community_bar(site):
-    comm = site.get("community") or {}
+    comm = dict(site.get("community") or {})
+    comm["telegram_url"] = comm.get("telegram_url") or "https://t.me/+73dFUF7jdtw0ZWIx"
     links = []
     for key, label in (("telegram_url", "Telegram Deals"), ("discord_url", "Discord"), ("x_url", "X (@CheapAssHomelab)")):
         u = (comm.get(key) or "").strip()
